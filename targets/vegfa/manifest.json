@@ -1,0 +1,403 @@
+{
+  "target": "human VEGF-A",
+  "created_at_utc": "2026-11-03T21:22:21.749902+00:00",
+  "uniprot_accession": "P15692",
+  "uniprot_entry_audit": {
+    "entryVersion": 278,
+    "sequenceVersion": 3
+  },
+  "scoring_construct": {
+    "file": "scoring_construct.fasta",
+    "residues_one_based_inclusive": [
+      220,
+      313
+    ],
+    "length": 94,
+    "msa": "msa/scoring_construct.a3m",
+    "msa_rows_including_query": 3506,
+    "target_copies": 2,
+    "assembly": "scoring_assembly.json"
+  },
+  "selected_pdb_ids": [
+    "1BJ1",
+    "1CZ8",
+    "1FLT",
+    "1MJV",
+    "1MKG",
+    "1MKK",
+    "1QTY",
+    "1TZH",
+    "1TZI",
+    "1VPF",
+    "2FJG",
+    "2FJH",
+    "2QR0",
+    "2VPF",
+    "3BDY",
+    "3QTK",
+    "3V2A",
+    "4KZN",
+    "4ZFF",
+    "5T89",
+    "6BFT",
+    "6T9D",
+    "6ZFL",
+    "7KEZ",
+    "7KF0",
+    "7KF1",
+    "8UWZ"
+  ],
+  "n_selected_pdb": 27,
+  "binder_exclusion_rule_ignored": true,
+  "excluded_designed_or_sdab_entries": [
+    "1KAT",
+    "1VPP",
+    "3P9W",
+    "3S1B",
+    "3S1K",
+    "43NO",
+    "4GLN",
+    "4GLS",
+    "4QAF",
+    "4WPB",
+    "5FV1",
+    "5FV2",
+    "5HHC",
+    "5HHD",
+    "5O4E",
+    "6D3O",
+    "6V7K",
+    "6Z13",
+    "6Z3F",
+    "6ZBR",
+    "6ZCD",
+    "7LL8",
+    "7LL9",
+    "9JU1",
+    "9KKU"
+  ],
+  "original_manifest_confirmed": false,
+  "files": {
+    "msa/colabfold-search.tar.gz": {
+      "sha256": "87f2cac34dc72fc6f872cccab905b8cbe810dd6fa12f69f6dc051f759df4d116",
+      "bytes": 180499,
+      "source_url": null
+    },
+    "msa/scoring_construct.a3m": {
+      "sha256": "536107785fc7d0b0632e9fd8ddddb79099bd008f1e3e17a61118ee3b87cfa6d1",
+      "bytes": 557301,
+      "source_url": null
+    },
+    "msa/scoring_construct.meta.json": {
+      "sha256": "976660e0088a15b2735594f9673c081428a4be3b74afe459fd79e9d9513a3c88",
+      "bytes": 3332,
+      "source_url": null
+    },
+    "pdb/1BJ1.cif": {
+      "sha256": "48c431a465d467b1ca3ba092b4e3d875b70c10832a0bc8d866de5a38b7cc3d96",
+      "bytes": 922131,
+      "source_url": "https://files.rcsb.org/download/1BJ1.cif"
+    },
+    "pdb/1CZ8.cif": {
+      "sha256": "f309271f7e8c12b2cacd7ac0912d07488d3f2730d753834906bcd772b181cac1",
+      "bytes": 907514,
+      "source_url": "https://files.rcsb.org/download/1CZ8.cif"
+    },
+    "pdb/1FLT.cif": {
+      "sha256": "70f36962b3a292723ec433302e85561f1b91f9de154f78af4ee0d50f0c31876e",
+      "bytes": 400692,
+      "source_url": "https://files.rcsb.org/download/1FLT.cif"
+    },
+    "pdb/1MJV.cif": {
+      "sha256": "f5a8e78887ce820a07c7d079112e73e617fbf15273abf848bbc399d452221971",
+      "bytes": 221608,
+      "source_url": "https://files.rcsb.org/download/1MJV.cif"
+    },
+    "pdb/1MKG.cif": {
+      "sha256": "b7c0011fd70b522b5118d91894b8707295c34d19a786e66254b9914ddd664686",
+      "bytes": 353482,
+      "source_url": "https://files.rcsb.org/download/1MKG.cif"
+    },
+    "pdb/1MKK.cif": {
+      "sha256": "70d51dfdcdc260a633ae77fee0b1545aa2b44dda8166a9826fe4ddce247ec2ec",
+      "bytes": 370245,
+      "source_url": "https://files.rcsb.org/download/1MKK.cif"
+    },
+    "pdb/1QTY.cif": {
+      "sha256": "0a65d5f7d99043706b31ac7c772a8f74bd7978538e622aa795e585b325d3d801",
+      "bytes": 634775,
+      "source_url": "https://files.rcsb.org/download/1QTY.cif"
+    },
+    "pdb/1TZH.cif": {
+      "sha256": "3c7f557a9a04caf5068744861096a8ca0acd40fe5865ba15d1de125c813e731c",
+      "bytes": 838644,
+      "source_url": "https://files.rcsb.org/download/1TZH.cif"
+    },
+    "pdb/1TZI.cif": {
+      "sha256": "2578b5dfaaecacc8114eb7b84043ba6ba128ab66ff8da2b8888ab7994e4ab7f3",
+      "bytes": 446853,
+      "source_url": "https://files.rcsb.org/download/1TZI.cif"
+    },
+    "pdb/1VPF.cif": {
+      "sha256": "5b3cfa670d8b2f82f4c460f685fcf624d6e33986b16ded3f4cd4e0b34e214365",
+      "bytes": 367532,
+      "source_url": "https://files.rcsb.org/download/1VPF.cif"
+    },
+    "pdb/2FJG.cif": {
+      "sha256": "d9778b03d09c63b0f406fabdf1b63e19750163b403a0d9e27c8c4f715ab3544c",
+      "bytes": 858207,
+      "source_url": "https://files.rcsb.org/download/2FJG.cif"
+    },
+    "pdb/2FJH.cif": {
+      "sha256": "281d7f959d799adfc6ad43bb4a541980e6fe1932c802e9ac7db43ef00a983ece",
+      "bytes": 835851,
+      "source_url": "https://files.rcsb.org/download/2FJH.cif"
+    },
+    "pdb/2QR0.cif": {
+      "sha256": "726e5a098807cc790fed32d61f47b99e7b690109a3a0613c02ebac44588a58ef",
+      "bytes": 3195754,
+      "source_url": "https://files.rcsb.org/download/2QR0.cif"
+    },
+    "pdb/2VPF.cif": {
+      "sha256": "a7c94e2047caacae58122d26dc9241c12939be7c4023e027a7030ee937090ecc",
+      "bytes": 723912,
+      "source_url": "https://files.rcsb.org/download/2VPF.cif"
+    },
+    "pdb/3BDY.cif": {
+      "sha256": "a54c769ec2b5ed6380ca6288f6a6a88aaf934b553d40dcf17f950030dcca22a4",
+      "bytes": 469696,
+      "source_url": "https://files.rcsb.org/download/3BDY.cif"
+    },
+    "pdb/3QTK.cif": {
+      "sha256": "94980d7fa678adb01a3528a062f4964ac38b2792d0e21e653f8fb9f697871d8f",
+      "bytes": 991472,
+      "source_url": "https://files.rcsb.org/download/3QTK.cif"
+    },
+    "pdb/3V2A.cif": {
+      "sha256": "58737f6b0021c63cba8daf5683b7e8139a8f6d8197bbd120d9632d24af0548ef",
+      "bytes": 497283,
+      "source_url": "https://files.rcsb.org/download/3V2A.cif"
+    },
+    "pdb/4KZN.cif": {
+      "sha256": "b5bc6033d1935e4def1fdae3eeabdf45215699935bbaad5ab64780ba988dde38",
+      "bytes": 231531,
+      "source_url": "https://files.rcsb.org/download/4KZN.cif"
+    },
+    "pdb/4ZFF.cif": {
+      "sha256": "d87abc375b31436643a8eb5a190b82fafd32b1cc959be2a250d17d6a220f7119",
+      "bytes": 898324,
+      "source_url": "https://files.rcsb.org/download/4ZFF.cif"
+    },
+    "pdb/5T89.cif": {
+      "sha256": "ff9c676a7b9e81e0c79c7333b8f3f0087531f43b45d8888c9e5f46bcfff65fe5",
+      "bytes": 1229843,
+      "source_url": "https://files.rcsb.org/download/5T89.cif"
+    },
+    "pdb/6BFT.cif": {
+      "sha256": "3bc20ea7bc151ed20fd6b2d68cd57e3f3a3b25f4fd2169a68d66b70f7edb6f48",
+      "bytes": 1607210,
+      "source_url": "https://files.rcsb.org/download/6BFT.cif"
+    },
+    "pdb/6T9D.cif": {
+      "sha256": "a49cfb2b7f43c60cb3ba960719cca1ea1bf8ca95ac654cfe0741664ced4f671c",
+      "bytes": 918861,
+      "source_url": "https://files.rcsb.org/download/6T9D.cif"
+    },
+    "pdb/6ZFL.cif": {
+      "sha256": "76b3d533b0ffa7e7a8b0c19b05f60b8e8ee9d5d251f13eaa727e55bc28b4698b",
+      "bytes": 584393,
+      "source_url": "https://files.rcsb.org/download/6ZFL.cif"
+    },
+    "pdb/7KEZ.cif": {
+      "sha256": "03398626b718e4d553f45f17e53531a27216a642c238bc4701e3838745f97b77",
+      "bytes": 512776,
+      "source_url": "https://files.rcsb.org/download/7KEZ.cif"
+    },
+    "pdb/7KF0.cif": {
+      "sha256": "ddef57b7de8707ccc42ae8be32f720848b2009ed6d8fcc00e94568e77cb24890",
+      "bytes": 941282,
+      "source_url": "https://files.rcsb.org/download/7KF0.cif"
+    },
+    "pdb/7KF1.cif": {
+      "sha256": "d1177af7aeb8933419989312eb82deb6d36c64a5f71157a5e11ae2ac5b2d5cfb",
+      "bytes": 1815161,
+      "source_url": "https://files.rcsb.org/download/7KF1.cif"
+    },
+    "pdb/8UWZ.cif": {
+      "sha256": "d94db0d73b716eff2f38c78321be3047d3f5cf520abd16aa3f9e7e9b096b7632",
+      "bytes": 1671255,
+      "source_url": "https://files.rcsb.org/download/8UWZ.cif"
+    },
+    "pdb/INDEX.json": {
+      "sha256": "e195707a3b0bd451c960d38b768805e1b405ead714ab21ff64a12d2381cdb22d",
+      "bytes": 70337,
+      "source_url": null
+    },
+    "pdb/mappings/1BJ1.json": {
+      "sha256": "12b2cb0cf9c6bf32d79c4c69b5c43b357037eae7a13440a0381d527456b750af",
+      "bytes": 1011,
+      "source_url": null
+    },
+    "pdb/mappings/1CZ8.json": {
+      "sha256": "aa06e17d9b0e600b2db258b1f97ec11422089671ca56759fa10f8ac8005b9934",
+      "bytes": 1003,
+      "source_url": null
+    },
+    "pdb/mappings/1FLT.json": {
+      "sha256": "f736a05e7297c56cb30ece0c3272377862ca8d53998c3b4b22b89ea9c1eb5bdc",
+      "bytes": 1977,
+      "source_url": null
+    },
+    "pdb/mappings/1MJV.json": {
+      "sha256": "f6560e79c7f4aa866322db676fe3cacbd92dfdb81fcad8862269c48dd7bb6827",
+      "bytes": 1005,
+      "source_url": null
+    },
+    "pdb/mappings/1MKG.json": {
+      "sha256": "e6e0831a7d7cd8e82a75366d57044135edaf4ebd06e6b2a0d5f79981da0249b2",
+      "bytes": 1875,
+      "source_url": null
+    },
+    "pdb/mappings/1MKK.json": {
+      "sha256": "a6a697ee05fc44ed24fa469cffb78eb42f2512b91f1884bab585f8cd9e873563",
+      "bytes": 1007,
+      "source_url": null
+    },
+    "pdb/mappings/1QTY.json": {
+      "sha256": "c1facc6b1ef069a8ace31a065534bd1ffae2e5ad0d59a75dfa0be08f3300b42d",
+      "bytes": 3731,
+      "source_url": null
+    },
+    "pdb/mappings/1TZH.json": {
+      "sha256": "5b996ba6b7ca820bae1e42c7430d70110b85be0a24d418a8bfd594df0a39d459",
+      "bytes": 1011,
+      "source_url": null
+    },
+    "pdb/mappings/1TZI.json": {
+      "sha256": "9919bcc66899375ca4a90ffed6806d40968ee669cc9b21e3e241b9f5f6dc6f5d",
+      "bytes": 574,
+      "source_url": null
+    },
+    "pdb/mappings/1VPF.json": {
+      "sha256": "e6ecabf694a86ffba28d5c53dcf1ab8312b0fcc1bb73d4f93140b7107d097e32",
+      "bytes": 1883,
+      "source_url": null
+    },
+    "pdb/mappings/2FJG.json": {
+      "sha256": "6d9885c1f12f87bbd8340b9c729a9e2216d3ec36ecc21ee21242ea12a2d40fe7",
+      "bytes": 1011,
+      "source_url": null
+    },
+    "pdb/mappings/2FJH.json": {
+      "sha256": "217c3952b2e17365fd924d8eeb3d5bc5d36e20b7a00324953d2afb007a6883f0",
+      "bytes": 1009,
+      "source_url": null
+    },
+    "pdb/mappings/2QR0.json": {
+      "sha256": "f114407e47c4efc3f3017714a06bd967180bb7563b57560fd80e266cb17a7926",
+      "bytes": 7175,
+      "source_url": null
+    },
+    "pdb/mappings/2VPF.json": {
+      "sha256": "0b693890cd2b327a10fabe46b52ab41697ca30292f321ec46e47ae0248c1c18a",
+      "bytes": 3626,
+      "source_url": null
+    },
+    "pdb/mappings/3BDY.json": {
+      "sha256": "e5b215c5daf4381b58b6f490e3521833fec7e8e1307fa82eb994b67dec343110",
+      "bytes": 2079,
+      "source_url": null
+    },
+    "pdb/mappings/3QTK.json": {
+      "sha256": "ac3a7c7c2311ee6a2ca56a9830d2278a3cd9feffad5fa49f016d4711e80ebaa6",
+      "bytes": 2752,
+      "source_url": null
+    },
+    "pdb/mappings/3V2A.json": {
+      "sha256": "47c42f0fd2324eb5967aedbd8bce79178fcc447575513f19b235ac8e1a8fcfc6",
+      "bytes": 1116,
+      "source_url": null
+    },
+    "pdb/mappings/4KZN.json": {
+      "sha256": "f3d732fc46fdf92ea2e8794fd37862aa5318e95372f0368298ca982fa98938f1",
+      "bytes": 573,
+      "source_url": null
+    },
+    "pdb/mappings/4ZFF.json": {
+      "sha256": "a07a80cb14ddb63f5954335b89e26143916bf259c1bd6b82d3a48d5fa3330bac",
+      "bytes": 1006,
+      "source_url": null
+    },
+    "pdb/mappings/5T89.json": {
+      "sha256": "991e45016246fa2c3af4a923205e40c16a36b09150c56e7b8d5efe1d0d5522f9",
+      "bytes": 1987,
+      "source_url": null
+    },
+    "pdb/mappings/6BFT.json": {
+      "sha256": "260a6c2dd50228438d447473db47d33aba326da7c011baa6818cc8359ec74705",
+      "bytes": 4684,
+      "source_url": null
+    },
+    "pdb/mappings/6T9D.json": {
+      "sha256": "fce2c26d2e740a7ba118de25c4c77bac526ebde96af9a121696e19146aaf413e",
+      "bytes": 1017,
+      "source_url": null
+    },
+    "pdb/mappings/6ZFL.json": {
+      "sha256": "cafb39604c6accc9064a9365c4b70a45f71acc2b93269bc702d949eeb77637bd",
+      "bytes": 1003,
+      "source_url": null
+    },
+    "pdb/mappings/7KEZ.json": {
+      "sha256": "b2239ad8c3d359277868f5718b0346b1e68d0e4363d67cb37329eacfa01bf2a0",
+      "bytes": 575,
+      "source_url": null
+    },
+    "pdb/mappings/7KF0.json": {
+      "sha256": "9a3b06a22e4aa85b2806b29e4cc7203c096814bdbbffea99b5f04841fff06c2f",
+      "bytes": 1011,
+      "source_url": null
+    },
+    "pdb/mappings/7KF1.json": {
+      "sha256": "f8b46ef6469ad9a20dfe3a33d3284b90faea60f09cae75bf71b472abffeb29f6",
+      "bytes": 1883,
+      "source_url": null
+    },
+    "pdb/mappings/8UWZ.json": {
+      "sha256": "8bfe865a4136c49b7778487ef74131b0284a676092ed13165f6a827b0801d809",
+      "bytes": 1013,
+      "source_url": null
+    },
+    "scoring_construct.fasta": {
+      "sha256": "8107b04aff42cd74c747b76321e2e8d8e5565e4886817e572099e4a702b91ff6",
+      "bytes": 112,
+      "source_url": null
+    },
+    "uniprot/P15692.fasta": {
+      "sha256": "c6a941595c44b3a0c7eb69dc4bfc64bc1feceb7d6eac538e84e38b9f3da2de73",
+      "bytes": 516,
+      "source_url": "https://rest.uniprot.org/uniprotkb/P15692.fasta"
+    },
+    "uniprot/P15692.json": {
+      "sha256": "93b5dd547cb3821764af5fddb11747306975a87bc4076f1a67bfc6a106993f02",
+      "bytes": 131539,
+      "source_url": "https://rest.uniprot.org/uniprotkb/P15692.json"
+    },
+    "uniprot/P15692.txt": {
+      "sha256": "a6349b7ca8ba5fa3677908e5df9f7773d0bea1929220361d0bb3c6a8c90ad809",
+      "bytes": 62318,
+      "source_url": "https://rest.uniprot.org/uniprotkb/P15692.txt"
+    },
+    "scoring_assembly.json": {
+      "sha256": "d5f09c7ff52ce51d60d8f7c0cda9510fa578b0d2cf8cd4b02fdf55f687ab7529",
+      "bytes": 444,
+      "source_url": null
+    }
+  },
+  "binder_exclusion_review": {
+    "reviewed_on": "2026-11-03",
+    "details": "pdb/INDEX.json",
+    "policy": "Retain complete deposited structures containing folded human VEGF-A receptor-binding sequence overlapping canonical P15692 residues 220-313, including target variants, tags, fusion partners and coordinate omissions. Apply the TREM2/EGFR antibody precedents: retain conventional VH/VL antibodies including synthetic-library/phage-selected, affinity-matured, chimeric, Fab/Fv/scFv and bispecific-derived formats, including computational whole-CDR redesigns. Exclude designed non-antibody binders and all single-domain antibodies, consistent with the BHRF1 BINDI exclusion and the remaining report guidance. Engineered Fc-loop binders do not qualify for the conventional VH/VL exception. Do not select entries to match Anthropic counts or infer an unpublished date cutoff."
+  },
+  "binder_exclusion_exception": "Conventional VH/VL antibody selection and engineering, including computational H3-loop replacement, are accepted by operator decision, generalizing the documented TREM2/EGFR precedents. Designed non-antibody binders, engineered Fc-loop binders and single-domain antibodies remain excluded."
+}

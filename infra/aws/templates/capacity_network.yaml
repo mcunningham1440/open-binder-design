@@ -1,0 +1,73 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: Optional additional AZ subnets for Open Binder Design
+Parameters:
+  VpcId:
+    Type: AWS::EC2::VPC::Id
+  RouteTableId:
+    Type: String
+  ZoneB:
+    Type: String
+    Default: ''
+  ZoneC:
+    Type: String
+    Default: ''
+  ZoneD:
+    Type: String
+    Default: ''
+Conditions:
+  HasB: !Not [!Equals [!Ref ZoneB, '']]
+  HasC: !Not [!Equals [!Ref ZoneC, '']]
+  HasD: !Not [!Equals [!Ref ZoneD, '']]
+Resources:
+  SubnetB:
+    Condition: HasB
+    Type: AWS::EC2::Subnet
+    Properties:
+      VpcId: !Ref VpcId
+      AvailabilityZone: !Ref ZoneB
+      CidrBlock: 10.77.0.64/26
+      Tags: [{Key: Project, Value: open-binder-design}]
+  SubnetC:
+    Condition: HasC
+    Type: AWS::EC2::Subnet
+    Properties:
+      VpcId: !Ref VpcId
+      AvailabilityZone: !Ref ZoneC
+      CidrBlock: 10.77.0.128/26
+      Tags: [{Key: Project, Value: open-binder-design}]
+  SubnetD:
+    Condition: HasD
+    Type: AWS::EC2::Subnet
+    Properties:
+      VpcId: !Ref VpcId
+      AvailabilityZone: !Ref ZoneD
+      CidrBlock: 10.77.0.192/26
+      Tags: [{Key: Project, Value: open-binder-design}]
+  RouteB:
+    Condition: HasB
+    Type: AWS::EC2::SubnetRouteTableAssociation
+    Properties:
+      SubnetId: !Ref SubnetB
+      RouteTableId: !Ref RouteTableId
+  RouteC:
+    Condition: HasC
+    Type: AWS::EC2::SubnetRouteTableAssociation
+    Properties:
+      SubnetId: !Ref SubnetC
+      RouteTableId: !Ref RouteTableId
+  RouteD:
+    Condition: HasD
+    Type: AWS::EC2::SubnetRouteTableAssociation
+    Properties:
+      SubnetId: !Ref SubnetD
+      RouteTableId: !Ref RouteTableId
+Outputs:
+  SubnetB:
+    Condition: HasB
+    Value: !Ref SubnetB
+  SubnetC:
+    Condition: HasC
+    Value: !Ref SubnetC
+  SubnetD:
+    Condition: HasD
+    Value: !Ref SubnetD

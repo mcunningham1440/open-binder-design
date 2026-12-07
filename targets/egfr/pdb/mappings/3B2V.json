@@ -1,0 +1,81 @@
+{
+ "3b2v": {
+  "UniProt": {
+   "P00533": {
+    "name": "EGFR_HUMAN",
+    "mappings": [
+     {
+      "entity_id": 3,
+      "chain_id": "A",
+      "struct_asym_id": "C",
+      "unp_start": 25,
+      "unp_end": 642,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 618
+      },
+      "identity": 1.0,
+      "coverage": 0.521
+     }
+    ],
+    "identifier": "EGFR_HUMAN"
+   },
+   "P01857": {
+    "name": "IGHG1_HUMAN",
+    "mappings": [
+     {
+      "entity_id": 2,
+      "chain_id": "H",
+      "struct_asym_id": "B",
+      "unp_start": 1,
+      "unp_end": 102,
+      "start": {
+       "author_residue_number": 122,
+       "author_insertion_code": "",
+       "residue_number": 122
+      },
+      "end": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 223
+      },
+      "identity": 1.0,
+      "coverage": 0.256
+     }
+    ],
+    "identifier": "IGHG1_HUMAN"
+   },
+   "Q6PJF2": {
+    "name": "Q6PJF2_HUMAN",
+    "mappings": [
+     {
+      "entity_id": 1,
+      "chain_id": "L",
+      "struct_asym_id": "A",
+      "unp_start": 21,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": 1,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": 212,
+       "author_insertion_code": "",
+       "residue_number": 212
+      },
+      "identity": 0.92,
+      "coverage": 0.986
+     }
+    ],
+    "identifier": "Q6PJF2_HUMAN"
+   }
+  }
+ }
+}

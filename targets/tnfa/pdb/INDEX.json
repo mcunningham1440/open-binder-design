@@ -1,0 +1,3485 @@
+{
+  "uniprot_accession": "P01375",
+  "scoring_construct_residues_one_based_inclusive": [
+    77,
+    233
+  ],
+  "source": "PDBe/SIFTS mappings (per-entry, retrieved from https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/<pdb_id>).",
+  "binder_exclusion_rule_ignored": true,
+  "excluded_designed_or_sdab_entries": [
+    "21TV",
+    "21TW",
+    "3L9J",
+    "4TWT",
+    "5M2I",
+    "5M2J",
+    "5M2M",
+    "7TA3",
+    "7TA6",
+    "8Z8M",
+    "9BN7",
+    "9DJW"
+  ],
+  "original_manifest_confirmed": false,
+  "entries": [
+    {
+      "pdb_id": "1A8M",
+      "deposited_file": "1A8M.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/1A8M",
+      "sifts_mapping_file": "mappings/1A8M.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 0.99,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 0.99,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 0.99,
+          "coverage_of_canonical": 0.674
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "1TNF",
+      "deposited_file": "1TNF.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/1TNF",
+      "sifts_mapping_file": "mappings/1TNF.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 0.99,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 0.99,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 0.99,
+          "coverage_of_canonical": 0.674
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "2AZ5",
+      "deposited_file": "2AZ5.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/2AZ5",
+      "sifts_mapping_file": "mappings/2AZ5.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            86,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            148
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.635
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            86,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            148
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.635
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            86,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            148
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.635
+        },
+        {
+          "label_asym_id": "D",
+          "author_chain_id": "D",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            86,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            148
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.635
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "2E7A",
+      "deposited_file": "2E7A.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/2E7A",
+      "sifts_mapping_file": "mappings/2E7A.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 0.92,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 0.92,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 0.92,
+          "coverage_of_canonical": 0.674
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "2TUN",
+      "deposited_file": "2TUN.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/2TUN",
+      "sifts_mapping_file": "mappings/2TUN.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 0.99,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 0.99,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 0.99,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "D",
+          "author_chain_id": "D",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 0.99,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "E",
+          "author_chain_id": "E",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 0.99,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "F",
+          "author_chain_id": "F",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 0.99,
+          "coverage_of_canonical": 0.674
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "2ZJC",
+      "deposited_file": "2ZJC.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/2ZJC",
+      "sifts_mapping_file": "mappings/2ZJC.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 0.93,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 0.93,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 0.93,
+          "coverage_of_canonical": 0.674
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "2ZPX",
+      "deposited_file": "2ZPX.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/2ZPX",
+      "sifts_mapping_file": "mappings/2ZPX.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 0.92,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 0.92,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 0.92,
+          "coverage_of_canonical": 0.674
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "3ALQ",
+      "deposited_file": "3ALQ.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/3ALQ",
+      "sifts_mapping_file": "mappings/3ALQ.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 0.96,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 0.96,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 0.96,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "D",
+          "author_chain_id": "D",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 0.96,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "E",
+          "author_chain_id": "E",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 0.96,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "F",
+          "author_chain_id": "F",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 0.96,
+          "coverage_of_canonical": 0.674
+        }
+      ],
+      "partner_review": {
+        "classification": "natural_protein_partner",
+        "reason": "Native ligand/receptor or natural viral binding partner; expression constructs and target mutations do not alone establish engineered binder specificity."
+      }
+    },
+    {
+      "pdb_id": "3IT8",
+      "deposited_file": "3IT8.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/3IT8",
+      "sifts_mapping_file": "mappings/3IT8.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            82,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            10,
+            161
+          ],
+          "identity_to_canonical": 0.99,
+          "coverage_of_canonical": 0.652
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            82,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            10,
+            161
+          ],
+          "identity_to_canonical": 0.99,
+          "coverage_of_canonical": 0.652
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            82,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            10,
+            161
+          ],
+          "identity_to_canonical": 0.99,
+          "coverage_of_canonical": 0.652
+        },
+        {
+          "label_asym_id": "G",
+          "author_chain_id": "G",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            82,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            10,
+            161
+          ],
+          "identity_to_canonical": 0.99,
+          "coverage_of_canonical": 0.652
+        },
+        {
+          "label_asym_id": "H",
+          "author_chain_id": "H",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            82,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            10,
+            161
+          ],
+          "identity_to_canonical": 0.99,
+          "coverage_of_canonical": 0.652
+        },
+        {
+          "label_asym_id": "I",
+          "author_chain_id": "I",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            82,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            10,
+            161
+          ],
+          "identity_to_canonical": 0.99,
+          "coverage_of_canonical": 0.652
+        }
+      ],
+      "partner_review": {
+        "classification": "natural_protein_partner",
+        "reason": "Native ligand/receptor or natural viral binding partner; expression constructs and target mutations do not alone establish engineered binder specificity."
+      }
+    },
+    {
+      "pdb_id": "3WD5",
+      "deposited_file": "3WD5.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/3WD5",
+      "sifts_mapping_file": "mappings/3WD5.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 0.99,
+          "coverage_of_canonical": 0.674
+        }
+      ],
+      "partner_review": {
+        "classification": "conventional_vh_vl_antibody",
+        "reason": "Retain under the operator-approved conventional VH/VL antibody exception. Adalimumab: antibody developed by phage-display-guided engineering.",
+        "citation_titles": [
+          "Comparison of the inhibition mechanisms of adalimumab and infliximab in treating tumor necrosis factor alpha-associated diseases from a molecular view"
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/23943614/"
+        ],
+        "discovery_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5058633/"
+      }
+    },
+    {
+      "pdb_id": "4G3Y",
+      "deposited_file": "4G3Y.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/4G3Y",
+      "sifts_mapping_file": "mappings/4G3Y.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "3",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        }
+      ],
+      "partner_review": {
+        "classification": "conventional_vh_vl_antibody",
+        "reason": "Retain under the operator-approved conventional VH/VL antibody exception. Infliximab: chimeric mouse/human therapeutic antibody.",
+        "citation_titles": [
+          "Structural basis for treating tumor necrosis factor alpha (TNFalpha)-associated diseases with the therapeutic antibody infliximab"
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/23504311/"
+        ]
+      }
+    },
+    {
+      "pdb_id": "4TSV",
+      "deposited_file": "4TSV.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/4TSV",
+      "sifts_mapping_file": "mappings/4TSV.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            84,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            150
+          ],
+          "identity_to_canonical": 0.98,
+          "coverage_of_canonical": 0.644
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "5MU8",
+      "deposited_file": "5MU8.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/5MU8",
+      "sifts_mapping_file": "mappings/5MU8.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "D",
+          "author_chain_id": "D",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "E",
+          "author_chain_id": "F",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "F",
+          "author_chain_id": "G",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "G",
+          "author_chain_id": "H",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "H",
+          "author_chain_id": "I",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "I",
+          "author_chain_id": "J",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "J",
+          "author_chain_id": "K",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "K",
+          "author_chain_id": "L",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "L",
+          "author_chain_id": "M",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "M",
+          "author_chain_id": "N",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "N",
+          "author_chain_id": "O",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "O",
+          "author_chain_id": "P",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "P",
+          "author_chain_id": "Q",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "Q",
+          "author_chain_id": "R",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "R",
+          "author_chain_id": "S",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "S",
+          "author_chain_id": "T",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "T",
+          "author_chain_id": "U",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "U",
+          "author_chain_id": "V",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "V",
+          "author_chain_id": "W",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "W",
+          "author_chain_id": "X",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "X",
+          "author_chain_id": "Y",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "Y",
+          "author_chain_id": "Z",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "Z",
+          "author_chain_id": "a",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "AA",
+          "author_chain_id": "b",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "BA",
+          "author_chain_id": "c",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "CA",
+          "author_chain_id": "d",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "DA",
+          "author_chain_id": "e",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "EA",
+          "author_chain_id": "f",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "FA",
+          "author_chain_id": "g",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "GA",
+          "author_chain_id": "h",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "HA",
+          "author_chain_id": "i",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "IA",
+          "author_chain_id": "j",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "JA",
+          "author_chain_id": "k",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "KA",
+          "author_chain_id": "l",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "LA",
+          "author_chain_id": "m",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "MA",
+          "author_chain_id": "n",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "NA",
+          "author_chain_id": "o",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "OA",
+          "author_chain_id": "p",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "PA",
+          "author_chain_id": "q",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "QA",
+          "author_chain_id": "r",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "RA",
+          "author_chain_id": "s",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "SA",
+          "author_chain_id": "t",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "TA",
+          "author_chain_id": "u",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "UA",
+          "author_chain_id": "v",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "VA",
+          "author_chain_id": "w",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            159
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "5TSW",
+      "deposited_file": "5TSW.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/5TSW",
+      "sifts_mapping_file": "mappings/5TSW.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            84,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            150
+          ],
+          "identity_to_canonical": 0.98,
+          "coverage_of_canonical": 0.644
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            84,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            150
+          ],
+          "identity_to_canonical": 0.98,
+          "coverage_of_canonical": 0.644
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            84,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            150
+          ],
+          "identity_to_canonical": 0.98,
+          "coverage_of_canonical": 0.644
+        },
+        {
+          "label_asym_id": "D",
+          "author_chain_id": "D",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            84,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            150
+          ],
+          "identity_to_canonical": 0.98,
+          "coverage_of_canonical": 0.644
+        },
+        {
+          "label_asym_id": "E",
+          "author_chain_id": "E",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            84,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            150
+          ],
+          "identity_to_canonical": 0.98,
+          "coverage_of_canonical": 0.644
+        },
+        {
+          "label_asym_id": "F",
+          "author_chain_id": "F",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            84,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            150
+          ],
+          "identity_to_canonical": 0.98,
+          "coverage_of_canonical": 0.644
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "5UUI",
+      "deposited_file": "5UUI.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/5UUI",
+      "sifts_mapping_file": "mappings/5UUI.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 0.99,
+          "coverage_of_canonical": 0.674
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "5WUX",
+      "deposited_file": "5WUX.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/5WUX",
+      "sifts_mapping_file": "mappings/5WUX.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "G",
+          "author_chain_id": "E",
+          "entity_id": "3",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "H",
+          "author_chain_id": "F",
+          "entity_id": "3",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "I",
+          "author_chain_id": "G",
+          "entity_id": "3",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        }
+      ],
+      "partner_review": {
+        "classification": "conventional_vh_vl_antibody",
+        "reason": "Retain under the operator-approved conventional VH/VL antibody exception. Certolizumab: humanized therapeutic antibody Fab.",
+        "citation_titles": [
+          "Molecular Basis for the Neutralization of Tumor Necrosis Factor alpha by Certolizumab Pegol in the Treatment of Inflammatory Autoimmune Diseases"
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/28124979/"
+        ]
+      }
+    },
+    {
+      "pdb_id": "5YOY",
+      "deposited_file": "5YOY.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/5YOY",
+      "sifts_mapping_file": "mappings/5YOY.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            76,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            8,
+            165
+          ],
+          "identity_to_canonical": 0.95,
+          "coverage_of_canonical": 0.678
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            76,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            8,
+            165
+          ],
+          "identity_to_canonical": 0.95,
+          "coverage_of_canonical": 0.678
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            76,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            8,
+            165
+          ],
+          "identity_to_canonical": 0.95,
+          "coverage_of_canonical": 0.678
+        },
+        {
+          "label_asym_id": "J",
+          "author_chain_id": "J",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            76,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            8,
+            165
+          ],
+          "identity_to_canonical": 0.95,
+          "coverage_of_canonical": 0.678
+        },
+        {
+          "label_asym_id": "K",
+          "author_chain_id": "K",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            76,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            8,
+            165
+          ],
+          "identity_to_canonical": 0.95,
+          "coverage_of_canonical": 0.678
+        },
+        {
+          "label_asym_id": "L",
+          "author_chain_id": "L",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            76,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            8,
+            165
+          ],
+          "identity_to_canonical": 0.95,
+          "coverage_of_canonical": 0.678
+        }
+      ],
+      "partner_review": {
+        "reason": "Golimumab Fv: immunization-derived fully human variable regions; Fv format and expression tags alone do not establish binder engineering.",
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/20635999/",
+          "https://pubmed.ncbi.nlm.nih.gov/29575262/"
+        ],
+        "classification": "conventional_vh_vl_antibody"
+      }
+    },
+    {
+      "pdb_id": "6OOY",
+      "deposited_file": "6OOY.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/6OOY",
+      "sifts_mapping_file": "mappings/6OOY.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "6OOZ",
+      "deposited_file": "6OOZ.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/6OOZ",
+      "sifts_mapping_file": "mappings/6OOZ.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            157
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "6OP0",
+      "deposited_file": "6OP0.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/6OP0",
+      "sifts_mapping_file": "mappings/6OP0.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "6RMJ",
+      "deposited_file": "6RMJ.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/6RMJ",
+      "sifts_mapping_file": "mappings/6RMJ.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            7,
+            163
+          ],
+          "identity_to_canonical": 0.98,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            7,
+            163
+          ],
+          "identity_to_canonical": 0.98,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            7,
+            163
+          ],
+          "identity_to_canonical": 0.98,
+          "coverage_of_canonical": 0.674
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "6X81",
+      "deposited_file": "6X81.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/6X81",
+      "sifts_mapping_file": "mappings/6X81.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "D",
+          "author_chain_id": "D",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "E",
+          "author_chain_id": "E",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "F",
+          "author_chain_id": "F",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "6X82",
+      "deposited_file": "6X82.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/6X82",
+      "sifts_mapping_file": "mappings/6X82.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "D",
+          "author_chain_id": "D",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "E",
+          "author_chain_id": "E",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "F",
+          "author_chain_id": "F",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "6X83",
+      "deposited_file": "6X83.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/6X83",
+      "sifts_mapping_file": "mappings/6X83.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "D",
+          "author_chain_id": "D",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "E",
+          "author_chain_id": "E",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "F",
+          "author_chain_id": "F",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "6X85",
+      "deposited_file": "6X85.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/6X85",
+      "sifts_mapping_file": "mappings/6X85.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "D",
+          "author_chain_id": "D",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "E",
+          "author_chain_id": "E",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "F",
+          "author_chain_id": "F",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "6X86",
+      "deposited_file": "6X86.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/6X86",
+      "sifts_mapping_file": "mappings/6X86.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "D",
+          "author_chain_id": "D",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "E",
+          "author_chain_id": "E",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "F",
+          "author_chain_id": "F",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "7JRA",
+      "deposited_file": "7JRA.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/7JRA",
+      "sifts_mapping_file": "mappings/7JRA.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            4,
+            160
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            4,
+            160
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            4,
+            160
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "7KP9",
+      "deposited_file": "7KP9.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/7KP9",
+      "sifts_mapping_file": "mappings/7KP9.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "7KPA",
+      "deposited_file": "7KPA.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/7KPA",
+      "sifts_mapping_file": "mappings/7KPA.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "7KPB",
+      "deposited_file": "7KPB.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/7KPB",
+      "sifts_mapping_file": "mappings/7KPB.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        }
+      ],
+      "partner_review": {
+        "classification": "conventional_vh_vl_antibody",
+        "reason": "Retain under the operator-approved conventional VH/VL antibody exception. CA1974: rat variable domains engineered onto mouse constant domains (Methods, PMID 33495445).",
+        "citation_titles": [
+          "A conformation-selective monoclonal antibody against a small molecule-stabilised signalling-deficient form of TNF"
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/33495445/"
+        ],
+        "methods_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7835358/"
+      }
+    },
+    {
+      "pdb_id": "8ZUI",
+      "deposited_file": "8ZUI.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/8ZUI",
+      "sifts_mapping_file": "mappings/8ZUI.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            4,
+            160
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            4,
+            160
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            4,
+            160
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "G",
+          "author_chain_id": "G",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            4,
+            160
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "H",
+          "author_chain_id": "H",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            4,
+            160
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "I",
+          "author_chain_id": "I",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            4,
+            160
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        }
+      ],
+      "partner_review": {
+        "classification": "natural_protein_partner",
+        "reason": "Native ligand/receptor or natural viral binding partner; expression constructs and target mutations do not alone establish engineered binder specificity."
+      }
+    },
+    {
+      "pdb_id": "9OJO",
+      "deposited_file": "9OJO.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/9OJO",
+      "sifts_mapping_file": "mappings/9OJO.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "9OJS",
+      "deposited_file": "9OJS.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/9OJS",
+      "sifts_mapping_file": "mappings/9OJS.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "9OJY",
+      "deposited_file": "9OJY.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/9OJY",
+      "sifts_mapping_file": "mappings/9OJY.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "D",
+          "author_chain_id": "D",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "E",
+          "author_chain_id": "E",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "F",
+          "author_chain_id": "F",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "9OK6",
+      "deposited_file": "9OK6.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/9OK6",
+      "sifts_mapping_file": "mappings/9OK6.json",
+      "tnf_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "D",
+          "author_chain_id": "D",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "E",
+          "author_chain_id": "E",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        },
+        {
+          "label_asym_id": "F",
+          "author_chain_id": "F",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            77,
+            233
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            158
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.674
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    }
+  ],
+  "binder_exclusion_review": {
+    "reviewed_on": "2026-11-03",
+    "reviewed_source_commit": "8f7a21fbaf28a8a5dd46ba7dd52db3847d841a5a",
+    "policy": "Retain complete deposited structures containing folded human TNF-alpha soluble-domain sequence overlapping canonical P01375 residues 77-233, including target variants, tags, fusion partners, altered target oligomers and coordinate omissions. Apply the TREM2/EGFR/VEGF-A antibody precedents: retain conventional VH/VL antibodies including synthetic-library/phage-selected, affinity-matured, humanized, chimeric, Fab/Fv/scFv and bispecific-derived formats. Exclude designed non-antibody binders and all single-domain antibodies, including multivalent constructs of single-domain binding units, consistent with the BHRF1 BINDI exclusion and the remaining report guidance. Retain natural protein partners and small molecules. Keep the fixed canonical scoring trimer separate. Do not select entries to match Anthropic counts or infer an unpublished date cutoff.",
+    "supersedes": "The earlier strict 31-entry TNF-alpha curation in notes/history/target-exclusions-20261103.md.",
+    "precedent_sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8575122/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12351705/",
+      "https://www.rcsb.org/structure/4OYD"
+    ],
+    "candidate_search_url": "https://www.ebi.ac.uk/pdbe/api/mappings/all_isoforms/P01375",
+    "candidate_pdb_ids": [
+      "1A8M",
+      "1TNF",
+      "21TV",
+      "21TW",
+      "2AZ5",
+      "2E7A",
+      "2TUN",
+      "2ZJC",
+      "2ZPX",
+      "3ALQ",
+      "3IT8",
+      "3L9J",
+      "3WD5",
+      "4G3Y",
+      "4TSV",
+      "4TWT",
+      "5M2I",
+      "5M2J",
+      "5M2M",
+      "5MU8",
+      "5TSW",
+      "5UUI",
+      "5WUX",
+      "5YOY",
+      "6OOY",
+      "6OOZ",
+      "6OP0",
+      "6RMJ",
+      "6X81",
+      "6X82",
+      "6X83",
+      "6X85",
+      "6X86",
+      "7JRA",
+      "7KP9",
+      "7KPA",
+      "7KPB",
+      "7TA3",
+      "7TA6",
+      "8Z8M",
+      "8ZUI",
+      "9BN7",
+      "9DJW",
+      "9OJO",
+      "9OJS",
+      "9OJY",
+      "9OK6"
+    ],
+    "out_of_scope_fragment_entries": [
+      "4Y6O",
+      "7ASY",
+      "7AT7",
+      "7ATB",
+      "7QLF"
+    ],
+    "nonhuman_sequence_search_hits": [
+      "8KB6",
+      "9JEC"
+    ],
+    "excluded_entries": [
+      {
+        "pdb_id": "21TV",
+        "classification": "single_domain_antibody",
+        "reason": "Ozoralizumab consists of single-domain antibody binding units; multivalency and albumin binding do not qualify it for the conventional VH/VL exception.",
+        "rcsb_url": "https://www.rcsb.org/structure/21TV",
+        "deposited_title": "Cryo-EM structure of the TNF-alpha-Ozoralizumab (OZR)-HSA complex",
+        "citation_titles": [
+          "Cryo-EM elucidates the interaction mechanism of ozoralizumab, a humanized anti-TNF alpha NANOBODY&#174; compound."
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/41935434/"
+        ]
+      },
+      {
+        "pdb_id": "21TW",
+        "classification": "single_domain_antibody",
+        "reason": "TNF30 single-domain antibody units derived from ozoralizumab.",
+        "rcsb_url": "https://www.rcsb.org/structure/21TW",
+        "deposited_title": "Cryo-EM structure of TNF-alpha in complex with two anti-TNF-alpha nanobodies, TNF30, derived from the TNF-alpha inhibitor Ozoralizumab (OZR)",
+        "citation_titles": [
+          "Cryo-EM elucidates the interaction mechanism of ozoralizumab, a humanized anti-TNF alpha NANOBODY&#174; compound."
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/41935434/"
+        ]
+      },
+      {
+        "pdb_id": "3L9J",
+        "classification": "designed_non_antibody_binder",
+        "reason": "Engineered tetranectin C-type lectin scaffold with randomized binding loops.",
+        "rcsb_url": "https://www.rcsb.org/structure/3L9J",
+        "deposited_title": "Selection of a novel highly specific TNFalpha antagonist: Insight from the crystal structure of the antagonist-TNFalpha complex",
+        "citation_titles": [
+          "Selection of a novel and highly specific TNF{alpha} antagonist: insight from the crystal structure of the antagonist-TNF{alpha} complex"
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/20179326/"
+        ],
+        "omitted_source_files": {
+          "pdb/3L9J.cif": {
+            "sha256": "c9e5e867162fe52794bfe2c6e6c6719d6d82bd47cbb9fdc1e2c98c9849b323ce",
+            "bytes": 303521,
+            "source_url": "https://files.rcsb.org/download/3L9J.cif"
+          },
+          "pdb/mappings/3L9J.json": {
+            "sha256": "d563475a6dfefe15d36986f01bfbcc460de07f8c59e1aee6cad9ca41aedb6b81",
+            "bytes": 1102,
+            "source_url": null
+          }
+        }
+      },
+      {
+        "pdb_id": "4TWT",
+        "classification": "designed_non_antibody_binder",
+        "reason": "Designed semi-synthetic bicyclic peptide M21.",
+        "rcsb_url": "https://www.rcsb.org/structure/4TWT",
+        "deposited_title": "Human TNFa dimer in complex with the semi-synthetic bicyclic peptide M21",
+        "citation_titles": [
+          "Subunit disassembly and inhibition of TNF alpha by a semi-synthetic bicyclic peptide."
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/25614525/"
+        ],
+        "omitted_source_files": {
+          "pdb/4TWT.cif": {
+            "sha256": "ca7052387137f8e4b7ade261731a6387f465042fb9ff2d0c36d447671e908b83",
+            "bytes": 530161,
+            "source_url": "https://files.rcsb.org/download/4TWT.cif"
+          },
+          "pdb/mappings/4TWT.json": {
+            "sha256": "9c9986523a2307da3636a5a2d407375d988e3142dd2c5261caede37b3ecad312",
+            "bytes": 1873,
+            "source_url": null
+          }
+        }
+      },
+      {
+        "pdb_id": "5M2I",
+        "classification": "single_domain_antibody",
+        "reason": "Llama VHH1 single-domain antibody.",
+        "rcsb_url": "https://www.rcsb.org/structure/5M2I",
+        "deposited_title": "Structure of human Tumor Necrosis Factor (TNF) in complex with the Llama VHH1",
+        "citation_titles": [
+          "Bivalent Llama Single-Domain Antibody Fragments against Tumor Necrosis Factor Have Picomolar Potencies due to Intramolecular Interactions."
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/28824615/"
+        ]
+      },
+      {
+        "pdb_id": "5M2J",
+        "classification": "single_domain_antibody",
+        "reason": "Llama VHH2 single-domain antibody, established by the primary study despite the misleading deposited scFv entity description.",
+        "rcsb_url": "https://www.rcsb.org/structure/5M2J",
+        "deposited_title": "Complex between human TNF alpha and Llama VHH2",
+        "citation_titles": [
+          "Bivalent Llama Single-Domain Antibody Fragments against Tumor Necrosis Factor Have Picomolar Potencies due to Intramolecular Interactions."
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/28824615/"
+        ]
+      },
+      {
+        "pdb_id": "5M2M",
+        "classification": "single_domain_antibody",
+        "reason": "Llama VHH3 single-domain antibody.",
+        "rcsb_url": "https://www.rcsb.org/structure/5M2M",
+        "deposited_title": "Complex between human TNF alpha and Llama VHH3",
+        "citation_titles": [
+          "Bivalent Llama Single-Domain Antibody Fragments against Tumor Necrosis Factor Have Picomolar Potencies due to Intramolecular Interactions."
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/28824615/"
+        ]
+      },
+      {
+        "pdb_id": "7TA3",
+        "classification": "designed_non_antibody_binder",
+        "reason": "Designed alpha-peptide-3 antagonist.",
+        "rcsb_url": "https://www.rcsb.org/structure/7TA3",
+        "deposited_title": "Trimer-to-Monomer Disruption of Tumor Necrosis Factor-alpha (TNF-alpha) by alpha-peptide-3",
+        "citation_titles": [
+          "Trimer-to-Monomer Disruption Mechanism for a Potent, Protease-Resistant Antagonist of Tumor Necrosis Factor-alpha Signaling."
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/35613436/"
+        ],
+        "omitted_source_files": {
+          "pdb/7TA3.cif": {
+            "sha256": "6e64c5c691669333ee1ff516c2fc0b0529bdc95743d2652e259ff565a28c03fe",
+            "bytes": 846857,
+            "source_url": "https://files.rcsb.org/download/7TA3.cif"
+          },
+          "pdb/mappings/7TA3.json": {
+            "sha256": "246319d29c3785e91697f096439f2a6138de7bd6660e43fb9e1faaacf92fa78d",
+            "bytes": 1005,
+            "source_url": null
+          }
+        }
+      },
+      {
+        "pdb_id": "7TA6",
+        "classification": "designed_non_antibody_binder",
+        "reason": "Designed unnatural alpha/beta-peptide-1 antagonist.",
+        "rcsb_url": "https://www.rcsb.org/structure/7TA6",
+        "deposited_title": "Trimer-to-Monomer Disruption of Tumor Necrosis Factor-alpha (TNF-alpha) by unnatural alpha/beta-peptide-1",
+        "citation_titles": [
+          "Trimer-to-Monomer Disruption Mechanism for a Potent, Protease-Resistant Antagonist of Tumor Necrosis Factor-alpha Signaling."
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/35613436/"
+        ],
+        "omitted_source_files": {
+          "pdb/7TA6.cif": {
+            "sha256": "09ce9eed19b4390be25c1f8c548b7ffbc557d577e25692b1079bf225e527e407",
+            "bytes": 2973019,
+            "source_url": "https://files.rcsb.org/download/7TA6.cif"
+          },
+          "pdb/mappings/7TA6.json": {
+            "sha256": "9c9ccf8db31c7f8e96f5cdf3a4744b9d9f977ebea896ca688c2dbc0f81705ac6",
+            "bytes": 3609,
+            "source_url": null
+          }
+        }
+      },
+      {
+        "pdb_id": "8Z8M",
+        "classification": "single_domain_antibody",
+        "reason": "Ozoralizumab TNF30 VHH single-domain antibody.",
+        "rcsb_url": "https://www.rcsb.org/structure/8Z8M",
+        "deposited_title": "Crystal structure of human TNF alpha in complex with TNF30(VHH) domain of ozoralizumab",
+        "citation_titles": [
+          "Structural design of the anti-TNF alpha therapeutic NANOBODY&#174; compound, ozoralizumab, to support its potent and sustained clinical efficacy."
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/39083975/"
+        ]
+      },
+      {
+        "pdb_id": "9BN7",
+        "classification": "single_domain_antibody",
+        "reason": "Shark VNAR C4 single-domain antibody.",
+        "rcsb_url": "https://www.rcsb.org/structure/9BN7",
+        "deposited_title": "X-ray crystal structure of TNFa-VNAR C4 complex",
+        "citation_titles": [
+          "The structural basis for the selective antagonism of soluble TNF-alpha by shark variable new antigen receptors."
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/41318641/"
+        ]
+      },
+      {
+        "pdb_id": "9DJW",
+        "classification": "single_domain_antibody",
+        "reason": "Shark VNAR D1 single-domain antibody.",
+        "rcsb_url": "https://www.rcsb.org/structure/9DJW",
+        "deposited_title": "X-ray crystal structure of TNFa-VNAR D1 complex",
+        "citation_titles": [
+          "The structural basis for the selective antagonism of soluble TNF-alpha by shark variable new antigen receptors."
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/41318641/"
+        ]
+      }
+    ]
+  },
+  "binder_exclusion_exception": "Conventional VH/VL antibody selection and engineering are accepted by operator decision, generalizing the documented TREM2/EGFR/VEGF-A precedents. Designed non-antibody binders and single-domain antibodies remain excluded."
+}

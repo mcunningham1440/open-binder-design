@@ -1,0 +1,31 @@
+{
+ "5xwd": {
+  "UniProt": {
+   "P00533": {
+    "name": "EGFR_HUMAN",
+    "mappings": [
+     {
+      "entity_id": 1,
+      "chain_id": "A",
+      "struct_asym_id": "A",
+      "unp_start": 1,
+      "unp_end": 643,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 643
+      },
+      "identity": 0.98,
+      "coverage": 0.522
+     }
+    ],
+    "identifier": "EGFR_HUMAN"
+   }
+  }
+ }
+}

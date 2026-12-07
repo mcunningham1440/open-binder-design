@@ -1,0 +1,150 @@
+{
+  "target": "Epstein-Barr virus BHRF1",
+  "created_at_utc": "2026-10-14T23:44:34.197763+00:00",
+  "uniprot_accession": "P03182",
+  "uniprot_entry_audit": {
+    "firstPublicDate": "1986-07-21",
+    "lastAnnotationUpdateDate": "2026-09-02",
+    "lastSequenceUpdateDate": "1986-07-21",
+    "entryVersion": 145,
+    "sequenceVersion": 1
+  },
+  "scoring_construct": {
+    "file": "scoring_construct.fasta",
+    "residues_one_based_inclusive": [
+      2,
+      158
+    ],
+    "length": 157,
+    "msa": "msa/scoring_construct.a3m"
+  },
+  "selected_pdb_ids": [
+    "1Q59",
+    "2V6Q",
+    "2WH6",
+    "2XPX",
+    "7P33",
+    "7P9W",
+    "8SM5"
+  ],
+  "excluded_pdb_ids": [
+    {
+      "pdb_id": "4OYD",
+      "reason": "Computationally designed BINDI inhibitor; excluded under the report binder-exclusion rule."
+    }
+  ],
+  "binder_exclusion_rule_ignored": false,
+  "anthropic_original_manifest_confirmed": false,
+  "files": {
+    "msa/colabfold-search.tar.gz": {
+      "sha256": "edca475bf2e4d6b755bfa6cf89064eb856c64abf2938e5f17b8918ce17ef1d1e",
+      "bytes": 2815,
+      "source_url": "https://api.colabfold.com/result/download/f-B3f1BEcWn0Me9eKCV1_JC475_iFiMhn1olqA"
+    },
+    "msa/scoring_construct.a3m": {
+      "sha256": "03498f3feca9ad5125f3fd9a36cd7010236ae1ffc4e07100435dddacdd394f7a",
+      "bytes": 2746,
+      "source_url": null
+    },
+    "msa/scoring_construct.meta.json": {
+      "sha256": "e670d26ab01b4bb1426e6c42d4595751ede74dd4ef4c5d1f32ea01cdef70097e",
+      "bytes": 4777,
+      "source_url": null
+    },
+    "pdb/1Q59.cif": {
+      "sha256": "267b11ece36b2d09b56995ce1b5f5b92ce7630790d750960dde7265e1d8435c5",
+      "bytes": 289174,
+      "source_url": "https://files.rcsb.org/download/1Q59.cif"
+    },
+    "pdb/2V6Q.cif": {
+      "sha256": "8ff9a8338207acfea22f62735ff5b0e558a13c7d6128754a1cf94b306f9a7d95",
+      "bytes": 325919,
+      "source_url": "https://files.rcsb.org/download/2V6Q.cif"
+    },
+    "pdb/2WH6.cif": {
+      "sha256": "149d06ba396c29129b810e54137ddb9f9c193eaf23e08ff89a158a1063b40ad9",
+      "bytes": 229144,
+      "source_url": "https://files.rcsb.org/download/2WH6.cif"
+    },
+    "pdb/2XPX.cif": {
+      "sha256": "6ca0d72bb3f0ac6d499f9d3947ec2822b6ea4a213a7b48760fe8ea0841e70500",
+      "bytes": 351173,
+      "source_url": "https://files.rcsb.org/download/2XPX.cif"
+    },
+    "pdb/7P33.cif": {
+      "sha256": "c9f9c379ff1b7e9d34c37d746888c8d52bdb5629e1b28cc42f859eaba2fd039c",
+      "bytes": 1556382,
+      "source_url": "https://files.rcsb.org/download/7P33.cif"
+    },
+    "pdb/7P9W.cif": {
+      "sha256": "fc96bba0d385a6cecfc7014758e40788b437dee1b09c88c90bb5b6e7be34e4c1",
+      "bytes": 530200,
+      "source_url": "https://files.rcsb.org/download/7P9W.cif"
+    },
+    "pdb/8SM5.cif": {
+      "sha256": "153a40792f6be9042467a5b928b94f4cc29a9690c29ff87787abb95c013605ac",
+      "bytes": 1163342,
+      "source_url": "https://files.rcsb.org/download/8SM5.cif"
+    },
+    "pdb/INDEX.json": {
+      "sha256": "5d01183b3e5c1add329c9f43ff7999bb2142f4fc8b0a42bd545bafbbc9aec941",
+      "bytes": 62615,
+      "source_url": null
+    },
+    "pdb/mappings/1Q59.json": {
+      "sha256": "de1e22e7fe0b69f395e83628f0b240345217f8423f87300e354b7413f2384eb0",
+      "bytes": 368,
+      "source_url": "https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/1q59"
+    },
+    "pdb/mappings/2V6Q.json": {
+      "sha256": "9e3499df3398cfdf941f875ed58014c069962d3597c40ac7b2aef84cae2e7f97",
+      "bytes": 724,
+      "source_url": "https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/2v6q"
+    },
+    "pdb/mappings/2WH6.json": {
+      "sha256": "558218e079c02128ced771283b06bd20c067e8839268a227a1939bc71b5c598e",
+      "bytes": 726,
+      "source_url": "https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/2wh6"
+    },
+    "pdb/mappings/2XPX.json": {
+      "sha256": "2ddb002429efcbcbf864a164e1be4a138a30b7338cc39fb13870b3fde9fce805",
+      "bytes": 722,
+      "source_url": "https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/2xpx"
+    },
+    "pdb/mappings/7P33.json": {
+      "sha256": "ada5fe825e0ad0f97a21412539b21bc2ad5dcf11c162d26082c515c9490ca6b1",
+      "bytes": 2976,
+      "source_url": "https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/7p33"
+    },
+    "pdb/mappings/7P9W.json": {
+      "sha256": "04ae2b82a80b23a9a9815e4ca58f177b805b206c8530c8402ea66a7759379039",
+      "bytes": 726,
+      "source_url": "https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/7p9w"
+    },
+    "pdb/mappings/8SM5.json": {
+      "sha256": "fae3c2e9229fe5a2ed128f0edf9cb925c147a45e648dbe1f22fc328cb944a88a",
+      "bytes": 2940,
+      "source_url": "https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/8sm5"
+    },
+    "scoring_construct.fasta": {
+      "sha256": "ce9aea4520083294cc1f88abf40912cff7db01fc220e6728cc9b551a532f2b69",
+      "bytes": 206,
+      "source_url": null
+    },
+    "uniprot/P03182.fasta": {
+      "sha256": "5eeadead94aacf7968e9af758cb45a344368b1b5390cdd2dd05f84d70e46a821",
+      "bytes": 307,
+      "source_url": "https://rest.uniprot.org/uniprotkb/P03182.fasta"
+    },
+    "uniprot/P03182.json": {
+      "sha256": "09185131e9b123016184218704e816eb03960528105048fab2dad8bfb7f6f010",
+      "bytes": 23190,
+      "source_url": "https://rest.uniprot.org/uniprotkb/P03182.json"
+    },
+    "uniprot/P03182.txt": {
+      "sha256": "bf7c623538a5a909f2c03e128333b1459541c3f2d7e38117417cccabf540a430",
+      "bytes": 12166,
+      "source_url": "https://rest.uniprot.org/uniprotkb/P03182.txt"
+    }
+  }
+}

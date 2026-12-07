@@ -1,0 +1,31 @@
+{
+ "4kzn": {
+  "UniProt": {
+   "P15692": {
+    "name": "VEGFA_HUMAN",
+    "mappings": [
+     {
+      "entity_id": 1,
+      "chain_id": "A",
+      "struct_asym_id": "A",
+      "unp_start": 219,
+      "unp_end": 315,
+      "start": {
+       "author_residue_number": 13,
+       "author_insertion_code": "",
+       "residue_number": 8
+      },
+      "end": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 104
+      },
+      "identity": 1.0,
+      "coverage": 0.246
+     }
+    ],
+    "identifier": "VEGFA_HUMAN"
+   }
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "6aru": {
+  "UniProt": {
+   "P00533": {
+    "name": "EGFR_HUMAN",
+    "mappings": [
+     {
+      "entity_id": 1,
+      "chain_id": "A",
+      "struct_asym_id": "A",
+      "unp_start": 25,
+      "unp_end": 640,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 616
+      },
+      "identity": 1.0,
+      "coverage": 0.519
+     }
+    ],
+    "identifier": "EGFR_HUMAN"
+   },
+   "Q8TCD0": {
+    "name": "Q8TCD0_HUMAN",
+    "mappings": [
+     {
+      "entity_id": 2,
+      "chain_id": "B",
+      "struct_asym_id": "B",
+      "unp_start": 21,
+      "unp_end": 239,
+      "start": {
+       "author_residue_number": 1,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 214
+      },
+      "identity": 0.75,
+      "coverage": 0.977
+     }
+    ],
+    "identifier": "Q8TCD0_HUMAN"
+   },
+   "P0DOX5": {
+    "name": "IGG1_HUMAN",
+    "mappings": [
+     {
+      "entity_id": 3,
+      "chain_id": "C",
+      "struct_asym_id": "C",
+      "unp_start": 1,
+      "unp_end": 105,
+      "start": {
+       "author_residue_number": 1,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": 104,
+       "author_insertion_code": "",
+       "residue_number": 104
+      },
+      "identity": 0.74,
+      "coverage": 0.492
+     },
+     {
+      "entity_id": 3,
+      "chain_id": "C",
+      "struct_asym_id": "C",
+      "unp_start": 106,
+      "unp_end": 222,
+      "start": {
+       "author_residue_number": 106,
+       "author_insertion_code": "",
+       "residue_number": 106
+      },
+      "end": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 222
+      },
+      "identity": 0.74,
+      "coverage": 0.492
+     }
+    ],
+    "identifier": "IGG1_HUMAN"
+   }
+  }
+ }
+}

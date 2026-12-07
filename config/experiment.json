@@ -1,0 +1,32 @@
+{
+  "account": "123456789012",
+  "region": "us-west-2",
+  "instance_type": "p5.4xlarge",
+  "gpu_source": {
+    "type": "on_demand"
+  },
+  "thread": "example-trem2-kimi-k3",
+  "design_budget_seconds": 86400,
+  "num_designs": 30,
+  "continuations": 4,
+  "evaluation_seconds_per_design": {
+    "trem2": 420,
+    "bhrf1": 240,
+    "tnfa": 720,
+    "vegfa": 360,
+    "egfr": 1440
+  },
+  "validation_timeout_seconds": 10800,
+  "instance_lifetime_hours": 32,
+  "model": "us.moonshotai.kimi-k3",
+  "bedrock_region": "us-west-2",
+  "brief_file": "agent/prompts/targets/trem2.toml",
+  "evaluation_policy": "config/evaluation.json",
+  "target": "trem2",
+  "availability_zones": [
+    "us-west-2a"
+  ],
+  "deployment": "example-trem2",
+  "evaluation_mode": "immediate",
+  "evaluation_archival_reserve_seconds": 2700
+}

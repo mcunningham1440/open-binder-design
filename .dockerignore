@@ -1,0 +1,17 @@
+.git
+.env
+.env.*
+**/.env*
+**/*.pem
+**/*.key
+**/*.crt
+**/credentials.json
+**/node_modules
+**/__pycache__
+.venv
+.open-binder-design
+dev
+notes
+.DS_Store
+build
+dist

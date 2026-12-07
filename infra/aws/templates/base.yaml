@@ -1,0 +1,198 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: Open Binder Design shared network, artifacts, and instance roles
+Parameters:
+  AvailabilityZone:
+    Type: AWS::EC2::AvailabilityZone::Name
+Resources:
+  VPC:
+    Type: AWS::EC2::VPC
+    Properties:
+      CidrBlock: 10.77.0.0/24
+      EnableDnsSupport: true
+      EnableDnsHostnames: true
+  InternetGateway:
+    Type: AWS::EC2::InternetGateway
+  GatewayAttachment:
+    Type: AWS::EC2::VPCGatewayAttachment
+    Properties:
+      VpcId: !Ref VPC
+      InternetGatewayId: !Ref InternetGateway
+  Subnet:
+    Type: AWS::EC2::Subnet
+    Properties:
+      VpcId: !Ref VPC
+      AvailabilityZone: !Ref AvailabilityZone
+      CidrBlock: 10.77.0.0/26
+  RouteTable:
+    Type: AWS::EC2::RouteTable
+    Properties:
+      VpcId: !Ref VPC
+  InternetRoute:
+    Type: AWS::EC2::Route
+    DependsOn: GatewayAttachment
+    Properties:
+      RouteTableId: !Ref RouteTable
+      DestinationCidrBlock: 0.0.0.0/0
+      GatewayId: !Ref InternetGateway
+  RouteAssociation:
+    Type: AWS::EC2::SubnetRouteTableAssociation
+    Properties:
+      SubnetId: !Ref Subnet
+      RouteTableId: !Ref RouteTable
+  WorkerSecurityGroup:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: Outbound only; administration via SSM, no SSH
+      VpcId: !Ref VPC
+      SecurityGroupEgress:
+        - IpProtocol: '-1'
+          CidrIp: 0.0.0.0/0
+  Artifacts:
+    Type: AWS::S3::Bucket
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault:
+              SSEAlgorithm: AES256
+      VersioningConfiguration:
+        Status: Enabled
+      LifecycleConfiguration:
+        Rules:
+          - Id: OldVersions
+            Status: Enabled
+            NoncurrentVersionExpiration:
+              NoncurrentDays: 7
+  ArtifactsPolicy:
+    Type: AWS::S3::BucketPolicy
+    Properties:
+      Bucket: !Ref Artifacts
+      PolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Deny
+            Principal: '*'
+            Action: s3:*
+            Resource: [!GetAtt Artifacts.Arn, !Sub '${Artifacts.Arn}/*']
+            Condition:
+              Bool:
+                aws:SecureTransport: 'false'
+  TracingSecret:
+    Type: AWS::SecretsManager::Secret
+    Properties:
+      Description: Open Binder Design worker LangSmith configuration populated by infra/prepare.py
+  ControllerSecret:
+    Type: AWS::SecretsManager::Secret
+    Properties:
+      Description: Open Binder Design controller model provider and LangSmith configuration
+  WorkerRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: ec2.amazonaws.com
+            Action: sts:AssumeRole
+      ManagedPolicyArns:
+        - !Sub arn:${AWS::Partition}:iam::aws:policy/AmazonSSMManagedInstanceCore
+      Policies:
+        - PolicyName: JobWorker
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Effect: Allow
+                Action: s3:GetObject
+                Resource: [!Sub '${Artifacts.Arn}/bootstrap/*', !Sub '${Artifacts.Arn}/jobs/*']
+              - Effect: Allow
+                Action: s3:PutObject
+                Resource: !Sub '${Artifacts.Arn}/jobs/*'
+              - Effect: Allow
+                Action: secretsmanager:GetSecretValue
+                Resource: !Ref TracingSecret
+  WorkerProfile:
+    Type: AWS::IAM::InstanceProfile
+    Properties:
+      Roles: [!Ref WorkerRole]
+  ControllerPolicy:
+    Type: AWS::IAM::ManagedPolicy
+    Properties:
+      Description: Job and reviewed Bedrock controller-model access
+      PolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Action: [bedrock:InvokeModel, bedrock:InvokeModelWithResponseStream, bedrock:GetInferenceProfile]
+            Resource:
+              - !Sub 'arn:${AWS::Partition}:bedrock:${AWS::Region}:${AWS::AccountId}:inference-profile/us.moonshotai.kimi-k3'
+              - !Sub 'arn:${AWS::Partition}:bedrock:us-east-1::foundation-model/moonshotai.kimi-k3'
+              - !Sub 'arn:${AWS::Partition}:bedrock:us-east-2::foundation-model/moonshotai.kimi-k3'
+              - !Sub 'arn:${AWS::Partition}:bedrock:us-west-2::foundation-model/moonshotai.kimi-k3'
+              - !Sub 'arn:${AWS::Partition}:bedrock:${AWS::Region}:${AWS::AccountId}:inference-profile/us.moonshotai.kimi-k3.1'
+              - !Sub 'arn:${AWS::Partition}:bedrock:us-east-1::foundation-model/moonshotai.kimi-k3.1'
+              - !Sub 'arn:${AWS::Partition}:bedrock:us-east-2::foundation-model/moonshotai.kimi-k3.1'
+              - !Sub 'arn:${AWS::Partition}:bedrock:us-west-2::foundation-model/moonshotai.kimi-k3.1'
+              - !Sub 'arn:${AWS::Partition}:bedrock:${AWS::Region}:${AWS::AccountId}:inference-profile/us.zai.glm-5.3'
+              - !Sub 'arn:${AWS::Partition}:bedrock:us-east-1::foundation-model/zai.glm-5.3'
+              - !Sub 'arn:${AWS::Partition}:bedrock:us-east-2::foundation-model/zai.glm-5.3'
+              - !Sub 'arn:${AWS::Partition}:bedrock:us-west-2::foundation-model/zai.glm-5.3'
+          - Effect: Allow
+            Action: [s3:GetObject, s3:PutObject]
+            Resource: !Sub '${Artifacts.Arn}/jobs/*'
+          # S3 needs bucket visibility to return NoSuchKey for an unclaimed
+          # evaluation request, rather than masking its absence as AccessDenied.
+          - Effect: Allow
+            Action: s3:ListBucket
+            Resource: !GetAtt Artifacts.Arn
+  ControllerRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: ec2.amazonaws.com
+            Action: sts:AssumeRole
+      ManagedPolicyArns:
+        - !Ref ControllerPolicy
+        - !Sub arn:${AWS::Partition}:iam::aws:policy/AmazonSSMManagedInstanceCore
+      Policies:
+        - PolicyName: ControllerBootstrap
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Effect: Allow
+                Action: s3:GetObject
+                Resource: !Sub '${Artifacts.Arn}/bootstrap/*'
+              - Effect: Allow
+                Action: secretsmanager:GetSecretValue
+                Resource: !Ref ControllerSecret
+  ControllerProfile:
+    Type: AWS::IAM::InstanceProfile
+    Properties:
+      Roles: [!Ref ControllerRole]
+Outputs:
+  SubnetId:
+    Value: !Ref Subnet
+  SecurityGroupId:
+    Value: !Ref WorkerSecurityGroup
+  WorkerProfile:
+    Value: !Ref WorkerProfile
+  Bucket:
+    Value: !Ref Artifacts
+  SecretArn:
+    Value: !Ref TracingSecret
+  ControllerPolicyArn:
+    Value: !Ref ControllerPolicy
+  ControllerSecretArn:
+    Value: !Ref ControllerSecret
+  ControllerProfile:
+    Value: !Ref ControllerProfile

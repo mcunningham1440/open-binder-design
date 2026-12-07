@@ -1,0 +1,50 @@
+{
+ "9z9f": {
+  "UniProt": {
+   "P00533": {
+    "name": "EGFR_HUMAN",
+    "mappings": [
+     {
+      "entity_id": 3,
+      "chain_id": "G",
+      "struct_asym_id": "E",
+      "unp_start": 25,
+      "unp_end": 645,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 621
+      },
+      "identity": 1.0,
+      "coverage": 0.524
+     },
+     {
+      "entity_id": 3,
+      "chain_id": "K",
+      "struct_asym_id": "F",
+      "unp_start": 25,
+      "unp_end": 645,
+      "start": {
+       "author_residue_number": 1,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 621
+      },
+      "identity": 1.0,
+      "coverage": 0.524
+     }
+    ],
+    "identifier": "EGFR_HUMAN"
+   }
+  }
+ }
+}

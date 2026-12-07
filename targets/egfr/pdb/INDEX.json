@@ -1,0 +1,1891 @@
+{
+ "uniprot_accession": "P00533",
+ "scoring_construct_residues_one_based_inclusive": [
+  25,
+  645
+ ],
+ "source": "PDBe/SIFTS mappings (per-entry, retrieved from https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/<pdb_id>).",
+ "binder_exclusion_rule_ignored": true,
+ "binder_exclusion_exception": "Conventional VH/VL antibody selection and engineering are accepted by operator decision, generalizing the documented TREM2 precedent. Non-antibody designed binders and single-domain antibodies remain excluded.",
+ "excluded_designed_or_sdab_entries": [
+  "3QWQ",
+  "4KRL",
+  "4KRM",
+  "4KRO",
+  "4KRP",
+  "4UIP",
+  "7OM4",
+  "8UKV"
+ ],
+ "excluded_reduced_coordinate_entries": [
+  "9IP8",
+  "9IP9",
+  "9IPA",
+  "9IPC",
+  "9IPD",
+  "9IPE"
+ ],
+ "original_manifest_confirmed": false,
+ "entries": [
+  {
+   "pdb_id": "1IVO",
+   "deposited_file": "1IVO.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/1IVO",
+   "sifts_mapping_file": "mappings/1IVO.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "A",
+     "author_chain_id": "A",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      25,
+      646
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      622
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.524
+    },
+    {
+     "label_asym_id": "B",
+     "author_chain_id": "B",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      25,
+      646
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      622
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.524
+    }
+   ],
+   "partner_review": {
+    "classification": "natural_protein_partner",
+    "reason": "Native ligand/receptor or natural viral binding partner; expression constructs and target mutations do not alone establish engineered binder specificity."
+   }
+  },
+  {
+   "pdb_id": "1MOX",
+   "deposited_file": "1MOX.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/1MOX",
+   "sifts_mapping_file": "mappings/1MOX.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "A",
+     "author_chain_id": "A",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      25,
+      525
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      501
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.422
+    },
+    {
+     "label_asym_id": "B",
+     "author_chain_id": "B",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      25,
+      525
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      501
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.422
+    }
+   ],
+   "partner_review": {
+    "classification": "natural_protein_partner",
+    "reason": "Native ligand/receptor or natural viral binding partner; expression constructs and target mutations do not alone establish engineered binder specificity."
+   }
+  },
+  {
+   "pdb_id": "1NQL",
+   "deposited_file": "1NQL.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/1NQL",
+   "sifts_mapping_file": "mappings/1NQL.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "A",
+     "author_chain_id": "A",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      25,
+      642
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      618
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.521
+    }
+   ],
+   "partner_review": {
+    "classification": "natural_protein_partner",
+    "reason": "Native ligand/receptor or natural viral binding partner; expression constructs and target mutations do not alone establish engineered binder specificity."
+   }
+  },
+  {
+   "pdb_id": "1YY9",
+   "deposited_file": "1YY9.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/1YY9",
+   "sifts_mapping_file": "mappings/1YY9.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "A",
+     "author_chain_id": "A",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      25,
+      642
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      618
+     ],
+     "identity_to_canonical": 0.99,
+     "coverage_of_canonical": 0.521
+    }
+   ],
+   "partner_review": {
+    "classification": "conventional_vh_vl_antibody_retained",
+    "binder": "cetuximab",
+    "reason": "Chimeric antibody; conventional antibody engineering is accepted under the TREM2 precedent.",
+    "sources": [
+     "https://pubmed.ncbi.nlm.nih.gov/15837620/"
+    ]
+   }
+  },
+  {
+   "pdb_id": "3B2U",
+   "deposited_file": "3B2U.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/3B2U",
+   "sifts_mapping_file": "mappings/3B2U.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "C",
+     "author_chain_id": "A",
+     "entity_id": "3",
+     "uniprot_residues_one_based_inclusive": [
+      335,
+      538
+     ],
+     "polymer_residues_one_based_inclusive": [
+      5,
+      208
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.16859504132231404,
+     "sequence_differences_from_canonical": []
+    },
+    {
+     "label_asym_id": "F",
+     "author_chain_id": "B",
+     "entity_id": "3",
+     "uniprot_residues_one_based_inclusive": [
+      335,
+      538
+     ],
+     "polymer_residues_one_based_inclusive": [
+      5,
+      208
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.16859504132231404,
+     "sequence_differences_from_canonical": []
+    },
+    {
+     "label_asym_id": "I",
+     "author_chain_id": "E",
+     "entity_id": "3",
+     "uniprot_residues_one_based_inclusive": [
+      335,
+      538
+     ],
+     "polymer_residues_one_based_inclusive": [
+      5,
+      208
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.16859504132231404,
+     "sequence_differences_from_canonical": []
+    },
+    {
+     "label_asym_id": "L",
+     "author_chain_id": "I",
+     "entity_id": "3",
+     "uniprot_residues_one_based_inclusive": [
+      335,
+      538
+     ],
+     "polymer_residues_one_based_inclusive": [
+      5,
+      208
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.16859504132231404,
+     "sequence_differences_from_canonical": []
+    },
+    {
+     "label_asym_id": "O",
+     "author_chain_id": "M",
+     "entity_id": "3",
+     "uniprot_residues_one_based_inclusive": [
+      335,
+      538
+     ],
+     "polymer_residues_one_based_inclusive": [
+      5,
+      208
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.16859504132231404,
+     "sequence_differences_from_canonical": []
+    },
+    {
+     "label_asym_id": "R",
+     "author_chain_id": "P",
+     "entity_id": "3",
+     "uniprot_residues_one_based_inclusive": [
+      335,
+      538
+     ],
+     "polymer_residues_one_based_inclusive": [
+      5,
+      208
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.16859504132231404,
+     "sequence_differences_from_canonical": []
+    },
+    {
+     "label_asym_id": "U",
+     "author_chain_id": "S",
+     "entity_id": "3",
+     "uniprot_residues_one_based_inclusive": [
+      335,
+      538
+     ],
+     "polymer_residues_one_based_inclusive": [
+      5,
+      208
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.16859504132231404,
+     "sequence_differences_from_canonical": []
+    },
+    {
+     "label_asym_id": "X",
+     "author_chain_id": "V",
+     "entity_id": "3",
+     "uniprot_residues_one_based_inclusive": [
+      335,
+      538
+     ],
+     "polymer_residues_one_based_inclusive": [
+      5,
+      208
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.16859504132231404,
+     "sequence_differences_from_canonical": []
+    }
+   ],
+   "partner_review": {
+    "classification": "conventional_vh_vl_antibody_retained",
+    "binder": "necitumumab/IMC-11F8",
+    "reason": "Domain-III Fab complex; the same antibody is retained in 3B2V.",
+    "sources": [
+     "https://pubmed.ncbi.nlm.nih.gov/18275813/"
+    ]
+   }
+  },
+  {
+   "pdb_id": "3B2V",
+   "deposited_file": "3B2V.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/3B2V",
+   "sifts_mapping_file": "mappings/3B2V.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "C",
+     "author_chain_id": "A",
+     "entity_id": "3",
+     "uniprot_residues_one_based_inclusive": [
+      25,
+      642
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      618
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.521
+    }
+   ],
+   "partner_review": {
+    "classification": "conventional_vh_vl_antibody_retained",
+    "binder": "necitumumab/IMC-11F8",
+    "reason": "Immunization-derived fully human Fab.",
+    "sources": [
+     "https://pubmed.ncbi.nlm.nih.gov/18275813/"
+    ]
+   }
+  },
+  {
+   "pdb_id": "3C09",
+   "deposited_file": "3C09.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/3C09",
+   "sifts_mapping_file": "mappings/3C09.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "C",
+     "author_chain_id": "A",
+     "entity_id": "3",
+     "uniprot_residues_one_based_inclusive": [
+      336,
+      538
+     ],
+     "polymer_residues_one_based_inclusive": [
+      6,
+      208
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.16776859504132233,
+     "sequence_differences_from_canonical": []
+    },
+    {
+     "label_asym_id": "F",
+     "author_chain_id": "D",
+     "entity_id": "3",
+     "uniprot_residues_one_based_inclusive": [
+      336,
+      538
+     ],
+     "polymer_residues_one_based_inclusive": [
+      6,
+      208
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.16776859504132233,
+     "sequence_differences_from_canonical": []
+    }
+   ],
+   "partner_review": {
+    "classification": "conventional_vh_vl_antibody_retained",
+    "binder": "matuzumab",
+    "reason": "Conventional antibody Fab bound to folded domain III.",
+    "sources": [
+     "https://pubmed.ncbi.nlm.nih.gov/18394559/"
+    ]
+   }
+  },
+  {
+   "pdb_id": "3NJP",
+   "deposited_file": "3NJP.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/3NJP",
+   "sifts_mapping_file": "mappings/3NJP.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "A",
+     "author_chain_id": "A",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      25,
+      638
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      614
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.518
+    },
+    {
+     "label_asym_id": "B",
+     "author_chain_id": "B",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      25,
+      638
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      614
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.518
+    }
+   ],
+   "partner_review": {
+    "classification": "natural_protein_partner",
+    "reason": "Native ligand/receptor or natural viral binding partner; expression constructs and target mutations do not alone establish engineered binder specificity."
+   }
+  },
+  {
+   "pdb_id": "3P0Y",
+   "deposited_file": "3P0Y.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/3P0Y",
+   "sifts_mapping_file": "mappings/3P0Y.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "A",
+     "author_chain_id": "A",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      334,
+      538
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      205
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.16942148760330578,
+     "sequence_differences_from_canonical": []
+    }
+   ],
+   "partner_review": {
+    "classification": "conventional_vh_vl_antibody_retained",
+    "binder": "DL11",
+    "reason": "Dual-specific Fab generated by phage-display engineering; synthetic-library selection and antibody engineering are accepted.",
+    "sources": [
+     "https://pubmed.ncbi.nlm.nih.gov/22014573/"
+    ]
+   }
+  },
+  {
+   "pdb_id": "4UV7",
+   "deposited_file": "4UV7.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/4UV7",
+   "sifts_mapping_file": "mappings/4UV7.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "A",
+     "author_chain_id": "A",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      25,
+      645
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      621
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.524
+    }
+   ],
+   "partner_review": {
+    "classification": "conventional_vh_vl_antibody_retained",
+    "binder": "GC1118A",
+    "reason": "Conventional VH/VL Fab; unresolved details of antibody engineering do not alone disqualify it under this policy.",
+    "sources": [
+     "https://pubmed.ncbi.nlm.nih.gov/26586721/"
+    ]
+   }
+  },
+  {
+   "pdb_id": "5SX4",
+   "deposited_file": "5SX4.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/5SX4",
+   "sifts_mapping_file": "mappings/5SX4.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "E",
+     "author_chain_id": "M",
+     "entity_id": "3",
+     "uniprot_residues_one_based_inclusive": [
+      335,
+      525
+     ],
+     "polymer_residues_one_based_inclusive": [
+      5,
+      195
+     ],
+     "identity_to_canonical": 0.9895287958115183,
+     "coverage_of_canonical": 0.1578512396694215,
+     "sequence_differences_from_canonical": [
+      {
+       "uniprot_residue": 352,
+       "canonical": "N",
+       "deposited": "D"
+      },
+      {
+       "uniprot_residue": 444,
+       "canonical": "N",
+       "deposited": "D"
+      }
+     ]
+    },
+    {
+     "label_asym_id": "F",
+     "author_chain_id": "N",
+     "entity_id": "3",
+     "uniprot_residues_one_based_inclusive": [
+      335,
+      525
+     ],
+     "polymer_residues_one_based_inclusive": [
+      5,
+      195
+     ],
+     "identity_to_canonical": 0.9895287958115183,
+     "coverage_of_canonical": 0.1578512396694215,
+     "sequence_differences_from_canonical": [
+      {
+       "uniprot_residue": 352,
+       "canonical": "N",
+       "deposited": "D"
+      },
+      {
+       "uniprot_residue": 444,
+       "canonical": "N",
+       "deposited": "D"
+      }
+     ]
+    }
+   ],
+   "partner_review": {
+    "classification": "conventional_vh_vl_antibody_retained",
+    "binder": "panitumumab",
+    "reason": "Conventional Fab bound to folded domain III; deposited target mutations are recorded separately.",
+    "sources": [
+     "https://pubmed.ncbi.nlm.nih.gov/27658254/"
+    ]
+   }
+  },
+  {
+   "pdb_id": "5SX5",
+   "deposited_file": "5SX5.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/5SX5",
+   "sifts_mapping_file": "mappings/5SX5.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "E",
+     "author_chain_id": "M",
+     "entity_id": "3",
+     "uniprot_residues_one_based_inclusive": [
+      335,
+      525
+     ],
+     "polymer_residues_one_based_inclusive": [
+      5,
+      195
+     ],
+     "identity_to_canonical": 0.9842931937172775,
+     "coverage_of_canonical": 0.1578512396694215,
+     "sequence_differences_from_canonical": [
+      {
+       "uniprot_residue": 352,
+       "canonical": "N",
+       "deposited": "D"
+      },
+      {
+       "uniprot_residue": 444,
+       "canonical": "N",
+       "deposited": "D"
+      },
+      {
+       "uniprot_residue": 492,
+       "canonical": "S",
+       "deposited": "R"
+      }
+     ]
+    },
+    {
+     "label_asym_id": "F",
+     "author_chain_id": "N",
+     "entity_id": "3",
+     "uniprot_residues_one_based_inclusive": [
+      335,
+      525
+     ],
+     "polymer_residues_one_based_inclusive": [
+      5,
+      195
+     ],
+     "identity_to_canonical": 0.9842931937172775,
+     "coverage_of_canonical": 0.1578512396694215,
+     "sequence_differences_from_canonical": [
+      {
+       "uniprot_residue": 352,
+       "canonical": "N",
+       "deposited": "D"
+      },
+      {
+       "uniprot_residue": 444,
+       "canonical": "N",
+       "deposited": "D"
+      },
+      {
+       "uniprot_residue": 492,
+       "canonical": "S",
+       "deposited": "R"
+      }
+     ]
+    }
+   ],
+   "partner_review": {
+    "classification": "conventional_vh_vl_antibody_retained",
+    "binder": "panitumumab",
+    "reason": "Conventional Fab bound to folded domain III including the deposited S468R target variant (canonical S492R).",
+    "sources": [
+     "https://pubmed.ncbi.nlm.nih.gov/27658254/"
+    ]
+   }
+  },
+  {
+   "pdb_id": "5WB7",
+   "deposited_file": "5WB7.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/5WB7",
+   "sifts_mapping_file": "mappings/5WB7.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "A",
+     "author_chain_id": "A",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      25,
+      525
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      501
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.422
+    },
+    {
+     "label_asym_id": "B",
+     "author_chain_id": "B",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      25,
+      525
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      501
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.422
+    },
+    {
+     "label_asym_id": "C",
+     "author_chain_id": "C",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      25,
+      525
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      501
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.422
+    },
+    {
+     "label_asym_id": "D",
+     "author_chain_id": "D",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      25,
+      525
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      501
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.422
+    }
+   ],
+   "partner_review": {
+    "classification": "natural_protein_partner",
+    "reason": "Native ligand/receptor or natural viral binding partner; expression constructs and target mutations do not alone establish engineered binder specificity."
+   }
+  },
+  {
+   "pdb_id": "5WB8",
+   "deposited_file": "5WB8.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/5WB8",
+   "sifts_mapping_file": "mappings/5WB8.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "A",
+     "author_chain_id": "A",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      25,
+      525
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      501
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.422
+    },
+    {
+     "label_asym_id": "D",
+     "author_chain_id": "D",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      25,
+      525
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      501
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.422
+    }
+   ],
+   "partner_review": {
+    "classification": "natural_protein_partner",
+    "reason": "Native ligand/receptor or natural viral binding partner; expression constructs and target mutations do not alone establish engineered binder specificity."
+   }
+  },
+  {
+   "pdb_id": "5XWD",
+   "deposited_file": "5XWD.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/5XWD",
+   "sifts_mapping_file": "mappings/5XWD.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "A",
+     "author_chain_id": "A",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      1,
+      643
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      643
+     ],
+     "identity_to_canonical": 0.98,
+     "coverage_of_canonical": 0.522
+    }
+   ],
+   "partner_review": {
+    "classification": "conventional_vh_vl_antibody_retained",
+    "binder": "059-152",
+    "reason": "Phage-selected conventional VH/VL Fv; accepted consistently with TREM2 synthetic-library scFvs.",
+    "sources": [
+     "https://pubmed.ncbi.nlm.nih.gov/29462206/"
+    ]
+   }
+  },
+  {
+   "pdb_id": "6ARU",
+   "deposited_file": "6ARU.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/6ARU",
+   "sifts_mapping_file": "mappings/6ARU.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "A",
+     "author_chain_id": "A",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      25,
+      640
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      616
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.519
+    }
+   ],
+   "partner_review": {
+    "classification": "conventional_vh_vl_antibody_retained",
+    "binder": "cetuximab mutant",
+    "reason": "Engineered conventional Fab mutant; antibody mutations are accepted consistently with the TREM2 affinity-matured Fab.",
+    "sources": []
+   }
+  },
+  {
+   "pdb_id": "6B3S",
+   "deposited_file": "6B3S.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/6B3S",
+   "sifts_mapping_file": "mappings/6B3S.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "A",
+     "author_chain_id": "A",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      335,
+      538
+     ],
+     "polymer_residues_one_based_inclusive": [
+      5,
+      208
+     ],
+     "identity_to_canonical": 0.9950980392156863,
+     "coverage_of_canonical": 0.16859504132231404,
+     "sequence_differences_from_canonical": [
+      {
+       "uniprot_residue": 492,
+       "canonical": "S",
+       "deposited": "R"
+      }
+     ]
+    },
+    {
+     "label_asym_id": "D",
+     "author_chain_id": "B",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      335,
+      538
+     ],
+     "polymer_residues_one_based_inclusive": [
+      5,
+      208
+     ],
+     "identity_to_canonical": 0.9950980392156863,
+     "coverage_of_canonical": 0.16859504132231404,
+     "sequence_differences_from_canonical": [
+      {
+       "uniprot_residue": 492,
+       "canonical": "S",
+       "deposited": "R"
+      }
+     ]
+    },
+    {
+     "label_asym_id": "G",
+     "author_chain_id": "E",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      335,
+      538
+     ],
+     "polymer_residues_one_based_inclusive": [
+      5,
+      208
+     ],
+     "identity_to_canonical": 0.9950980392156863,
+     "coverage_of_canonical": 0.16859504132231404,
+     "sequence_differences_from_canonical": [
+      {
+       "uniprot_residue": 492,
+       "canonical": "S",
+       "deposited": "R"
+      }
+     ]
+    },
+    {
+     "label_asym_id": "J",
+     "author_chain_id": "I",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      335,
+      538
+     ],
+     "polymer_residues_one_based_inclusive": [
+      5,
+      208
+     ],
+     "identity_to_canonical": 0.9950980392156863,
+     "coverage_of_canonical": 0.16859504132231404,
+     "sequence_differences_from_canonical": [
+      {
+       "uniprot_residue": 492,
+       "canonical": "S",
+       "deposited": "R"
+      }
+     ]
+    }
+   ],
+   "partner_review": {
+    "classification": "conventional_vh_vl_antibody_retained",
+    "binder": "necitumumab",
+    "reason": "Conventional Fab bound to folded domain III with target S468R (canonical S492R).",
+    "sources": [
+     "https://pubmed.ncbi.nlm.nih.gov/29158469/"
+    ]
+   }
+  },
+  {
+   "pdb_id": "7LEN",
+   "deposited_file": "7LEN.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/7LEN",
+   "sifts_mapping_file": "mappings/7LEN.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "A",
+     "author_chain_id": "A",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      25,
+      525
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      501
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.422
+    },
+    {
+     "label_asym_id": "B",
+     "author_chain_id": "B",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      25,
+      525
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      501
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.422
+    }
+   ],
+   "partner_review": {
+    "classification": "natural_protein_partner",
+    "reason": "Native ligand/receptor or natural viral binding partner; expression constructs and target mutations do not alone establish engineered binder specificity."
+   }
+  },
+  {
+   "pdb_id": "7LFR",
+   "deposited_file": "7LFR.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/7LFR",
+   "sifts_mapping_file": "mappings/7LFR.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "A",
+     "author_chain_id": "A",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      25,
+      525
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      501
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.422
+    },
+    {
+     "label_asym_id": "B",
+     "author_chain_id": "B",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      25,
+      525
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      501
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.422
+    }
+   ],
+   "partner_review": {
+    "classification": "natural_protein_partner",
+    "reason": "Native ligand/receptor or natural viral binding partner; expression constructs and target mutations do not alone establish engineered binder specificity."
+   }
+  },
+  {
+   "pdb_id": "7LFS",
+   "deposited_file": "7LFS.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/7LFS",
+   "sifts_mapping_file": "mappings/7LFS.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "A",
+     "author_chain_id": "A",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      25,
+      525
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      501
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.422
+    },
+    {
+     "label_asym_id": "B",
+     "author_chain_id": "B",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      25,
+      525
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      501
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.422
+    },
+    {
+     "label_asym_id": "C",
+     "author_chain_id": "C",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      25,
+      525
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      501
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.422
+    },
+    {
+     "label_asym_id": "D",
+     "author_chain_id": "D",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      25,
+      525
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      501
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.422
+    }
+   ],
+   "partner_review": {
+    "classification": "natural_protein_partner",
+    "reason": "Native ligand/receptor or natural viral binding partner; expression constructs and target mutations do not alone establish engineered binder specificity."
+   }
+  },
+  {
+   "pdb_id": "7SYD",
+   "deposited_file": "7SYD.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/7SYD",
+   "sifts_mapping_file": "mappings/7SYD.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "A",
+     "author_chain_id": "A",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      1,
+      1210
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      1210
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 1.0
+    },
+    {
+     "label_asym_id": "C",
+     "author_chain_id": "B",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      1,
+      1210
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      1210
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 1.0
+    }
+   ],
+   "partner_review": {
+    "classification": "natural_protein_partner",
+    "reason": "Native ligand/receptor or natural viral binding partner; expression constructs and target mutations do not alone establish engineered binder specificity."
+   }
+  },
+  {
+   "pdb_id": "7SYE",
+   "deposited_file": "7SYE.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/7SYE",
+   "sifts_mapping_file": "mappings/7SYE.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "A",
+     "author_chain_id": "A",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      1,
+      1210
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      1210
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 1.0
+    },
+    {
+     "label_asym_id": "B",
+     "author_chain_id": "B",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      1,
+      1210
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      1210
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 1.0
+    }
+   ],
+   "partner_review": {
+    "classification": "natural_protein_partner",
+    "reason": "Native ligand/receptor or natural viral binding partner; expression constructs and target mutations do not alone establish engineered binder specificity."
+   }
+  },
+  {
+   "pdb_id": "7SZ0",
+   "deposited_file": "7SZ0.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/7SZ0",
+   "sifts_mapping_file": "mappings/7SZ0.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "A",
+     "author_chain_id": "A",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      1,
+      1210
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      1210
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 1.0
+    },
+    {
+     "label_asym_id": "C",
+     "author_chain_id": "B",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      1,
+      1210
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      1210
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 1.0
+    }
+   ],
+   "partner_review": {
+    "classification": "natural_protein_partner",
+    "reason": "Native ligand/receptor or natural viral binding partner; expression constructs and target mutations do not alone establish engineered binder specificity."
+   }
+  },
+  {
+   "pdb_id": "7SZ1",
+   "deposited_file": "7SZ1.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/7SZ1",
+   "sifts_mapping_file": "mappings/7SZ1.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "A",
+     "author_chain_id": "A",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      1,
+      1210
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      1210
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 1.0
+    },
+    {
+     "label_asym_id": "C",
+     "author_chain_id": "B",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      1,
+      1210
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      1210
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 1.0
+    }
+   ],
+   "partner_review": {
+    "classification": "natural_protein_partner",
+    "reason": "Native ligand/receptor or natural viral binding partner; expression constructs and target mutations do not alone establish engineered binder specificity."
+   }
+  },
+  {
+   "pdb_id": "7SZ5",
+   "deposited_file": "7SZ5.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/7SZ5",
+   "sifts_mapping_file": "mappings/7SZ5.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "A",
+     "author_chain_id": "A",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      1,
+      1210
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      1210
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 1.0
+    },
+    {
+     "label_asym_id": "C",
+     "author_chain_id": "B",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      1,
+      1210
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      1210
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 1.0
+    }
+   ],
+   "partner_review": {
+    "classification": "natural_protein_partner",
+    "reason": "Native ligand/receptor or natural viral binding partner; expression constructs and target mutations do not alone establish engineered binder specificity."
+   }
+  },
+  {
+   "pdb_id": "7SZ7",
+   "deposited_file": "7SZ7.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/7SZ7",
+   "sifts_mapping_file": "mappings/7SZ7.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "A",
+     "author_chain_id": "A",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      1,
+      1210
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      1210
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 1.0
+    },
+    {
+     "label_asym_id": "C",
+     "author_chain_id": "B",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      1,
+      1210
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      1210
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 1.0
+    }
+   ],
+   "partner_review": {
+    "classification": "natural_protein_partner",
+    "reason": "Native ligand/receptor or natural viral binding partner; expression constructs and target mutations do not alone establish engineered binder specificity."
+   }
+  },
+  {
+   "pdb_id": "8HGO",
+   "deposited_file": "8HGO.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/8HGO",
+   "sifts_mapping_file": "mappings/8HGO.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "B",
+     "author_chain_id": "A",
+     "entity_id": "2",
+     "uniprot_residues_one_based_inclusive": [
+      1,
+      683
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      683
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.556
+    }
+   ],
+   "partner_review": {
+    "classification": "natural_protein_partner",
+    "reason": "Native ligand/receptor or natural viral binding partner; expression constructs and target mutations do not alone establish engineered binder specificity."
+   }
+  },
+  {
+   "pdb_id": "8HGP",
+   "deposited_file": "8HGP.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/8HGP",
+   "sifts_mapping_file": "mappings/8HGP.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "B",
+     "author_chain_id": "A",
+     "entity_id": "2",
+     "uniprot_residues_one_based_inclusive": [
+      1,
+      683
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      683
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.556
+    }
+   ],
+   "partner_review": {
+    "classification": "natural_protein_partner",
+    "reason": "Native ligand/receptor or natural viral binding partner; expression constructs and target mutations do not alone establish engineered binder specificity."
+   }
+  },
+  {
+   "pdb_id": "8HGS",
+   "deposited_file": "8HGS.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/8HGS",
+   "sifts_mapping_file": "mappings/8HGS.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "A",
+     "author_chain_id": "A",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      1,
+      683
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      683
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.556
+    },
+    {
+     "label_asym_id": "D",
+     "author_chain_id": "B",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      1,
+      683
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      683
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.556
+    }
+   ],
+   "partner_review": {
+    "classification": "natural_protein_partner",
+    "reason": "Native ligand/receptor or natural viral binding partner; expression constructs and target mutations do not alone establish engineered binder specificity."
+   }
+  },
+  {
+   "pdb_id": "8UKW",
+   "deposited_file": "8UKW.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/8UKW",
+   "sifts_mapping_file": "mappings/8UKW.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "A",
+     "author_chain_id": "A",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      298,
+      642
+     ],
+     "polymer_residues_one_based_inclusive": [
+      7,
+      351
+     ],
+     "identity_to_canonical": 0.99,
+     "coverage_of_canonical": 0.291
+    },
+    {
+     "label_asym_id": "B",
+     "author_chain_id": "B",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      298,
+      642
+     ],
+     "polymer_residues_one_based_inclusive": [
+      7,
+      351
+     ],
+     "identity_to_canonical": 0.99,
+     "coverage_of_canonical": 0.291
+    }
+   ],
+   "partner_review": {
+    "classification": "target_only_or_nonprotein_partner",
+    "reason": "No separate protein/peptide binder in the deposited polymer entities."
+   }
+  },
+  {
+   "pdb_id": "8UKX",
+   "deposited_file": "8UKX.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/8UKX",
+   "sifts_mapping_file": "mappings/8UKX.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "A",
+     "author_chain_id": "A",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      298,
+      642
+     ],
+     "polymer_residues_one_based_inclusive": [
+      7,
+      351
+     ],
+     "identity_to_canonical": 0.99,
+     "coverage_of_canonical": 0.291
+    }
+   ],
+   "partner_review": {
+    "classification": "target_only_or_nonprotein_partner",
+    "reason": "No separate protein/peptide binder in the deposited polymer entities."
+   }
+  },
+  {
+   "pdb_id": "9IP7",
+   "deposited_file": "9IP7.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/9IP7",
+   "sifts_mapping_file": "mappings/9IP7.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "A",
+     "author_chain_id": "A",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      25,
+      645
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      621
+     ],
+     "identity_to_canonical": 0.99,
+     "coverage_of_canonical": 0.524
+    }
+   ],
+   "partner_review": {
+    "classification": "conventional_vh_vl_antibody_retained",
+    "binder": "528 Fv from Ex3",
+    "reason": "Conventional VH/VL antibody domains in a single chain; fuller side-chain model, distinct from the six omitted reduced-coordinate Ex3 models.",
+    "sources": [
+     "https://pubmed.ncbi.nlm.nih.gov/40664209/"
+    ]
+   }
+  },
+  {
+   "pdb_id": "9IPB",
+   "deposited_file": "9IPB.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/9IPB",
+   "sifts_mapping_file": "mappings/9IPB.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "A",
+     "author_chain_id": "A",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      25,
+      645
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      621
+     ],
+     "identity_to_canonical": 0.99,
+     "coverage_of_canonical": 0.524
+    }
+   ],
+   "partner_review": {
+    "classification": "conventional_vh_vl_antibody_retained",
+    "binder": "528 Fv from Ex3",
+    "reason": "Conventional VH/VL antibody domains in a single chain; fuller side-chain model, distinct from the six omitted reduced-coordinate Ex3 models.",
+    "sources": [
+     "https://pubmed.ncbi.nlm.nih.gov/40664209/"
+    ]
+   }
+  },
+  {
+   "pdb_id": "9Z9E",
+   "deposited_file": "9Z9E.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/9Z9E",
+   "sifts_mapping_file": "mappings/9Z9E.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "A",
+     "author_chain_id": "A",
+     "entity_id": "1",
+     "uniprot_residues_one_based_inclusive": [
+      25,
+      645
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      621
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.524
+    }
+   ],
+   "partner_review": {
+    "classification": "conventional_vh_vl_antibody_retained",
+    "binder": "FabS1CE2_ER-3c",
+    "reason": "Synthetic common-light-chain antibody selected by phage display; accepted consistently with the TREM2 synthetic-library/common-light-chain precedents.",
+    "sources": [
+     "https://pubmed.ncbi.nlm.nih.gov/42178617/"
+    ]
+   }
+  },
+  {
+   "pdb_id": "9Z9F",
+   "deposited_file": "9Z9F.cif",
+   "rcsb_url": "https://www.rcsb.org/structure/9Z9F",
+   "sifts_mapping_file": "mappings/9Z9F.json",
+   "egfr_chains": [
+    {
+     "label_asym_id": "E",
+     "author_chain_id": "G",
+     "entity_id": "3",
+     "uniprot_residues_one_based_inclusive": [
+      25,
+      645
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      621
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.524
+    },
+    {
+     "label_asym_id": "F",
+     "author_chain_id": "K",
+     "entity_id": "3",
+     "uniprot_residues_one_based_inclusive": [
+      25,
+      645
+     ],
+     "polymer_residues_one_based_inclusive": [
+      1,
+      621
+     ],
+     "identity_to_canonical": 1.0,
+     "coverage_of_canonical": 0.524
+    }
+   ],
+   "partner_review": {
+    "classification": "conventional_vh_vl_antibody_retained",
+    "binder": "FabS1CE2_ER-2a",
+    "reason": "Synthetic common-light-chain antibody selected by phage display; accepted consistently with the TREM2 synthetic-library/common-light-chain precedents.",
+    "sources": [
+     "https://pubmed.ncbi.nlm.nih.gov/42178617/"
+    ]
+   }
+  }
+ ],
+ "binder_exclusion_review": {
+  "reviewed_on": "2026-11-03",
+  "reviewed_source_commit": "8f7a21fbaf28a8a5dd46ba7dd52db3847d841a5a",
+  "policy": "Retain complete deposited structures containing folded human EGFR extracellular domains, including partial domains, target variants, tags, fusion partners and missing coordinates. Apply the TREM2 antibody precedents: retain conventional VH/VL antibodies including synthetic-library/phage-selected, affinity-matured, chimeric, Fab/Fv/scFv and bispecific-derived formats. Exclude designed non-antibody binders and all single-domain antibodies, consistent with the BHRF1 BINDI exclusion and the remaining report guidance. By explicit operator decision omit the six reduced-coordinate Ex3 models; this is a structural-detail selection, not a binder-classification exclusion. Do not select entries to match Anthropic counts or infer an unpublished date cutoff.",
+  "supersedes": "The earlier strict 21-entry EGFR curation in notes/history/target-exclusions-20261103.md; TNF-alpha and VEGF-A are not changed by this decision.",
+  "precedent_sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8575122/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12351705/",
+   "https://www.rcsb.org/structure/4OYD"
+  ],
+  "candidate_search_url": "https://www.ebi.ac.uk/pdbe/api/mappings/all_isoforms/P00533",
+  "candidate_pdb_ids": [
+   "1IVO",
+   "1MOX",
+   "1NQL",
+   "1YY9",
+   "3B2U",
+   "3B2V",
+   "3C09",
+   "3NJP",
+   "3P0Y",
+   "3QWQ",
+   "4KRL",
+   "4KRM",
+   "4KRO",
+   "4KRP",
+   "4UIP",
+   "4UV7",
+   "5SX4",
+   "5SX5",
+   "5WB7",
+   "5WB8",
+   "5XWD",
+   "6ARU",
+   "6B3S",
+   "7LEN",
+   "7LFR",
+   "7LFS",
+   "7OM4",
+   "7SYD",
+   "7SYE",
+   "7SZ0",
+   "7SZ1",
+   "7SZ5",
+   "7SZ7",
+   "8HGO",
+   "8HGP",
+   "8HGS",
+   "8UKV",
+   "8UKW",
+   "8UKX",
+   "9IP7",
+   "9IP8",
+   "9IP9",
+   "9IPA",
+   "9IPB",
+   "9IPC",
+   "9IPD",
+   "9IPE",
+   "9Z9E",
+   "9Z9F"
+  ],
+  "out_of_scope_short_fragment_entries": [
+   "2KS1",
+   "2M0B",
+   "2M20",
+   "2N5S",
+   "3G5V",
+   "3G5Y",
+   "5LV6",
+   "9Z2H"
+  ],
+  "excluded_entries": [
+   {
+    "pdb_id": "3QWQ",
+    "classification": "designed_non_antibody_binder",
+    "reason": "Designed adnectin scaffold binder.",
+    "rcsb_url": "https://www.rcsb.org/structure/3QWQ"
+   },
+   {
+    "pdb_id": "4KRL",
+    "classification": "single_domain_antibody",
+    "reason": "Nanobody/VHH bound to EGFR; single-domain antibodies remain excluded.",
+    "rcsb_url": "https://www.rcsb.org/structure/4KRL"
+   },
+   {
+    "pdb_id": "4KRM",
+    "classification": "single_domain_antibody",
+    "reason": "Nanobody/VHH bound to EGFR; single-domain antibodies remain excluded.",
+    "rcsb_url": "https://www.rcsb.org/structure/4KRM"
+   },
+   {
+    "pdb_id": "4KRO",
+    "classification": "single_domain_antibody",
+    "reason": "Nanobody/VHH bound to EGFR; single-domain antibodies remain excluded.",
+    "rcsb_url": "https://www.rcsb.org/structure/4KRO"
+   },
+   {
+    "pdb_id": "4KRP",
+    "classification": "single_domain_antibody",
+    "reason": "Nanobody/VHH bound to EGFR; single-domain antibodies remain excluded.",
+    "rcsb_url": "https://www.rcsb.org/structure/4KRP"
+   },
+   {
+    "pdb_id": "4UIP",
+    "classification": "designed_non_antibody_binder",
+    "reason": "Engineered repebody scaffold binder.",
+    "rcsb_url": "https://www.rcsb.org/structure/4UIP"
+   },
+   {
+    "pdb_id": "7OM4",
+    "classification": "single_domain_antibody",
+    "reason": "Nanobody/VHH bound to EGFR; single-domain antibodies remain excluded.",
+    "rcsb_url": "https://www.rcsb.org/structure/7OM4"
+   },
+   {
+    "pdb_id": "8UKV",
+    "classification": "single_domain_antibody",
+    "reason": "Nanobody/VHH bound to EGFR; single-domain antibodies remain excluded.",
+    "rcsb_url": "https://www.rcsb.org/structure/8UKV",
+    "deposited_title": "Crystal structure of nanobody/VHH domain of 34E5 in complex with the extracellular region of the epidermal growth factor variant III (EGFRvIII)",
+    "omitted_source_files": {
+     "pdb/8UKV.cif": {
+      "sha256": "4b8b0710385b928d073d6dc1fb42c1c8baea20a6cbc89b700b07c57e8c0f0eea",
+      "bytes": 736196,
+      "source_url": "https://files.rcsb.org/download/8UKV.cif"
+     },
+     "pdb/mappings/8UKV.json": {
+      "sha256": "d900659619ab06cd624701d39391b629db5534932a0ebf9b9e682d1624f4b1e4",
+      "bytes": 1009,
+      "source_url": "https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/8ukv"
+     }
+    }
+   },
+   {
+    "pdb_id": "9IP8",
+    "classification": "reduced_coordinate_model",
+    "reason": "Operator decision: omit this Ex3 model, deposited as a poly-alanine model. EGFR retains residue identities and backbone/Cbeta coordinates, but distal side chains are absent.",
+    "rcsb_url": "https://www.rcsb.org/structure/9IP8",
+    "deposited_title": "Poly-alanine model for HL-type bispecific diabody Ex3 composed of 528 and OKT3 Fvs in ternary complex with sEGFR and CD3gamma-epsilon (closed conformation)",
+    "omitted_source_files": {
+     "pdb/9IP8.cif": {
+      "sha256": "baa357d3e848a50311aa46a35b55d9d85a0305218f44aba99e0818ac787df79b",
+      "bytes": 771378,
+      "source_url": "https://files.rcsb.org/download/9IP8.cif"
+     },
+     "pdb/mappings/9IP8.json": {
+      "sha256": "42a23d19ecd12337294ae2381c382f35c5e5e9c91ef0420819844337ad96ea22",
+      "bytes": 1644,
+      "source_url": "https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/9ip8"
+     }
+    }
+   },
+   {
+    "pdb_id": "9IP9",
+    "classification": "reduced_coordinate_model",
+    "reason": "Operator decision: omit this Ex3 model, deposited as a poly-alanine model. EGFR retains residue identities and backbone/Cbeta coordinates, but distal side chains are absent.",
+    "rcsb_url": "https://www.rcsb.org/structure/9IP9",
+    "deposited_title": "Poly-alanine model for HL-type bispecific diabody Ex3 composed of 528 and OKT3 Fvs in ternary complex with sEGFR and CD3gamma-epsilon (middle conformation)",
+    "omitted_source_files": {
+     "pdb/9IP9.cif": {
+      "sha256": "8692527caebde1cfb264b3140f78fda0227622a600758b96164c0a8d62184b98",
+      "bytes": 778977,
+      "source_url": "https://files.rcsb.org/download/9IP9.cif"
+     },
+     "pdb/mappings/9IP9.json": {
+      "sha256": "dcadb49dff2fbc54331f235b142f324d0e800cd7a85a937cef84e66ce0731fa6",
+      "bytes": 1644,
+      "source_url": "https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/9ip9"
+     }
+    }
+   },
+   {
+    "pdb_id": "9IPA",
+    "classification": "reduced_coordinate_model",
+    "reason": "Operator decision: omit this Ex3 model, deposited as a poly-alanine model. EGFR retains residue identities and backbone/Cbeta coordinates, but distal side chains are absent.",
+    "rcsb_url": "https://www.rcsb.org/structure/9IPA",
+    "deposited_title": "Poly-alanine model for HL-type bispecific diabody Ex3 composed of 528 and OKT3 Fvs in ternary complex with sEGFR and CD3gamma-epsilon (open conformation)",
+    "omitted_source_files": {
+     "pdb/9IPA.cif": {
+      "sha256": "fe19054b830c496c38efdbec8b3a70e221e1140b6ef82487a09eeca1b6dcd693",
+      "bytes": 772208,
+      "source_url": "https://files.rcsb.org/download/9IPA.cif"
+     },
+     "pdb/mappings/9IPA.json": {
+      "sha256": "f2d8cccc09afdcf3a00891a0fd483ead5b9b21753226cb0cd4a72d87f94e7a2e",
+      "bytes": 1644,
+      "source_url": "https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/9ipa"
+     }
+    }
+   },
+   {
+    "pdb_id": "9IPC",
+    "classification": "reduced_coordinate_model",
+    "reason": "Operator decision: omit this Ex3 model, deposited as a poly-alanine model. EGFR retains residue identities and backbone/Cbeta coordinates, but distal side chains are absent.",
+    "rcsb_url": "https://www.rcsb.org/structure/9IPC",
+    "deposited_title": "Poly-alanine model for LH-type bispecific diabody Ex3 composed of 528 and OKT3 Fvs in ternary complex with sEGFR and CD3gamma-epsilon (closed conformation)",
+    "omitted_source_files": {
+     "pdb/9IPC.cif": {
+      "sha256": "ac462e32bc96b8705d0724ac49c7f9d8edd9df0d461e4a7ea367a0a0a13b430d",
+      "bytes": 793925,
+      "source_url": "https://files.rcsb.org/download/9IPC.cif"
+     },
+     "pdb/mappings/9IPC.json": {
+      "sha256": "242a79f5a2f087480c11548c41a2fbc5028bd984392651f1c606c339cfdbac59",
+      "bytes": 1644,
+      "source_url": "https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/9ipc"
+     }
+    }
+   },
+   {
+    "pdb_id": "9IPD",
+    "classification": "reduced_coordinate_model",
+    "reason": "Operator decision: omit this Ex3 model, deposited as a poly-alanine model. EGFR retains residue identities and backbone/Cbeta coordinates, but distal side chains are absent.",
+    "rcsb_url": "https://www.rcsb.org/structure/9IPD",
+    "deposited_title": "Poly-alanine model for LH-type bispecific diabody Ex3 composed of 528 and OKT3 Fvs in ternary complex with sEGFR and CD3gamma-epsilon (middle conformation)",
+    "omitted_source_files": {
+     "pdb/9IPD.cif": {
+      "sha256": "37f5da2ff993ce883eb7ad6d9483ad06a94ae79681bb2db491cb000d86eadd29",
+      "bytes": 787439,
+      "source_url": "https://files.rcsb.org/download/9IPD.cif"
+     },
+     "pdb/mappings/9IPD.json": {
+      "sha256": "5cc24aacaa365a26c2b0f1d5f887caf31f2e77aa52d03be67d0d3826f1001ffc",
+      "bytes": 1644,
+      "source_url": "https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/9ipd"
+     }
+    }
+   },
+   {
+    "pdb_id": "9IPE",
+    "classification": "reduced_coordinate_model",
+    "reason": "Operator decision: omit this Ex3 model, deposited as a poly-alanine model. EGFR retains residue identities and backbone/Cbeta coordinates, but distal side chains are absent.",
+    "rcsb_url": "https://www.rcsb.org/structure/9IPE",
+    "deposited_title": "Poly-alanine model for LH-type bispecific diabody Ex3 composed of 528 and OKT3 Fvs in ternary complex with sEGFR and CD3gamma-epsilon (open conformation)",
+    "omitted_source_files": {
+     "pdb/9IPE.cif": {
+      "sha256": "a5291df9fd4b1649926a3c2a34c65bbc0a3b8351921ef1a8e439dacc686f78dd",
+      "bytes": 785949,
+      "source_url": "https://files.rcsb.org/download/9IPE.cif"
+     },
+     "pdb/mappings/9IPE.json": {
+      "sha256": "584f16a803a8b668a1cd603a2c421fdcdcbbf9d32498b9fba08b26590517df0e",
+      "bytes": 1644,
+      "source_url": "https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/9ipe"
+     }
+    }
+   }
+  ]
+ }
+}

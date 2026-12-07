@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+credentials.json
+node_modules/
+.venv
+*.egg-info/
+__pycache__/
+.DS_Store
+/.open-binder-design/
+/build/
+/dist/

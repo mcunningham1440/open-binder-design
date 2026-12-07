@@ -1,0 +1,246 @@
+{
+ "3alq": {
+  "UniProt": {
+   "P01375": {
+    "name": "TNFA_HUMAN",
+    "mappings": [
+     {
+      "entity_id": 1,
+      "chain_id": "A",
+      "struct_asym_id": "A",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 157
+      },
+      "identity": 0.96,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "B",
+      "struct_asym_id": "B",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 157
+      },
+      "identity": 0.96,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "C",
+      "struct_asym_id": "C",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 157
+      },
+      "identity": 0.96,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "D",
+      "struct_asym_id": "D",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 157
+      },
+      "identity": 0.96,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "E",
+      "struct_asym_id": "E",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 157
+      },
+      "identity": 0.96,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "F",
+      "struct_asym_id": "F",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 157
+      },
+      "identity": 0.96,
+      "coverage": 0.674
+     }
+    ],
+    "identifier": "TNFA_HUMAN"
+   },
+   "P20333": {
+    "name": "TNR1B_HUMAN",
+    "mappings": [
+     {
+      "entity_id": 2,
+      "chain_id": "R",
+      "struct_asym_id": "G",
+      "unp_start": 33,
+      "unp_end": 205,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 173
+      },
+      "identity": 1.0,
+      "coverage": 0.394
+     },
+     {
+      "entity_id": 2,
+      "chain_id": "S",
+      "struct_asym_id": "H",
+      "unp_start": 33,
+      "unp_end": 205,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 173
+      },
+      "identity": 1.0,
+      "coverage": 0.394
+     },
+     {
+      "entity_id": 2,
+      "chain_id": "T",
+      "struct_asym_id": "I",
+      "unp_start": 33,
+      "unp_end": 205,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 173
+      },
+      "identity": 1.0,
+      "coverage": 0.394
+     },
+     {
+      "entity_id": 2,
+      "chain_id": "U",
+      "struct_asym_id": "J",
+      "unp_start": 33,
+      "unp_end": 205,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 173
+      },
+      "identity": 1.0,
+      "coverage": 0.394
+     },
+     {
+      "entity_id": 2,
+      "chain_id": "V",
+      "struct_asym_id": "K",
+      "unp_start": 33,
+      "unp_end": 205,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 173
+      },
+      "identity": 1.0,
+      "coverage": 0.394
+     },
+     {
+      "entity_id": 2,
+      "chain_id": "W",
+      "struct_asym_id": "L",
+      "unp_start": 33,
+      "unp_end": 205,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 173
+      },
+      "identity": 1.0,
+      "coverage": 0.394
+     }
+    ],
+    "identifier": "TNR1B_HUMAN"
+   }
+  }
+ }
+}

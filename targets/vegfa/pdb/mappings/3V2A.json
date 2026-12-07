@@ -1,0 +1,56 @@
+{
+ "3v2a": {
+  "UniProt": {
+   "P15692": {
+    "name": "VEGFA_HUMAN",
+    "mappings": [
+     {
+      "entity_id": 2,
+      "chain_id": "A",
+      "struct_asym_id": "B",
+      "unp_start": 207,
+      "unp_end": 320,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 14
+      },
+      "end": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 127
+      },
+      "identity": 0.91,
+      "coverage": 0.289
+     }
+    ],
+    "identifier": "VEGFA_HUMAN"
+   },
+   "P35968": {
+    "name": "VGFR2_HUMAN",
+    "mappings": [
+     {
+      "entity_id": 1,
+      "chain_id": "R",
+      "struct_asym_id": "A",
+      "unp_start": 1,
+      "unp_end": 764,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 764
+      },
+      "identity": 0.99,
+      "coverage": 0.557
+     }
+    ],
+    "identifier": "VGFR2_HUMAN"
+   }
+  }
+ }
+}

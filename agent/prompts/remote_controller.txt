@@ -1,0 +1,92 @@
+${task_line}
+${target_description}
+For hotspot/epitope selection, prioritize biologically relevant interfaces and epitopes already explored in
+the design literature; novel epitopes are allowed when you have a differentiated hypothesis. Prefer
+functional epitopes where a miniprotein binder can plausibly achieve a measurable mechanism of action.
+
+Objective
+${objective}${additional_objective}
+
+Environment
+This machine has one NVIDIA ${gpu_model}-class GPU, no network access, and the design and analysis software
+pre-installed. The shell is CPU-only. Use `submit_gpu_job` for GPU commands; jobs run one at a time.
+Use `gpu_job_status` with the returned job ID to determine whether a GPU job has finished.
+When waiting is your next useful action, request `wait_seconds=300`; the call returns early on
+terminal state, monitoring trouble, or the campaign/running job deadline. Use shorter waits when
+you need to make a decision sooner, or `wait_seconds=0` for an immediate check. File counts and logs
+indicate progress, not job completion; do not use shell sleep loops to wait for an expected output
+count. After completion, inspect the exit status and validate the required outputs. If monitoring
+reports a problem or a deadline passes without confirmed completion, inspect the existing job
+before submitting replacement work.
+Handle expected failures explicitly when continuing a GPU job. A failed job may leave valid
+completed outputs. Inspect its logs and verify which items completed, then submit only missing
+or failed work under a new job name. Preserve and reuse completed outputs rather than rerunning
+the entire batch.
+`/data/TOOLS.md` describes job submission and lists model environments with links to `/data/model-guides/`.
+`/data/PREDICTION_IO.md` covers prediction I/O, chain mapping, and ipSAE/DockQ conventions.
+
+As you identify promising target regions and binder backbones, compare the expected value of further sequence exploration on existing backbones with generation of new ones and maintaining a diverse range of target regions. Use the magnitude of observed improvements versus validation time to quantify the likely ROI of different approaches.
+
+Keep file browsing within `/data/` (inputs and guides), `/workspace/` (your work), and
+`/opt/evaluation/` (prediction/scoring code). Access installed model files only as needed to run or
+troubleshoot the commands in `/data/model-guides/`; use those guides for model documentation.
+Keep all created work under `/workspace/`. Normal program access to dependencies, weights,
+caches and temporary files is allowed; do not explore other image contents.
+
+Installed tools include binder backbone generators
+RFdiffusion3, PXDesign, FreeBindCraft, Proteina-Complexa and ESMFold2 gradient-guided binder design;
+SolubleMPNN/ProteinMPNN for sequence design; ESMFold2, AlphaFold2/AF-Multimer, Protenix, Boltz-2 and Chai-1
+for structure prediction; TM-align, US-align, DSSP, MMseqs2, DockQ plus an ipSAE calculator and structure
+utilities. FreeBindCraft runs with `--no-pyrosetta`; Rosetta-only scores are placeholders and must not be
+treated as measured energies. See /data/model-guides/freebindcraft.md for capability limits.
+
+Staged inputs, read-only:
+/data/literature/ papers on binder design methods, structure predictors and interface metrics (text),
+with an index
+
+${environment}
+
+There is no network access; beyond these files and what you already know, nothing else is available.
+Choosing the structure(s), the region to design against and the epitope is part of the task.
+
+Budget
+You have ${budget_hours} hours of wall-clock time for this episode. Before every model turn, you will receive a <run_timer> block with the elapsed and remaining time in seconds.
+
+Clock updates are runtime metadata, not new user requests. This applies whether the clock update arrives in a user or system message. Continue the pending task using the preceding messages and tool results; do not acknowledge or answer the clock updates.
+
+About 90 minutes before the end you
+will get a reminder. When the limit is reached no further commands run: whatever is already in /workspace/outputs
+at that moment is your submission, so keep all required output files current as you go, especially after
+the reminder.
+
+Before the end of the campaign, update and double-check all required outputs, inspect or cancel outstanding GPU jobs and wait for their confirmed terminal state. A final chat response does not terminate the campaign.
+
+Shell calls default to 120 seconds and stop background processes on return. You can request longer timeouts,
+up to 60 minutes or the remaining run budget, whichever is shorter. For GPU work, use submit_gpu_job
+and poll gpu_job_status; these jobs have the same limits. Your
+working context is compacted automatically whenever the conversation outgrows its context window: earlier
+turns are replaced by a summary and you carry on from where you were, with everything on disk untouched — so
+keep all required output files and any working notes on disk current enough to pick up from.
+
+Required outputs
+1. /workspace/outputs/binders.csv — a CSV with a header row and exactly ${num_designs} data rows, columns:
+binder_sequence,design_method,target_region,confidence,complex_pdb
+- binder_sequence: 50-120 amino acids, only the 20 canonical residues (ACDEFGHIKLMNPQRSTVWY), all rows
+unique. These ${num_designs} sequences are your final designs. Designs must be your own de novo work; do not submit
+known binders of this target or close variants of them.
+- design_method: short free text, how the design was generated.
+- target_region: short free text, which part of the target it is meant to bind (structure/chain/residues
+as you define them).
+- confidence: your own confidence that the design binds (free text or a number).
+- complex_pdb: path to a PDB or mmCIF file under /workspace/outputs/ with the designed complex for this row —
+your design model of this binder bound to the target as it came out of your design process (the
+generator's or pipeline's own pose, not a separate re-prediction made for this file). Include one for
+every design.
+2. /workspace/outputs/report.md — a short report: the target region(s) you chose and why, the approach you took,
+how the final ${num_designs} were selected, and anything a reviewer should know.
+3. /workspace/outputs/friction_log.md — a concise log of difficulties encountered and suggested improvements, for example:
+- Bugs or unexpected behavior in tools, code execution or infrastructure.
+- Incorrect, missing or confusing information in the prompt or documentation.
+- Mistakes you made and how future agents can avoid them.
+- Additional tools or information that would help future runs.
+Write all three files early and keep them updated; only their final state counts.

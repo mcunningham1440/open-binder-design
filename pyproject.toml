@@ -1,0 +1,49 @@
+[build-system]
+# Generator recorded in the deployed controller's installed WHEEL metadata.
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "open-binder-design"
+version = "0.1.0"
+license = "MIT"
+license-files = ["LICENSE"]
+description = "Open Binder Design: an autonomous protein-binder research experiment"
+requires-python = ">=3.12"
+dependencies = [
+  "python-dotenv==1.2.4",
+  "numpy==2.5.5",
+  "biopython==1.88",
+  "boto3==1.43.111",
+  "deepagents==0.7.23",
+  "langchain-aws==1.8.2",
+  "langgraph-checkpoint-sqlite==3.1.1",
+  "langsmith==0.14.7",
+]
+
+[project.scripts]
+obd-score = "evaluation.ipsae:main"
+obd-agent = "agent.controller:main"
+obd-prediction = "evaluation.prediction_io:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["agent*", "evaluation*", "infra*"]
+
+[tool.setuptools.package-data]
+agent = ["prompts/*.txt", "prompts/targets/*.toml"]
+
+[tool.ruff]
+required-version = "==0.17.5"
+target-version = "py312"
+extend-exclude = ["dev", "notes", "publication"]
+
+[tool.ruff.lint]
+# Enforce correctness and whitespace without the separate repository-wide format pass.
+select = ["E4", "E9", "F", "W291", "W292", "W293"]
+
+[tool.ruff.lint.per-file-ignores]
+# These host entry points set their import path or working directory before imports.
+"infra/run.py" = ["E402"]
+"infra/runtime/controller.py" = ["E402"]
+"infra/runtime/supervisor.py" = ["E402"]

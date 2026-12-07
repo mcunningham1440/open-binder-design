@@ -1,0 +1,176 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: Bounded regional CPU archival; hourly wake and stop after work
+Parameters:
+  Bucket:
+    Type: String
+  ImageId:
+    Type: AWS::EC2::Image::Id
+  AvailabilityZone:
+    Type: AWS::EC2::AvailabilityZone::Name
+  Bootstrap:
+    Type: String
+  Deadline:
+    Type: String
+  InstanceType:
+    Type: String
+    Default: c7i.2xlarge
+Resources:
+  VPC:
+    Type: AWS::EC2::VPC
+    Properties:
+      CidrBlock: 10.79.0.0/24
+      EnableDnsSupport: true
+      EnableDnsHostnames: true
+  InternetGateway:
+    Type: AWS::EC2::InternetGateway
+  GatewayAttachment:
+    Type: AWS::EC2::VPCGatewayAttachment
+    Properties:
+      VpcId: !Ref VPC
+      InternetGatewayId: !Ref InternetGateway
+  Subnet:
+    Type: AWS::EC2::Subnet
+    Properties:
+      VpcId: !Ref VPC
+      AvailabilityZone: !Ref AvailabilityZone
+      CidrBlock: 10.79.0.0/26
+  RouteTable:
+    Type: AWS::EC2::RouteTable
+    Properties:
+      VpcId: !Ref VPC
+  Route:
+    Type: AWS::EC2::Route
+    DependsOn: GatewayAttachment
+    Properties:
+      RouteTableId: !Ref RouteTable
+      DestinationCidrBlock: 0.0.0.0/0
+      GatewayId: !Ref InternetGateway
+  Association:
+    Type: AWS::EC2::SubnetRouteTableAssociation
+    Properties:
+      SubnetId: !Ref Subnet
+      RouteTableId: !Ref RouteTable
+  SecurityGroup:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      VpcId: !Ref VPC
+      GroupDescription: Archive CPU outbound only, administration through SSM
+      SecurityGroupEgress:
+        - IpProtocol: '-1'
+          CidrIp: 0.0.0.0/0
+  Role:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal: {Service: ec2.amazonaws.com}
+            Action: sts:AssumeRole
+      ManagedPolicyArns: [arn:aws:iam::aws:policy/AmazonSSMManagedInstanceCore]
+      Policies:
+        - PolicyName: RegionalArchive
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Effect: Allow
+                Action: [s3:ListAllMyBuckets, ec2:DescribeInstances, ec2:DescribeSnapshots, ec2:DescribeImages, cloudformation:DescribeStacks, ssm:ListDocuments, ssm:DescribeAutomationExecutions, ssm:ListAssociations, scheduler:ListSchedules]
+                Resource: '*'
+              - Effect: Allow
+                Action: [s3:GetBucketLocation, s3:ListBucket, s3:ListBucketVersions, s3:ListBucketMultipartUploads]
+                Resource: ['arn:aws:s3:::open-binder-design-base-*', !Sub 'arn:aws:s3:::${Bucket}']
+              - Effect: Allow
+                Action: [s3:GetObject, s3:GetObjectVersion, s3:PutObject, s3:DeleteObject, s3:DeleteObjectVersion, s3:AbortMultipartUpload, s3:ListMultipartUploadParts]
+                Resource: 'arn:aws:s3:::open-binder-design-base-*/*'
+              - Effect: Allow
+                Action: [s3:GetObject, s3:PutObject, s3:AbortMultipartUpload, s3:ListMultipartUploadParts]
+                Resource: !Sub 'arn:aws:s3:::${Bucket}/*'
+              - Effect: Allow
+                Action: [s3:DeleteObjectVersion]
+                Resource: !Sub 'arn:aws:s3:::${Bucket}/blobs/*'
+              - Effect: Allow
+                Action: [s3:DeleteObject]
+                Resource: !Sub 'arn:aws:s3:::${Bucket}/policy/operation-lock.json'
+              - Effect: Allow
+                Action: [ec2:DeleteSnapshot, ec2:CreateTags]
+                Resource: !Sub 'arn:aws:ec2:${AWS::Region}::snapshot/*'
+                Condition:
+                  StringEquals:
+                    ec2:ResourceTag/Project: open-binder-design
+                  'Null':
+                    ec2:ResourceTag/Retirement: 'false'
+              - Effect: Allow
+                Action: [ssm:GetDocument, ssm:ListDocumentVersions, ssm:DeleteDocument]
+                Resource: !Sub 'arn:aws:ssm:${AWS::Region}:${AWS::AccountId}:document/open-binder-design-finish-*'
+              - Effect: Allow
+                Action: [iam:GetRole, iam:ListInstanceProfilesForRole, iam:ListAttachedRolePolicies, iam:ListRolePolicies, iam:GetRolePolicy, iam:DeleteRolePolicy, iam:DeleteRole]
+                Resource: !Sub 'arn:aws:iam::${AWS::AccountId}:role/open-binder-design-finish-*'
+              - Effect: Allow
+                Action: scheduler:GetSchedule
+                Resource: !Sub 'arn:aws:scheduler:${AWS::Region}:${AWS::AccountId}:schedule/default/open-binder-design-*'
+  Profile:
+    Type: AWS::IAM::InstanceProfile
+    Properties:
+      Roles: [!Ref Role]
+  Worker:
+    Type: AWS::EC2::Instance
+    DependsOn: Route
+    Properties:
+      ImageId: !Ref ImageId
+      InstanceType: !Ref InstanceType
+      IamInstanceProfile: !Ref Profile
+      InstanceInitiatedShutdownBehavior: stop
+      MetadataOptions: {HttpTokens: required, HttpEndpoint: enabled}
+      NetworkInterfaces:
+        - DeviceIndex: '0'
+          AssociatePublicIpAddress: true
+          SubnetId: !Ref Subnet
+          GroupSet: [!Ref SecurityGroup]
+      BlockDeviceMappings:
+        - DeviceName: /dev/sda1
+          Ebs: {VolumeType: gp3, VolumeSize: 40, Encrypted: true, DeleteOnTermination: true}
+      UserData:
+        Fn::Base64: !Ref Bootstrap
+      Tags:
+        - {Key: Project, Value: open-binder-design}
+        - {Key: Name, Value: open-binder-design-archive-worker}
+  ScheduleRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal: {Service: scheduler.amazonaws.com}
+            Action: sts:AssumeRole
+      Policies:
+        - PolicyName: BoundArchiveCPU
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Effect: Allow
+                Action: [ec2:StartInstances, ec2:StopInstances]
+                Resource: !Sub 'arn:aws:ec2:${AWS::Region}:${AWS::AccountId}:instance/${Worker}'
+  Wake:
+    Type: AWS::Scheduler::Schedule
+    Properties:
+      ScheduleExpression: rate(1 hour)
+      FlexibleTimeWindow: {Mode: 'OFF'}
+      Target:
+        Arn: !Sub arn:${AWS::Partition}:scheduler:::aws-sdk:ec2:startInstances
+        RoleArn: !GetAtt ScheduleRole.Arn
+        Input: !Sub '{"InstanceIds":["${Worker}"]}'
+        RetryPolicy: {MaximumRetryAttempts: 1, MaximumEventAgeInSeconds: 300}
+  InitialStopGuard:
+    Type: AWS::Scheduler::Schedule
+    Properties:
+      ScheduleExpression: !Sub 'at(${Deadline})'
+      FlexibleTimeWindow: {Mode: 'OFF'}
+      Target:
+        Arn: !Sub arn:${AWS::Partition}:scheduler:::aws-sdk:ec2:stopInstances
+        RoleArn: !GetAtt ScheduleRole.Arn
+        Input: !Sub '{"InstanceIds":["${Worker}"]}'
+        RetryPolicy: {MaximumRetryAttempts: 3, MaximumEventAgeInSeconds: 300}
+Outputs:
+  InstanceId:
+    Value: !Ref Worker

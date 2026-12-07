@@ -1,0 +1,16 @@
+{
+  "upstream_commit": "f4f62fa6592ae4938d49b1757bea0cfeff9f468e",
+  "freebindcraft_commit": "8b8d4c4627da06f084f46b7007450048fe3ca22f",
+  "models": {
+    "proteinmpnn": {"weights": "/weights/proteinmpnn", "env": {"MPNN_DIR": "/weights/proteinmpnn"}},
+    "colabfold": {"weights": "/weights/af2_params", "env": {"COLABFOLD_OPT_DATA_DIR": "/weights/af2_params"}},
+    "boltz2": {"weights": "/weights/boltz2", "env": {"BOLTZ_CACHE": "/weights/boltz2"}},
+    "chai1": {"weights": "/weights/chai1", "env": {"CHAI_DOWNLOADS_DIR": "/weights/chai1"}},
+    "pxdesign": {"weights": "/weights/pxdesign", "env": {"PXDESIGN_CKPT_DIR": "/weights/pxdesign/checkpoint", "PROTENIX_DATA_ROOT_DIR": "/weights/pxdesign/ccd_cache"}},
+    "complexa": {"weights": "/weights/complexa", "env": {"CKPT_PATH": "/weights/complexa", "LOCAL_CODE_PATH": "/opt/pc", "AF2_DIR": "/weights/af2_params/params"}},
+    "rfdiffusion3": {"weights": "/weights/rfd3", "env": {"RFD3_CKPT": "/weights/rfd3/rfd3_latest.ckpt"}},
+    "ef2inv": {"weights": "/weights/esmfold2", "env": {"HF_HOME": "/weights/esmfold2"}},
+    "protenix_v1": {"weights": "/weights/protenix_v1", "env": {"PROTENIX_ROOT_DIR": "/weights/protenix_v1"}},
+    "freebindcraft": {"env": {"BINDCRAFT_HOME": "/app"}}
+  }
+}

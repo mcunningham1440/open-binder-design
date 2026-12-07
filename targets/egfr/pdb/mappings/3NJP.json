@@ -1,0 +1,94 @@
+{
+ "3njp": {
+  "UniProt": {
+   "P00533": {
+    "name": "EGFR_HUMAN",
+    "mappings": [
+     {
+      "entity_id": 1,
+      "chain_id": "A",
+      "struct_asym_id": "A",
+      "unp_start": 25,
+      "unp_end": 638,
+      "start": {
+       "author_residue_number": 1,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": 614,
+       "author_insertion_code": "",
+       "residue_number": 614
+      },
+      "identity": 1.0,
+      "coverage": 0.518
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "B",
+      "struct_asym_id": "B",
+      "unp_start": 25,
+      "unp_end": 638,
+      "start": {
+       "author_residue_number": 1,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": 614,
+       "author_insertion_code": "",
+       "residue_number": 614
+      },
+      "identity": 1.0,
+      "coverage": 0.518
+     }
+    ],
+    "identifier": "EGFR_HUMAN"
+   },
+   "P01133": {
+    "name": "EGF_HUMAN",
+    "mappings": [
+     {
+      "entity_id": 2,
+      "chain_id": "C",
+      "struct_asym_id": "C",
+      "unp_start": 975,
+      "unp_end": 1021,
+      "start": {
+       "author_residue_number": 5,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": 51,
+       "author_insertion_code": "",
+       "residue_number": 47
+      },
+      "identity": 1.0,
+      "coverage": 0.04
+     },
+     {
+      "entity_id": 2,
+      "chain_id": "D",
+      "struct_asym_id": "D",
+      "unp_start": 975,
+      "unp_end": 1021,
+      "start": {
+       "author_residue_number": 5,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": 51,
+       "author_insertion_code": "",
+       "residue_number": 47
+      },
+      "identity": 1.0,
+      "coverage": 0.04
+     }
+    ],
+    "identifier": "EGF_HUMAN"
+   }
+  }
+ }
+}

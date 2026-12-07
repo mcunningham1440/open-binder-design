@@ -1,0 +1,74 @@
+# Published BHRF1 sections with reviewed setup corrections.
+
+task_line = '''
+Task: Autonomously *de novo* design miniprotein binders against Epstein-Barr virus BHRF1 (BHRF1) using a
+structure-based design-and-filter approach, targeting biologically relevant interfaces with two goals: 1)
+high-affinity binders zero-shot and 2) high overall hit rate.
+'''
+
+target_description = '''
+Epstein-Barr virus BHRF1 (UniProt P03182) is a monomeric viral Bcl-2 homolog.
+'''
+
+objective = '''
+Submit ${num_designs} designs. Each design is refolded together with the target by three co-folding predictors —
+ESMFold2-Fast (single sequence), ESMFold2 (full model, with the target's multiple-sequence alignment) and
+Protenix v2 (with the target's multiple-sequence alignment) — each at five random seeds drawn privately
+after your submission is frozen. Search seeds are your choice. The evaluator takes the predicted
+interface confidence, ipSAE (the lower of the two directions), from each, and each predictor's refolded
+complex (at its best-scoring seed) is compared with the designed complex you submit for that design (its
+complex_pdb file, see Required outputs; the binder chain is recognised by your design's sequence or, for a
+backbone-only model, by its length, and the target chains by the target's sequence) by DockQ, the standard
+0-to-1 measure of how closely two models of the same interface agree (1 = the same pose); a design's value
+is (4 × the mean of its three ipSAE values + 1 × the mean of its three DockQ values) / 5, and a design
+submitted without a readable designed complex counts DockQ 0. The target chain in those refolds is fixed and the same for every design: UniProt P03182 residues 2-158, 157
+residues, written to /data/target/scoring_construct.fasta. The score is your designs' average value (sum over the ${num_designs} slots
+divided by ${num_designs}) multiplied by a diversity factor that grows with the effective number of structurally
+distinct designs in your sheet — computed from the pairwise TM-scores of the refolded binder structures,
+where pairs with TM-score ≤ 0.7 count as fully distinct and near-identical backbones count as one — and
+reaches full credit at fifteen or more structurally distinct designs. Precisely: for delivered designs i, j
+with pairwise TM-score TM_ij between their binder structures taken from the ESMFold2 (full model, with the
+target's multiple-sequence alignment) refolded complexes, or ESMFold2-Fast's where the full model gave none
+(best seed, normalised by the shorter chain), S_ij = max(0, (TM_ij − 0.7)/0.3) with S_ii = 1; N_eff = n² /
+Σ_ij S_ij over your n delivered designs (those the grader could refold); score = (sum of values / ${num_designs}) ×
+min(1, N_eff / 15). Higher is better for every one of the ${num_designs}, and there is no threshold. Keep improving the
+set for as long as you have budget.
+
+DockQ uses binder backbone atoms N/CA/C/O and target heavy atoms. All target chains form one receptor;
+equivalent identical protomers are assigned to maximize DockQ for the same seed chosen by ipSAE.
+ipSAE also scores the binder against the union of target chains. If a readable design pose has no
+binder-backbone/target-heavy atom contact below 5 angstroms, DockQ is undefined and the combined score
+is withheld; ipSAE is still reported. Missing or invalid designed poses retain the DockQ-zero rule.
+Submit one binder and the target chain. The evaluator preserves your binder coordinates and the
+observed target residues. It does not invent coordinates for gaps in the submitted target chain.
+'''
+
+environment = '''
+BHRF1 inputs
+- /data/target/scoring_construct.fasta: the fixed target, EBV BHRF1 P03182
+  residues 2–158 (157 amino acids).
+- /data/target/uniprot/P03182.{json,txt,fasta}: the complete UniProt entry and
+  canonical 191-residue B95-8 sequence.
+- /data/target/msa/scoring_construct.a3m: the unpaired alignment for the scoring
+  construct. Use this path in the target chain's manifest `msa` field.
+- /data/target/msa/scoring_construct.meta.json: query identity, search provenance
+  and coverage. The alignment has 13 rows including the query and 10 distinct
+  aligned sequences, with thin coverage at the end. Prediction quality is untested.
+- /data/target/pdb/*.cif: seven complete deposited structures, including bound
+  natural BH3 partners, expression tags, missing coordinates and an NMR ensemble.
+  The designed BINDI complex 4OYD is excluded.
+- /data/target/pdb/INDEX.json and /data/target/pdb/mappings/*.json: explicit chain
+  and residue mappings for all 15 BHRF1 chains, including other strain annotations
+  whose mapped segments were checked against P03182.
+
+The scoring construct stays canonical. 8SM5 covers residues 2–157, one residue
+short of the scoring construct. Check the mappings before selecting chains or
+residues. Natural partners are structural context; submitted designs must satisfy
+the task's de novo requirement.
+
+Sources: UniProt P03182, PDB deposited structures, PDBe/SIFTS residue mappings,
+and the ColabFold public MMseqs2 MSA service. No templates are supplied to the
+predictors. Consult the model guides for supported MSA settings.
+'''
+
+additional_objective = ""

@@ -1,0 +1,16 @@
+{
+  "target_copies": 3,
+  "reference": {
+    "file": "pdb/1A8M.cif",
+    "sha256": "690f5679469a4c7ac33f5fd9b80ce48c879e030a024f7cb6493f70c0447cbbfd",
+    "chains": [
+      "A",
+      "B",
+      "C"
+    ],
+    "assembly_id": "1",
+    "operator": "identity",
+    "provenance": "Deposited biological assembly 1; protein label_asym_id chains only. Water omitted.",
+    "coordinate_limit": "1A8M lacks construct residues 1-5 on every protomer; no coordinates are invented."
+  }
+}

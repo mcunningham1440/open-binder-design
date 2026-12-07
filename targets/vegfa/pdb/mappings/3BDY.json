@@ -1,0 +1,100 @@
+{
+ "3bdy": {
+  "UniProt": {
+   "P01857": {
+    "name": "IGHG1_HUMAN",
+    "mappings": [
+     {
+      "entity_id": 1,
+      "chain_id": "H",
+      "struct_asym_id": "A",
+      "unp_start": 1,
+      "unp_end": 107,
+      "start": {
+       "author_residue_number": 116,
+       "author_insertion_code": "",
+       "residue_number": 124
+      },
+      "end": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 230
+      },
+      "identity": 1.0,
+      "coverage": 0.268
+     }
+    ],
+    "identifier": "IGHG1_HUMAN"
+   },
+   "Q7Z3Y4": {
+    "name": "Q7Z3Y4_HUMAN",
+    "mappings": [
+     {
+      "entity_id": 2,
+      "chain_id": "L",
+      "struct_asym_id": "B",
+      "unp_start": 23,
+      "unp_end": 51,
+      "start": {
+       "author_residue_number": 1,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": 27,
+       "author_insertion_code": "B",
+       "residue_number": 29
+      },
+      "identity": 0.9,
+      "coverage": 1.0
+     },
+     {
+      "entity_id": 2,
+      "chain_id": "L",
+      "struct_asym_id": "B",
+      "unp_start": 52,
+      "unp_end": 236,
+      "start": {
+       "author_residue_number": 30,
+       "author_insertion_code": "",
+       "residue_number": 34
+      },
+      "end": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 218
+      },
+      "identity": 0.9,
+      "coverage": 1.0
+     }
+    ],
+    "identifier": "Q7Z3Y4_HUMAN"
+   },
+   "P15692": {
+    "name": "VEGFA_HUMAN",
+    "mappings": [
+     {
+      "entity_id": 3,
+      "chain_id": "V",
+      "struct_asym_id": "C",
+      "unp_start": 214,
+      "unp_end": 315,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 102
+      },
+      "identity": 1.0,
+      "coverage": 0.258
+     }
+    ],
+    "identifier": "VEGFA_HUMAN"
+   }
+  }
+ }
+}

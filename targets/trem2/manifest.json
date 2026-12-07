@@ -1,0 +1,166 @@
+{
+  "target": "human TREM2",
+  "created_at_utc": "2026-10-13T23:38:22.198194+00:00",
+  "uniprot_accession": "Q9NZC2",
+  "uniprot_entry_audit": {
+    "firstPublicDate": "2004-07-19",
+    "lastAnnotationUpdateDate": "2026-09-02",
+    "lastSequenceUpdateDate": "2000-10-01",
+    "entryVersion": 187,
+    "sequenceVersion": 1
+  },
+  "scoring_construct": {
+    "file": "scoring_construct.fasta",
+    "residues_one_based_inclusive": [
+      19,
+      174
+    ],
+    "length": 156,
+    "msa": "msa/scoring_construct.a3m"
+  },
+  "selected_pdb_ids": [
+    "5ELI",
+    "5UD7",
+    "5UD8",
+    "6B8O",
+    "6XDS",
+    "6Y6C",
+    "6YMQ",
+    "6YYE",
+    "9PX5"
+  ],
+  "binder_exclusion_rule_ignored": true,
+  "original_manifest_confirmed": false,
+  "files": {
+    "msa/colabfold-search.tar.gz": {
+      "sha256": "b69df2901d998dc7643badf2284635f2622584247e80a269e59738056abe2823",
+      "bytes": 107701,
+      "source_url": "https://api.colabfold.com/result/download/sLzL7T9shTFkB0goOJB72EQJmih4tQZ5DMKxHg"
+    },
+    "msa/scoring_construct.a3m": {
+      "sha256": "2dad3edfe98a10005e4f1756077887212425fbc339aa976021c000202aed1757",
+      "bytes": 394248,
+      "source_url": null
+    },
+    "msa/scoring_construct.meta.json": {
+      "sha256": "b44da67bc21fcb9fa56608fca684871b6b6805599d21b4dbf7fbe22ca0bdacd4",
+      "bytes": 4971,
+      "source_url": null
+    },
+    "pdb/5ELI.cif": {
+      "sha256": "4513e7144df4e0efc151c8db8f91ee7ea5fb215503b0f85b986ad3fd33d41778",
+      "bytes": 398943,
+      "source_url": "https://files.rcsb.org/download/5ELI.cif"
+    },
+    "pdb/5UD7.cif": {
+      "sha256": "6bef789aae1b0f5337264a72816d6ea7a6c415d5832c353a14ecbb772e084783",
+      "bytes": 668306,
+      "source_url": "https://files.rcsb.org/download/5UD7.cif"
+    },
+    "pdb/5UD8.cif": {
+      "sha256": "50140e8deb241295647ad486ed152189f19acaa400841dda565d8af5815a862d",
+      "bytes": 232209,
+      "source_url": "https://files.rcsb.org/download/5UD8.cif"
+    },
+    "pdb/6B8O.cif": {
+      "sha256": "7f372cc1c08fe128588be377a766e0c521ae197a01a120f66a7070aa0009f1b9",
+      "bytes": 638490,
+      "source_url": "https://files.rcsb.org/download/6B8O.cif"
+    },
+    "pdb/6XDS.cif": {
+      "sha256": "38317198777575880f5b9c37695150277e8ec448448627a0a731582de5f26b84",
+      "bytes": 531059,
+      "source_url": "https://files.rcsb.org/download/6XDS.cif"
+    },
+    "pdb/6Y6C.cif": {
+      "sha256": "9e9e9c30c5100b06ec255f7db4a51cf55e44092cb991aacccc3763aed25b7b6b",
+      "bytes": 725720,
+      "source_url": "https://files.rcsb.org/download/6Y6C.cif"
+    },
+    "pdb/6YMQ.cif": {
+      "sha256": "90abee4538296c7763822df9dc4c99be7d75139aad5c3f887447e079cf39acd6",
+      "bytes": 3357273,
+      "source_url": "https://files.rcsb.org/download/6YMQ.cif"
+    },
+    "pdb/6YYE.cif": {
+      "sha256": "ec623ea2271e84c25a9fcdf5949ff40c3d695e510ed156be7b046437f9b0c1a3",
+      "bytes": 1100167,
+      "source_url": "https://files.rcsb.org/download/6YYE.cif"
+    },
+    "pdb/9PX5.cif": {
+      "sha256": "a8ed13f38aca07e8f3a2bcdc09222a343c8a40bb747750639bd58384799fae5a",
+      "bytes": 751540,
+      "source_url": "https://files.rcsb.org/download/9PX5.cif"
+    },
+    "pdb/INDEX.json": {
+      "sha256": "f826b14e439de2359ed5011a236c67f634e475fa998cbc79ea172078846c3fc6",
+      "bytes": 72496,
+      "source_url": null
+    },
+    "pdb/mappings/5ELI.json": {
+      "sha256": "48c7c110d97176f559a80cc78ba9241f51f097148fb0e068b79cb6062f21b6cb",
+      "bytes": 660,
+      "source_url": "https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/5eli"
+    },
+    "pdb/mappings/5UD7.json": {
+      "sha256": "2e2ab6df9283662ad52e177874002abc31b7f9abb0419da76d8338f3feb755b7",
+      "bytes": 1798,
+      "source_url": "https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/5ud7"
+    },
+    "pdb/mappings/5UD8.json": {
+      "sha256": "d29c46be7aa25a977c9d5d5d0f7fc6eb03912c170226d73714141e051d5898a0",
+      "bytes": 656,
+      "source_url": "https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/5ud8"
+    },
+    "pdb/mappings/6B8O.json": {
+      "sha256": "c90e67eba5e646fe952226fb05eb1a907bcd5a8e63d7c05ebead0cc6e512ff5a",
+      "bytes": 1798,
+      "source_url": "https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/6b8o"
+    },
+    "pdb/mappings/6XDS.json": {
+      "sha256": "41fc5027892ffd690e6495a526a8f967e28bfebf88ecb9737116c82b8384d644",
+      "bytes": 731,
+      "source_url": "https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/6xds"
+    },
+    "pdb/mappings/6Y6C.json": {
+      "sha256": "2baa7b9ae3c0a45b3c2db2e24c80ac1db0d4488bf9ccc7f28b2024e47f8fdec2",
+      "bytes": 664,
+      "source_url": "https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/6y6c"
+    },
+    "pdb/mappings/6YMQ.json": {
+      "sha256": "e4a3299d3ddac6f6d68e2562d5cceed53490244c75b02d9931f5b082cde4a896",
+      "bytes": 1790,
+      "source_url": "https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/6ymq"
+    },
+    "pdb/mappings/6YYE.json": {
+      "sha256": "76afa4911e1e1931c4d9cce2c9a627ab2286c55f3689f8e5009ad0cdbd606c7c",
+      "bytes": 656,
+      "source_url": "https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/6yye"
+    },
+    "pdb/mappings/9PX5.json": {
+      "sha256": "d29eb1b945be2f63a06ac8f9eb94d27f3ccd9e07687e8371b44d4bc9b4a60657",
+      "bytes": 730,
+      "source_url": "https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/9px5"
+    },
+    "scoring_construct.fasta": {
+      "sha256": "f939de521f389c076ebc0cad3b1ae1f7e766dec9d1b2e761eac6c65cc25ef1e3",
+      "bytes": 202,
+      "source_url": null
+    },
+    "uniprot/Q9NZC2.fasta": {
+      "sha256": "93cc0c33cd165ec3e41d10f445079bf9ad5f81e178f1162c66a6bfd3af5c2d68",
+      "bytes": 349,
+      "source_url": "https://rest.uniprot.org/uniprotkb/Q9NZC2.fasta"
+    },
+    "uniprot/Q9NZC2.json": {
+      "sha256": "56e1c407ee29a6dc24d63839802361f0306a99344928d843c7a8e8e338bce9e2",
+      "bytes": 111565,
+      "source_url": "https://rest.uniprot.org/uniprotkb/Q9NZC2.json"
+    },
+    "uniprot/Q9NZC2.txt": {
+      "sha256": "6a6d6fb59893403d15a2dfd385e08d532b56985bbd8469349b01168743e39500",
+      "bytes": 60830,
+      "source_url": "https://rest.uniprot.org/uniprotkb/Q9NZC2.txt"
+    }
+  }
+}

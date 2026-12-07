@@ -1,0 +1,45 @@
+{
+  "name": "binder-backbone-target-union-v4",
+  "seed_count": 5,
+  "seed_generation": "random_after_submission",
+  "models": [
+    "fast",
+    "full",
+    "protenix"
+  ],
+  "esmfold2": {
+    "mode": "off",
+    "backend": "shipped",
+    "det": 0,
+    "num_loops": 10,
+    "num_sampling_steps": 68,
+    "num_diffusion_samples": 1,
+    "msa_max_depth": 2048,
+    "lm_dropout": 0.3,
+    "msa_column_mask_rate": 0.1,
+    "remove_insertions": true,
+    "max_sequences": 2048
+  },
+  "protenix": {
+    "mode": "off",
+    "det": 0,
+    "model_name": "protenix-v2",
+    "cycle": 10,
+    "step": 200,
+    "sample": 1,
+    "dtype": "bf16",
+    "use_msa": true,
+    "use_template": false,
+    "need_atom_confidence": true
+  },
+  "protenix_target_first": true,
+  "diversity_denominator": 15,
+  "job_timeout_seconds": 3600,
+  "missing_predictions": "Record failures; withhold complete aggregate until every requested evaluation succeeds",
+  "seed_selection": "Maximum minimum-direction ipSAE; ties use the lowest seed",
+  "provenance": "The linked benchmark data release documents the inference settings used by the pinned stock routes. Seed selection, checkpoints and alignment preparation reflect project choices. Exact reproduction of the benchmark evaluator is unverified.",
+  "settings_source": "https://huggingface.co/datasets/Anthropic/claude-protein-binder-design/blob/9e1b81696da46835e9e9cde9a3da976e0abc92ab/data/docs/LOOKUP_TABLES.md",
+  "mapping_provenance": "Pinned kit f4f62fa6592ae4938d49b1757bea0cfeff9f468e: ESMFold2 binder then target copies; Protenix target copies then binder. One input entry per physical copy, with explicit zero-based token asymmetry ID to input/structure chain mapping checked against sequence and token counts.",
+  "dockq_policy": "binder_backbone_target_union_v1",
+  "undefined_dockq": "Null when the design has no binder-backbone/target-heavy contact below 5 A; withhold combined aggregate, retain ipSAE."
+}

@@ -1,0 +1,924 @@
+{
+ "5mu8": {
+  "UniProt": {
+   "P01375": {
+    "name": "TNFA_HUMAN",
+    "mappings": [
+     {
+      "entity_id": 1,
+      "chain_id": "A",
+      "struct_asym_id": "A",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "B",
+      "struct_asym_id": "B",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "C",
+      "struct_asym_id": "C",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "D",
+      "struct_asym_id": "D",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "F",
+      "struct_asym_id": "E",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "G",
+      "struct_asym_id": "F",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "H",
+      "struct_asym_id": "G",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "I",
+      "struct_asym_id": "H",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "J",
+      "struct_asym_id": "I",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "K",
+      "struct_asym_id": "J",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "L",
+      "struct_asym_id": "K",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "M",
+      "struct_asym_id": "L",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "N",
+      "struct_asym_id": "M",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "O",
+      "struct_asym_id": "N",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "P",
+      "struct_asym_id": "O",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "Q",
+      "struct_asym_id": "P",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "R",
+      "struct_asym_id": "Q",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "S",
+      "struct_asym_id": "R",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "T",
+      "struct_asym_id": "S",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "U",
+      "struct_asym_id": "T",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "V",
+      "struct_asym_id": "U",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "W",
+      "struct_asym_id": "V",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "X",
+      "struct_asym_id": "W",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "Y",
+      "struct_asym_id": "X",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "Z",
+      "struct_asym_id": "Y",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "a",
+      "struct_asym_id": "Z",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "b",
+      "struct_asym_id": "AA",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "c",
+      "struct_asym_id": "BA",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "d",
+      "struct_asym_id": "CA",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "e",
+      "struct_asym_id": "DA",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "f",
+      "struct_asym_id": "EA",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "g",
+      "struct_asym_id": "FA",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "h",
+      "struct_asym_id": "GA",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "i",
+      "struct_asym_id": "HA",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "j",
+      "struct_asym_id": "IA",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "k",
+      "struct_asym_id": "JA",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "l",
+      "struct_asym_id": "KA",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "m",
+      "struct_asym_id": "LA",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "n",
+      "struct_asym_id": "MA",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "o",
+      "struct_asym_id": "NA",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "p",
+      "struct_asym_id": "OA",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "q",
+      "struct_asym_id": "PA",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "r",
+      "struct_asym_id": "QA",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "s",
+      "struct_asym_id": "RA",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "t",
+      "struct_asym_id": "SA",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "u",
+      "struct_asym_id": "TA",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "v",
+      "struct_asym_id": "UA",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "w",
+      "struct_asym_id": "VA",
+      "unp_start": 77,
+      "unp_end": 233,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 3
+      },
+      "end": {
+       "author_residue_number": 157,
+       "author_insertion_code": "",
+       "residue_number": 159
+      },
+      "identity": 1.0,
+      "coverage": 0.674
+     }
+    ],
+    "identifier": "TNFA_HUMAN"
+   }
+  }
+ }
+}

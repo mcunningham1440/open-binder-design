@@ -1,0 +1,48 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: Open Binder Design controller with SSM administration and persistent EBS state
+Parameters:
+  ImageId:
+    Type: AWS::EC2::Image::Id
+  SubnetId:
+    Type: AWS::EC2::Subnet::Id
+  SecurityGroupId:
+    Type: AWS::EC2::SecurityGroup::Id
+  ControllerProfile:
+    Type: String
+  Bootstrap:
+    Type: String
+Resources:
+  Controller:
+    Type: AWS::EC2::Instance
+    Properties:
+      ImageId: !Ref ImageId
+      InstanceType: t3.small
+      CreditSpecification:
+        CPUCredits: standard
+      IamInstanceProfile: !Ref ControllerProfile
+      InstanceInitiatedShutdownBehavior: stop
+      MetadataOptions:
+        HttpTokens: required
+        HttpEndpoint: enabled
+      NetworkInterfaces:
+        - DeviceIndex: '0'
+          AssociatePublicIpAddress: true
+          SubnetId: !Ref SubnetId
+          GroupSet: [!Ref SecurityGroupId]
+      BlockDeviceMappings:
+        - DeviceName: /dev/sda1
+          Ebs:
+            VolumeType: gp3
+            VolumeSize: 16
+            Encrypted: true
+            DeleteOnTermination: true
+      Tags:
+        - Key: Name
+          Value: open-binder-design-controller
+        - Key: Project
+          Value: open-binder-design
+      UserData:
+        Fn::Base64: !Ref Bootstrap
+Outputs:
+  InstanceId:
+    Value: !Ref Controller

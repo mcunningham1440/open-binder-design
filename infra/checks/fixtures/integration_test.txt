@@ -1,0 +1,40 @@
+This is an explicitly authorized INFRASTRUCTURE INTEGRATION TEST, not a scientific
+binder-design campaign. We are testing your remote filesystem, arbitrary code
+execution, GPU jobs, scoring, and persistence. Do not design new binders or claim
+scientific performance.
+
+Read /data/TOOLS.md first. Carry out all of these checks and save evidence in
+/workspace/report.md as you go:
+
+1. Use your file tools to create /workspace/test_note.txt with a test label,
+   modify it with edit_file, and read it back. Create a disposable file and delete
+   it using the delete tool; confirm that it is gone.
+2. Write a short Python script into /workspace, execute it with the execute tool,
+   and have it read the edited file and write a JSON result containing a simple
+   calculation (for example the sum of squares from 1 to 100). Read the result
+   through your file tools. This verifies that shell and file tools share files.
+3. Use the exact commands in /checks/fixtures/prediction_commands.md to submit three
+   GPU jobs: ESMFold2-Fast, ESMFold2 Full with the supplied query-only MSA, and
+   Protenix v2. Use stable job names fixture-fast, fixture-full, fixture-protenix.
+   Each command must include its validation helper as documented. These real
+   predictions are authorized. Submit all three; the service serializes GPU use.
+   Save the job IDs and exact submitted commands in /workspace/jobs.json.
+4. Wait for the jobs with gpu_job_status(wait_seconds=60). Several minutes of
+   model loading or JIT is normal. Keep checking until all finish; do not merely
+   submit and stop. Read logs and investigate failures; report and correct any
+   command errors. A corrected job needs a new name and output directory.
+5. Read each successful job's validation.json. Use score_ipsae on the generated
+   pae.npy and chains.json using the exact binder_chain and target_chains from
+   that file. Save the actual score tool results in /workspace/scores.json.
+   This tests predicted-confidence plumbing on a fixture, not biological roles.
+6. Verify you can inspect the real structure/PAE artifacts from the same file
+   tools. List binary artifacts and read only the first few lines of structures;
+   do not load whole coordinate files or binary arrays into the conversation. Finish /workspace/report.md with each check, job ID, model outcome,
+   observed errors, and limitations. Label the query-only alignment and small
+   199-token fixture clearly. Report actual results only.
+
+Keep going through the entire checklist. If this controller invocation is
+interrupted, the same task may resume with the same thread; recover job IDs and
+state rather than duplicate work. Use the available time budget, while keeping
+reports on disk current. The independent deadline/cancellation/service-restart
+checks are being performed by the operator; you need not run those yourself.

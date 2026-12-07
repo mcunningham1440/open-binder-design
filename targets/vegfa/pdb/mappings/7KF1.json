@@ -1,0 +1,88 @@
+{
+ "7kf1": {
+  "UniProt": {
+   "P15692": {
+    "name": "VEGFA_HUMAN",
+    "mappings": [
+     {
+      "entity_id": 3,
+      "chain_id": "C",
+      "struct_asym_id": "F",
+      "unp_start": 207,
+      "unp_end": 316,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 110
+      },
+      "identity": 1.0,
+      "coverage": 0.278
+     },
+     {
+      "entity_id": 3,
+      "chain_id": "F",
+      "struct_asym_id": "I",
+      "unp_start": 207,
+      "unp_end": 316,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 110
+      },
+      "identity": 1.0,
+      "coverage": 0.278
+     },
+     {
+      "entity_id": 3,
+      "chain_id": "J",
+      "struct_asym_id": "L",
+      "unp_start": 207,
+      "unp_end": 316,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 110
+      },
+      "identity": 1.0,
+      "coverage": 0.278
+     },
+     {
+      "entity_id": 3,
+      "chain_id": "V",
+      "struct_asym_id": "C",
+      "unp_start": 207,
+      "unp_end": 316,
+      "start": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": null,
+       "author_insertion_code": "",
+       "residue_number": 110
+      },
+      "identity": 1.0,
+      "coverage": 0.278
+     }
+    ],
+    "identifier": "VEGFA_HUMAN"
+   }
+  }
+ }
+}

@@ -1,0 +1,153 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: Open Binder Design remote campaign workspace and independent compute deadline
+Parameters:
+  AvailabilityZone:
+    Type: AWS::EC2::AvailabilityZone::Name
+  ImageId:
+    Type: AWS::EC2::Image::Id
+  InstanceType:
+    Type: String
+    Default: g6.4xlarge
+    AllowedValues: [m7i.4xlarge, g6.2xlarge, g6.4xlarge, g6e.xlarge, g6e.2xlarge, g6e.4xlarge, g6e.8xlarge, p5.4xlarge]
+  SubnetId:
+    Type: AWS::EC2::Subnet::Id
+  SecurityGroupId:
+    Type: AWS::EC2::SecurityGroup::Id
+  WorkerProfile:
+    Type: String
+  Bootstrap:
+    Type: String
+  SnapshotId:
+    Type: String
+    Default: ''
+  VpcId:
+    Type: AWS::EC2::VPC::Id
+  Deadline:
+    Type: String
+  CapacityReservationId:
+    Type: String
+    Default: ''
+    AllowedPattern: '^$|^cr-([0-9a-f]{8}|[0-9a-f]{17})$'
+  RootVolumeSize:
+    Type: Number
+    Default: 500
+  ModelVolumeSize:
+    Type: Number
+    Default: 600
+Conditions:
+  RestoreSnapshot: !Not [!Equals [!Ref SnapshotId, '']]
+  UseCapacityBlock: !Not [!Equals [!Ref CapacityReservationId, '']]
+Resources:
+  CapacityBlockLaunchTemplate:
+    Type: AWS::EC2::LaunchTemplate
+    Properties:
+      LaunchTemplateData:
+        InstanceMarketOptions: !If [UseCapacityBlock, {MarketType: capacity-block}, !Ref 'AWS::NoValue']
+        CapacityReservationSpecification: !If
+          - UseCapacityBlock
+          - CapacityReservationTarget:
+              CapacityReservationId: !Ref CapacityReservationId
+          - !Ref 'AWS::NoValue'
+        BlockDeviceMappings:
+          - DeviceName: /dev/sda1
+            Ebs:
+              VolumeType: gp3
+              Iops: 6000
+              Throughput: 500
+              VolumeSize: !Ref RootVolumeSize
+              Encrypted: true
+              DeleteOnTermination: true
+  SandboxSecurityGroup:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: Private sandbox HTTPS from the controller security group
+      VpcId: !Ref VpcId
+      SecurityGroupIngress:
+        - IpProtocol: tcp
+          FromPort: 8443
+          ToPort: 8443
+          SourceSecurityGroupId: !Ref SecurityGroupId
+  Worker:
+    Type: AWS::EC2::Instance
+    Properties:
+      ImageId: !Ref ImageId
+      InstanceType: !Ref InstanceType
+      IamInstanceProfile: !Ref WorkerProfile
+      InstanceInitiatedShutdownBehavior: stop
+      LaunchTemplate:
+        LaunchTemplateId: !Ref CapacityBlockLaunchTemplate
+        Version: !GetAtt CapacityBlockLaunchTemplate.LatestVersionNumber
+      MetadataOptions:
+        HttpTokens: required
+        HttpEndpoint: enabled
+      NetworkInterfaces:
+        - DeviceIndex: '0'
+          AssociatePublicIpAddress: true
+          SubnetId: !Ref SubnetId
+          GroupSet: [!Ref SecurityGroupId, !Ref SandboxSecurityGroup]
+      UserData:
+        Fn::Base64: !Ref Bootstrap
+      Tags:
+        - Key: Name
+          Value: open-binder-design-campaign-gpu
+        - Key: Project
+          Value: open-binder-design
+  ModelVolume:
+    Type: AWS::EC2::Volume
+    Properties:
+      AvailabilityZone: !Ref AvailabilityZone
+      SnapshotId: !If [RestoreSnapshot, !Ref SnapshotId, !Ref 'AWS::NoValue']
+      VolumeInitializationRate: !If [RestoreSnapshot, 300, !Ref 'AWS::NoValue']
+      Size: !Ref ModelVolumeSize
+      VolumeType: gp3
+      Iops: 6000
+      Throughput: 500
+      Encrypted: true
+      Tags:
+        - Key: Project
+          Value: open-binder-design
+        - Key: Name
+          Value: open-binder-design-campaign-workspace
+  ModelAttachment:
+    Type: AWS::EC2::VolumeAttachment
+    Properties:
+      Device: /dev/sdf
+      InstanceId: !Ref Worker
+      VolumeId: !Ref ModelVolume
+  DeadlineRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: scheduler.amazonaws.com
+            Action: sts:AssumeRole
+      Policies:
+        - PolicyName: StopThisWorker
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Effect: Allow
+                Action: ec2:StopInstances
+                Resource: !Sub 'arn:${AWS::Partition}:ec2:${AWS::Region}:${AWS::AccountId}:instance/${Worker}'
+  DeadlineSchedule:
+    Type: AWS::Scheduler::Schedule
+    Properties:
+      ScheduleExpression: !Sub 'at(${Deadline})'
+      ScheduleExpressionTimezone: UTC
+      FlexibleTimeWindow:
+        Mode: 'OFF'
+      Target:
+        Arn: !Sub arn:${AWS::Partition}:scheduler:::aws-sdk:ec2:stopInstances
+        RoleArn: !GetAtt DeadlineRole.Arn
+        Input: !Sub '{"InstanceIds":["${Worker}"]}'
+        RetryPolicy:
+          MaximumRetryAttempts: 3
+          MaximumEventAgeInSeconds: 300
+Outputs:
+  InstanceId:
+    Value: !Ref Worker
+  ModelVolumeId:
+    Value: !Ref ModelVolume

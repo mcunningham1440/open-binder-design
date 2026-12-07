@@ -1,0 +1,2145 @@
+{
+  "uniprot_accession": "P15692",
+  "scoring_construct_residues_one_based_inclusive": [
+    220,
+    313
+  ],
+  "source": "PDBe/SIFTS mappings (per-entry, retrieved from https://www.ebi.ac.uk/pdbe/api/mappings/uniprot/<pdb_id>).",
+  "binder_exclusion_rule_ignored": true,
+  "excluded_designed_or_sdab_entries": [
+    "1KAT",
+    "1VPP",
+    "3P9W",
+    "3S1B",
+    "3S1K",
+    "43NO",
+    "4GLN",
+    "4GLS",
+    "4QAF",
+    "4WPB",
+    "5FV1",
+    "5FV2",
+    "5HHC",
+    "5HHD",
+    "5O4E",
+    "6D3O",
+    "6V7K",
+    "6Z13",
+    "6Z3F",
+    "6ZBR",
+    "6ZCD",
+    "7LL8",
+    "7LL9",
+    "9JU1",
+    "9KKU"
+  ],
+  "original_manifest_confirmed": false,
+  "entries": [
+    {
+      "pdb_id": "1BJ1",
+      "deposited_file": "1BJ1.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/1BJ1",
+      "sifts_mapping_file": "mappings/1BJ1.json",
+      "vegfa_chains": [
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "V",
+          "entity_id": "3",
+          "uniprot_residues_one_based_inclusive": [
+            214,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.258
+        },
+        {
+          "label_asym_id": "D",
+          "author_chain_id": "W",
+          "entity_id": "3",
+          "uniprot_residues_one_based_inclusive": [
+            214,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.258
+        }
+      ],
+      "partner_review": {
+        "classification": "conventional_vh_vl_antibody",
+        "reason": "Retain under the approved conventional-antibody exception. Humanized anti-VEGF therapeutic antibody Fab.",
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/9753694/"
+        ],
+        "citation_titles": [
+          "VEGF and the Fab fragment of a humanized neutralizing antibody: crystal structure of the complex at 2.4 A resolution and mutational analysis of the interface.",
+          "Antibody Humanization Using Monovalent Phage Display",
+          "Humanization of an Anti-Vascular Endothelial Growth Factor Monoclonal Antibody for the Therapy of Solid Tumors and Other Disorders"
+        ]
+      }
+    },
+    {
+      "pdb_id": "1CZ8",
+      "deposited_file": "1CZ8.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/1CZ8",
+      "sifts_mapping_file": "mappings/1CZ8.json",
+      "vegfa_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "V",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            220,
+            313
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            94
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.238
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "W",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            220,
+            313
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            94
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.238
+        }
+      ],
+      "partner_review": {
+        "classification": "conventional_vh_vl_antibody",
+        "reason": "Retain under the approved conventional-antibody exception. Affinity-matured, optimized anti-VEGF antibody Fab.",
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/10543973/"
+        ],
+        "citation_titles": [
+          "Selection and analysis of an optimized anti-VEGF antibody: crystal structure of an affinity-matured Fab in complex with antigen.",
+          "VEGF and the Fab fragment of a humanized neutralizing antibody: crystal structure of the complex at 2.4 A resolution and mutational analysis of the interface."
+        ]
+      }
+    },
+    {
+      "pdb_id": "1FLT",
+      "deposited_file": "1FLT.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/1FLT",
+      "sifts_mapping_file": "mappings/1FLT.json",
+      "vegfa_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "V",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            218,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            98
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.248
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "W",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            218,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            98
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.248
+        }
+      ],
+      "partner_review": {
+        "classification": "natural_protein_partner",
+        "reason": "Native ligand/receptor or natural viral binding partner; expression constructs and target mutations do not alone establish engineered binder specificity."
+      }
+    },
+    {
+      "pdb_id": "1MJV",
+      "deposited_file": "1MJV.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/1MJV",
+      "sifts_mapping_file": "mappings/1MJV.json",
+      "vegfa_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            220,
+            314
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            96
+          ],
+          "identity_to_canonical": 0.98,
+          "coverage_of_canonical": 0.241
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            220,
+            314
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            96
+          ],
+          "identity_to_canonical": 0.98,
+          "coverage_of_canonical": 0.241
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "1MKG",
+      "deposited_file": "1MKG.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/1MKG",
+      "sifts_mapping_file": "mappings/1MKG.json",
+      "vegfa_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            220,
+            314
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            96
+          ],
+          "identity_to_canonical": 0.98,
+          "coverage_of_canonical": 0.241
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            220,
+            314
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            96
+          ],
+          "identity_to_canonical": 0.98,
+          "coverage_of_canonical": 0.241
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            220,
+            314
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            96
+          ],
+          "identity_to_canonical": 0.98,
+          "coverage_of_canonical": 0.241
+        },
+        {
+          "label_asym_id": "D",
+          "author_chain_id": "D",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            220,
+            314
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            96
+          ],
+          "identity_to_canonical": 0.98,
+          "coverage_of_canonical": 0.241
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "1MKK",
+      "deposited_file": "1MKK.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/1MKK",
+      "sifts_mapping_file": "mappings/1MKK.json",
+      "vegfa_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            220,
+            314
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            96
+          ],
+          "identity_to_canonical": 0.98,
+          "coverage_of_canonical": 0.241
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            220,
+            314
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            96
+          ],
+          "identity_to_canonical": 0.98,
+          "coverage_of_canonical": 0.241
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "1QTY",
+      "deposited_file": "1QTY.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/1QTY",
+      "sifts_mapping_file": "mappings/1QTY.json",
+      "vegfa_chains": [
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "R",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            214,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.258
+        },
+        {
+          "label_asym_id": "D",
+          "author_chain_id": "S",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            214,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.258
+        },
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "V",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            214,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.258
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "W",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            214,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.258
+        }
+      ],
+      "partner_review": {
+        "classification": "natural_protein_partner",
+        "reason": "Native ligand/receptor or natural viral binding partner; expression constructs and target mutations do not alone establish engineered binder specificity."
+      }
+    },
+    {
+      "pdb_id": "1TZH",
+      "deposited_file": "1TZH.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/1TZH",
+      "sifts_mapping_file": "mappings/1TZH.json",
+      "vegfa_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "V",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            214,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.258
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "W",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            214,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.258
+        }
+      ],
+      "partner_review": {
+        "classification": "conventional_vh_vl_antibody",
+        "reason": "Retain under the approved conventional-antibody exception. Synthetic four-amino-acid-code antibody YADS1.",
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/15306681/",
+          "https://pubmed.ncbi.nlm.nih.gov/15066433/"
+        ],
+        "citation_titles": [
+          "Synthetic antibodies from a four-amino-acid code: A dominant role for tyrosine in antigen recognition",
+          "Phage-displayed antibody libraries of synthetic heavy chain complementarity determining regions"
+        ]
+      }
+    },
+    {
+      "pdb_id": "1TZI",
+      "deposited_file": "1TZI.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/1TZI",
+      "sifts_mapping_file": "mappings/1TZI.json",
+      "vegfa_chains": [
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "V",
+          "entity_id": "3",
+          "uniprot_residues_one_based_inclusive": [
+            214,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.258
+        }
+      ],
+      "partner_review": {
+        "classification": "conventional_vh_vl_antibody",
+        "reason": "Retain under the approved conventional-antibody exception. Synthetic four-amino-acid-code antibody YADS2.",
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/15306681/"
+        ],
+        "citation_titles": [
+          "Synthetic antibodies from a four-amino-acid code: A dominant role for tyrosine in antigen recognition",
+          "Phage-displayed antibody libraries of synthetic heavy chain complementarity determining regions"
+        ]
+      }
+    },
+    {
+      "pdb_id": "1VPF",
+      "deposited_file": "1VPF.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/1VPF",
+      "sifts_mapping_file": "mappings/1VPF.json",
+      "vegfa_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            214,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.258
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            214,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.258
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            214,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.258
+        },
+        {
+          "label_asym_id": "D",
+          "author_chain_id": "D",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            214,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.258
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "2FJG",
+      "deposited_file": "2FJG.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/2FJG",
+      "sifts_mapping_file": "mappings/2FJG.json",
+      "vegfa_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "V",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            214,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.258
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "W",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            214,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.258
+        }
+      ],
+      "partner_review": {
+        "classification": "conventional_vh_vl_antibody",
+        "reason": "Retain under the approved conventional-antibody exception. Synthetic phage-derived antibody G6.",
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/16373345/"
+        ],
+        "citation_titles": [
+          "Structure-function studies of two synthetic anti-vascular endothelial growth factor Fabs and comparison with the Avastin Fab."
+        ]
+      }
+    },
+    {
+      "pdb_id": "2FJH",
+      "deposited_file": "2FJH.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/2FJH",
+      "sifts_mapping_file": "mappings/2FJH.json",
+      "vegfa_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "V",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            214,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.258
+        },
+        {
+          "label_asym_id": "D",
+          "author_chain_id": "W",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            214,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.258
+        }
+      ],
+      "partner_review": {
+        "classification": "conventional_vh_vl_antibody",
+        "reason": "Retain under the approved conventional-antibody exception. Synthetic phage-derived antibody B20-4.",
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/16373345/"
+        ],
+        "citation_titles": [
+          "Structure-function studies of two synthetic anti-vascular endothelial growth factor Fabs and comparison with the Avastin Fab."
+        ]
+      }
+    },
+    {
+      "pdb_id": "2QR0",
+      "deposited_file": "2QR0.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/2QR0",
+      "sifts_mapping_file": "mappings/2QR0.json",
+      "vegfa_chains": [
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "3",
+          "uniprot_residues_one_based_inclusive": [
+            219,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            97
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.246
+        },
+        {
+          "label_asym_id": "D",
+          "author_chain_id": "D",
+          "entity_id": "3",
+          "uniprot_residues_one_based_inclusive": [
+            219,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            97
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.246
+        },
+        {
+          "label_asym_id": "I",
+          "author_chain_id": "I",
+          "entity_id": "3",
+          "uniprot_residues_one_based_inclusive": [
+            219,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            97
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.246
+        },
+        {
+          "label_asym_id": "J",
+          "author_chain_id": "J",
+          "entity_id": "3",
+          "uniprot_residues_one_based_inclusive": [
+            219,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            97
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.246
+        },
+        {
+          "label_asym_id": "O",
+          "author_chain_id": "O",
+          "entity_id": "3",
+          "uniprot_residues_one_based_inclusive": [
+            219,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            97
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.246
+        },
+        {
+          "label_asym_id": "P",
+          "author_chain_id": "P",
+          "entity_id": "3",
+          "uniprot_residues_one_based_inclusive": [
+            219,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            97
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.246
+        },
+        {
+          "label_asym_id": "U",
+          "author_chain_id": "U",
+          "entity_id": "3",
+          "uniprot_residues_one_based_inclusive": [
+            219,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            97
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.246
+        },
+        {
+          "label_asym_id": "V",
+          "author_chain_id": "V",
+          "entity_id": "3",
+          "uniprot_residues_one_based_inclusive": [
+            219,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            97
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.246
+        }
+      ],
+      "partner_review": {
+        "classification": "conventional_vh_vl_antibody",
+        "reason": "Retain under the approved conventional-antibody exception. Synthetic antibody from a minimalist Tyr/Ser phage-displayed library.",
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/17825836/"
+        ],
+        "citation_titles": [
+          "High-throughput generation of synthetic antibodies from highly functional minimalist phage-displayed libraries"
+        ]
+      }
+    },
+    {
+      "pdb_id": "2VPF",
+      "deposited_file": "2VPF.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/2VPF",
+      "sifts_mapping_file": "mappings/2VPF.json",
+      "vegfa_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            214,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.258
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            214,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.258
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            214,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.258
+        },
+        {
+          "label_asym_id": "D",
+          "author_chain_id": "D",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            214,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.258
+        },
+        {
+          "label_asym_id": "E",
+          "author_chain_id": "E",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            214,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.258
+        },
+        {
+          "label_asym_id": "F",
+          "author_chain_id": "F",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            214,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.258
+        },
+        {
+          "label_asym_id": "G",
+          "author_chain_id": "G",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            214,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.258
+        },
+        {
+          "label_asym_id": "H",
+          "author_chain_id": "H",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            214,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.258
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "3BDY",
+      "deposited_file": "3BDY.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/3BDY",
+      "sifts_mapping_file": "mappings/3BDY.json",
+      "vegfa_chains": [
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "V",
+          "entity_id": "3",
+          "uniprot_residues_one_based_inclusive": [
+            214,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.258
+        }
+      ],
+      "partner_review": {
+        "classification": "conventional_vh_vl_antibody",
+        "reason": "Retain under the approved conventional-antibody exception. Engineered dual-specific antibody bH1 derived from Herceptin.",
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/19299620/"
+        ],
+        "citation_titles": [
+          "Variants of the antibody herceptin that interact with HER2 and VEGF at the antigen binding site"
+        ]
+      }
+    },
+    {
+      "pdb_id": "3QTK",
+      "deposited_file": "3QTK.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/3QTK",
+      "sifts_mapping_file": "mappings/3QTK.json",
+      "vegfa_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            214,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.258
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "B",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            214,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.258
+        },
+        {
+          "label_asym_id": "D",
+          "author_chain_id": "C",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            214,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.258
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "D",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            214,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.258
+        },
+        {
+          "label_asym_id": "E",
+          "author_chain_id": "E",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            214,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.258
+        },
+        {
+          "label_asym_id": "F",
+          "author_chain_id": "F",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            214,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.258
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "3V2A",
+      "deposited_file": "3V2A.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/3V2A",
+      "sifts_mapping_file": "mappings/3V2A.json",
+      "vegfa_chains": [
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "A",
+          "entity_id": "2",
+          "uniprot_residues_one_based_inclusive": [
+            207,
+            320
+          ],
+          "polymer_residues_one_based_inclusive": [
+            14,
+            127
+          ],
+          "identity_to_canonical": 0.91,
+          "coverage_of_canonical": 0.289
+        }
+      ],
+      "partner_review": {
+        "classification": "natural_protein_partner",
+        "reason": "Native ligand/receptor or natural viral binding partner; expression constructs and target mutations do not alone establish engineered binder specificity."
+      }
+    },
+    {
+      "pdb_id": "4KZN",
+      "deposited_file": "4KZN.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/4KZN",
+      "sifts_mapping_file": "mappings/4KZN.json",
+      "vegfa_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "A",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            219,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            8,
+            104
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.246
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "4ZFF",
+      "deposited_file": "4ZFF.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/4ZFF",
+      "sifts_mapping_file": "mappings/4ZFF.json",
+      "vegfa_chains": [
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "C",
+          "entity_id": "3",
+          "uniprot_residues_one_based_inclusive": [
+            217,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            99
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.251
+        },
+        {
+          "label_asym_id": "D",
+          "author_chain_id": "D",
+          "entity_id": "3",
+          "uniprot_residues_one_based_inclusive": [
+            217,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            99
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.251
+        }
+      ],
+      "partner_review": {
+        "classification": "conventional_vh_vl_antibody",
+        "reason": "Retain under the approved conventional-antibody exception. Engineered dual-specific antibody 5A12.",
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/26088137/"
+        ],
+        "citation_titles": [
+          "Deep Sequencing-guided Design of a High Affinity Dual Specificity Antibody to Target Two Angiogenic Factors in Neovascular Age-related Macular Degeneration."
+        ]
+      }
+    },
+    {
+      "pdb_id": "5T89",
+      "deposited_file": "5T89.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/5T89",
+      "sifts_mapping_file": "mappings/5T89.json",
+      "vegfa_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "V",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            207,
+            321
+          ],
+          "polymer_residues_one_based_inclusive": [
+            11,
+            125
+          ],
+          "identity_to_canonical": 0.99,
+          "coverage_of_canonical": 0.291
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "W",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            207,
+            321
+          ],
+          "polymer_residues_one_based_inclusive": [
+            11,
+            125
+          ],
+          "identity_to_canonical": 0.99,
+          "coverage_of_canonical": 0.291
+        }
+      ],
+      "partner_review": {
+        "classification": "natural_protein_partner",
+        "reason": "Native ligand/receptor or natural viral binding partner; expression constructs and target mutations do not alone establish engineered binder specificity."
+      }
+    },
+    {
+      "pdb_id": "6BFT",
+      "deposited_file": "6BFT.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/6BFT",
+      "sifts_mapping_file": "mappings/6BFT.json",
+      "vegfa_chains": [
+        {
+          "label_asym_id": "F",
+          "author_chain_id": "C",
+          "entity_id": "3",
+          "uniprot_residues_one_based_inclusive": [
+            216,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.253
+        },
+        {
+          "label_asym_id": "E",
+          "author_chain_id": "G",
+          "entity_id": "3",
+          "uniprot_residues_one_based_inclusive": [
+            216,
+            315
+          ],
+          "polymer_residues_one_based_inclusive": [
+            3,
+            102
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.253
+        }
+      ],
+      "partner_review": {
+        "classification": "conventional_vh_vl_antibody",
+        "reason": "Retain under the approved conventional-antibody exception. Engineered bevacizumab Fab framework mutant.",
+        "pubmed_urls": [],
+        "citation_titles": [
+          "Stable human IgG antibody therapeutics with native\nframework structure"
+        ]
+      }
+    },
+    {
+      "pdb_id": "6T9D",
+      "deposited_file": "6T9D.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/6T9D",
+      "sifts_mapping_file": "mappings/6T9D.json",
+      "vegfa_chains": [
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "CCC",
+          "entity_id": "3",
+          "uniprot_residues_one_based_inclusive": [
+            207,
+            321
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            115
+          ],
+          "identity_to_canonical": 0.99,
+          "coverage_of_canonical": 0.291
+        },
+        {
+          "label_asym_id": "D",
+          "author_chain_id": "DDD",
+          "entity_id": "3",
+          "uniprot_residues_one_based_inclusive": [
+            207,
+            321
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            115
+          ],
+          "identity_to_canonical": 0.99,
+          "coverage_of_canonical": 0.291
+        }
+      ],
+      "partner_review": {
+        "classification": "conventional_vh_vl_antibody",
+        "reason": "Retain under the approved conventional-antibody exception. Engineered bispecific therapeutic DutaFab.",
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/33514724/"
+        ],
+        "citation_titles": [
+          "DutaFabs are engineered therapeutic Fab fragments that can bind two targets simultaneously."
+        ]
+      }
+    },
+    {
+      "pdb_id": "6ZFL",
+      "deposited_file": "6ZFL.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/6ZFL",
+      "sifts_mapping_file": "mappings/6ZFL.json",
+      "vegfa_chains": [
+        {
+          "label_asym_id": "A",
+          "author_chain_id": "V",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            219,
+            313
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            96
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.241
+        },
+        {
+          "label_asym_id": "B",
+          "author_chain_id": "W",
+          "entity_id": "1",
+          "uniprot_residues_one_based_inclusive": [
+            219,
+            313
+          ],
+          "polymer_residues_one_based_inclusive": [
+            2,
+            96
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.241
+        }
+      ],
+      "partner_review": {
+        "classification": "target_only_or_nonprotein_partner",
+        "reason": "No separate protein/peptide binder in the deposited polymer entities."
+      }
+    },
+    {
+      "pdb_id": "7KEZ",
+      "deposited_file": "7KEZ.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/7KEZ",
+      "sifts_mapping_file": "mappings/7KEZ.json",
+      "vegfa_chains": [
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "V",
+          "entity_id": "3",
+          "uniprot_residues_one_based_inclusive": [
+            207,
+            316
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            110
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.278
+        }
+      ],
+      "partner_review": {
+        "classification": "conventional_vh_vl_antibody",
+        "reason": "Retain under the approved conventional-antibody exception. Designed antibody bH1 CDR H3 loop variant 16_0325. The operator explicitly accepted computational whole-H3 replacement within the conventional VH/VL exception.",
+        "pubmed_urls": [],
+        "citation_titles": [
+          "Crystal structure of bH1 Fab CDR H3 loop variants in apo form and in complex with VEGF",
+          "ADAPTing Antibody H3 Loops to Cognate Antigens Using Human Germline Derived Sequences"
+        ],
+        "primary_study_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8560851/"
+      }
+    },
+    {
+      "pdb_id": "7KF0",
+      "deposited_file": "7KF0.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/7KF0",
+      "sifts_mapping_file": "mappings/7KF0.json",
+      "vegfa_chains": [
+        {
+          "label_asym_id": "F",
+          "author_chain_id": "C",
+          "entity_id": "3",
+          "uniprot_residues_one_based_inclusive": [
+            207,
+            316
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            110
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.278
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "V",
+          "entity_id": "3",
+          "uniprot_residues_one_based_inclusive": [
+            207,
+            316
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            110
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.278
+        }
+      ],
+      "partner_review": {
+        "classification": "conventional_vh_vl_antibody",
+        "reason": "Retain under the approved conventional-antibody exception. Designed antibody bH1 CDR H3 loop variant 13_0346. The operator explicitly accepted computational whole-H3 replacement within the conventional VH/VL exception.",
+        "pubmed_urls": [],
+        "citation_titles": [
+          "Crystal structure of bH1 Fab CDR H3 loop variants in apo form and in complex with VEGF",
+          "ADAPTing Antibody H3 Loops to Cognate Antigens Using Human Germline Derived Sequences"
+        ],
+        "primary_study_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8560851/"
+      }
+    },
+    {
+      "pdb_id": "7KF1",
+      "deposited_file": "7KF1.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/7KF1",
+      "sifts_mapping_file": "mappings/7KF1.json",
+      "vegfa_chains": [
+        {
+          "label_asym_id": "F",
+          "author_chain_id": "C",
+          "entity_id": "3",
+          "uniprot_residues_one_based_inclusive": [
+            207,
+            316
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            110
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.278
+        },
+        {
+          "label_asym_id": "I",
+          "author_chain_id": "F",
+          "entity_id": "3",
+          "uniprot_residues_one_based_inclusive": [
+            207,
+            316
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            110
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.278
+        },
+        {
+          "label_asym_id": "L",
+          "author_chain_id": "J",
+          "entity_id": "3",
+          "uniprot_residues_one_based_inclusive": [
+            207,
+            316
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            110
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.278
+        },
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "V",
+          "entity_id": "3",
+          "uniprot_residues_one_based_inclusive": [
+            207,
+            316
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            110
+          ],
+          "identity_to_canonical": 1.0,
+          "coverage_of_canonical": 0.278
+        }
+      ],
+      "partner_review": {
+        "classification": "conventional_vh_vl_antibody",
+        "reason": "Retain under the approved conventional-antibody exception. Designed antibody bH1 CDR H3 loop variant 14_0130. The operator explicitly accepted computational whole-H3 replacement within the conventional VH/VL exception.",
+        "pubmed_urls": [],
+        "citation_titles": [
+          "Crystal structure of bH1 Fab CDR H3 loop variants in apo form and in complex with VEGF",
+          "ADAPTing Antibody H3 Loops to Cognate Antigens Using Human Germline Derived Sequences"
+        ],
+        "primary_study_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8560851/"
+      }
+    },
+    {
+      "pdb_id": "8UWZ",
+      "deposited_file": "8UWZ.cif",
+      "rcsb_url": "https://www.rcsb.org/structure/8UWZ",
+      "sifts_mapping_file": "mappings/8UWZ.json",
+      "vegfa_chains": [
+        {
+          "label_asym_id": "C",
+          "author_chain_id": "E",
+          "entity_id": "3",
+          "uniprot_residues_one_based_inclusive": [
+            207,
+            321
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            115
+          ],
+          "identity_to_canonical": 0.99,
+          "coverage_of_canonical": 0.291
+        },
+        {
+          "label_asym_id": "D",
+          "author_chain_id": "F",
+          "entity_id": "3",
+          "uniprot_residues_one_based_inclusive": [
+            207,
+            321
+          ],
+          "polymer_residues_one_based_inclusive": [
+            1,
+            115
+          ],
+          "identity_to_canonical": 0.99,
+          "coverage_of_canonical": 0.291
+        }
+      ],
+      "partner_review": {
+        "classification": "conventional_vh_vl_antibody",
+        "reason": "Retain under the approved conventional-antibody exception. Synthetic human anti-VEGF antibody raamsizumab with a light-chain variant.",
+        "pubmed_urls": [],
+        "citation_titles": [
+          "Raamsizumab: A Potent Synthetic Human Anti-VEGF Neutralizing Fab for Treatment of Ocular Neovascularization Diseases"
+        ]
+      }
+    }
+  ],
+  "binder_exclusion_review": {
+    "reviewed_on": "2026-11-03",
+    "reviewed_source_commit": "8f7a21fbaf28a8a5dd46ba7dd52db3847d841a5a",
+    "policy": "Retain complete deposited structures containing folded human VEGF-A receptor-binding sequence overlapping canonical P15692 residues 220-313, including target variants, tags, fusion partners and coordinate omissions. Apply the TREM2/EGFR antibody precedents: retain conventional VH/VL antibodies including synthetic-library/phage-selected, affinity-matured, chimeric, Fab/Fv/scFv and bispecific-derived formats, including computational whole-CDR redesigns. Exclude designed non-antibody binders and all single-domain antibodies, consistent with the BHRF1 BINDI exclusion and the remaining report guidance. Engineered Fc-loop binders do not qualify for the conventional VH/VL exception. Do not select entries to match Anthropic counts or infer an unpublished date cutoff.",
+    "supersedes": "The earlier strict 12-entry VEGF-A curation in notes/history/target-exclusions-20261103.md; TNF-alpha is not changed by this decision.",
+    "precedent_sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8575122/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12351705/",
+      "https://www.rcsb.org/structure/4OYD"
+    ],
+    "candidate_search_url": "https://www.ebi.ac.uk/pdbe/api/mappings/all_isoforms/P15692",
+    "candidate_pdb_ids": [
+      "1BJ1",
+      "1CZ8",
+      "1FLT",
+      "1KAT",
+      "1MJV",
+      "1MKG",
+      "1MKK",
+      "1QTY",
+      "1TZH",
+      "1TZI",
+      "1VPF",
+      "1VPP",
+      "2FJG",
+      "2FJH",
+      "2QR0",
+      "2VPF",
+      "3BDY",
+      "3P9W",
+      "3QTK",
+      "3S1B",
+      "3S1K",
+      "3V2A",
+      "43NO",
+      "4GLN",
+      "4GLS",
+      "4KZN",
+      "4QAF",
+      "4WPB",
+      "4ZFF",
+      "5FV1",
+      "5FV2",
+      "5HHC",
+      "5HHD",
+      "5O4E",
+      "5T89",
+      "6BFT",
+      "6D3O",
+      "6T9D",
+      "6V7K",
+      "6Z13",
+      "6Z3F",
+      "6ZBR",
+      "6ZCD",
+      "6ZFL",
+      "7KEZ",
+      "7KF0",
+      "7KF1",
+      "7LL8",
+      "7LL9",
+      "8UWZ",
+      "9JU1",
+      "9KKU"
+    ],
+    "out_of_scope_c_terminal_entries": [
+      "1KMX",
+      "1VGH",
+      "2VGH",
+      "4DEQ",
+      "5DN2"
+    ],
+    "nonhuman_sequence_search_hits": [
+      "10RI",
+      "10RJ",
+      "10RK"
+    ],
+    "unreleased_withdrawn_paper_entry": "7KF2",
+    "computational_h3_redesigns_retained": [
+      "7KEZ",
+      "7KF0",
+      "7KF1"
+    ],
+    "excluded_entries": [
+      {
+        "pdb_id": "1KAT",
+        "classification": "designed_non_antibody_binder",
+        "reason": "Phage-derived designed peptide antagonist.",
+        "rcsb_url": "https://www.rcsb.org/structure/1KAT",
+        "deposited_title": "Solution Structure of a Phage-Derived Peptide Antagonist in Complex with Vascular Endothelial Growth Factor",
+        "citation_titles": [
+          "Solution Structure of a Phage-derived Peptide Antagonist in Complex with Vascular Endothelial Growth Factor"
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/11866530/"
+        ],
+        "omitted_source_files": {
+          "pdb/1KAT.cif": {
+            "sha256": "20165606f907eac9d652d43cd187e64d33c4830f756fab712e8702fad2d0ed22",
+            "bytes": 8099762,
+            "source_url": "https://files.rcsb.org/download/1KAT.cif"
+          },
+          "pdb/mappings/1KAT.json": {
+            "sha256": "a1190adaa6c9691b7c55c2491011ae5200cf2a1772cc06180d2b37712a30b4e0",
+            "bytes": 1003,
+            "source_url": null
+          }
+        }
+      },
+      {
+        "pdb_id": "1VPP",
+        "classification": "designed_non_antibody_binder",
+        "reason": "Designed receptor-blocking peptide V108.",
+        "rcsb_url": "https://www.rcsb.org/structure/1VPP",
+        "deposited_title": "COMPLEX BETWEEN VEGF AND A RECEPTOR BLOCKING PEPTIDE",
+        "citation_titles": [
+          "Crystal structure of the complex between VEGF and a receptor-blocking peptide."
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/9922142/"
+        ],
+        "omitted_source_files": {
+          "pdb/1VPP.cif": {
+            "sha256": "3a4ba45ba5434feb3cf045eef860740f4fa3850408ad85ba31c7ee111b28bb8f",
+            "bytes": 272323,
+            "source_url": "https://files.rcsb.org/download/1VPP.cif"
+          },
+          "pdb/mappings/1VPP.json": {
+            "sha256": "0e18947a76fbd2eb4df51c0e85e68ecb2f0003d1f7bcaf44dc165fb8d6897b77",
+            "bytes": 1011,
+            "source_url": null
+          }
+        }
+      },
+      {
+        "pdb_id": "3P9W",
+        "classification": "single_domain_antibody",
+        "reason": "Autonomous VH single-domain antibody.",
+        "rcsb_url": "https://www.rcsb.org/structure/3P9W"
+      },
+      {
+        "pdb_id": "3S1B",
+        "classification": "designed_non_antibody_binder",
+        "reason": "Engineered mini-Z scaffold binder.",
+        "rcsb_url": "https://www.rcsb.org/structure/3S1B",
+        "deposited_title": "The Development of Peptide-based Tools for the Analysis of Angiogenesis",
+        "citation_titles": [
+          "The development of Peptide-based tools for the analysis of angiogenesis."
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/21802005/"
+        ],
+        "omitted_source_files": {
+          "pdb/3S1B.cif": {
+            "sha256": "d5b77ce88134ea61553e231729c08d8738f9f44e606847b4901e2953098d1482",
+            "bytes": 239745,
+            "source_url": "https://files.rcsb.org/download/3S1B.cif"
+          },
+          "pdb/mappings/3S1B.json": {
+            "sha256": "5128b28161a9eabba02ecbd692e47042959948eedb0dc3fb66e701bb82a0284b",
+            "bytes": 571,
+            "source_url": null
+          }
+        }
+      },
+      {
+        "pdb_id": "3S1K",
+        "classification": "designed_non_antibody_binder",
+        "reason": "Engineered Z-domain scaffold binder.",
+        "rcsb_url": "https://www.rcsb.org/structure/3S1K",
+        "deposited_title": "The Development of Peptide-based Tools for the Analysis of Angiogenesis",
+        "citation_titles": [
+          "The development of Peptide-based tools for the analysis of angiogenesis."
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/21802005/"
+        ],
+        "omitted_source_files": {
+          "pdb/3S1K.cif": {
+            "sha256": "be4342cdfa7e6b25178675ab798a26eff479b7b544e8c8fe3e59db9eb53f6de8",
+            "bytes": 492962,
+            "source_url": "https://files.rcsb.org/download/3S1K.cif"
+          },
+          "pdb/mappings/3S1K.json": {
+            "sha256": "3ef864dfe56436c25535ad61f48f3ff89253d629131a1d705065cf9613050464",
+            "bytes": 1011,
+            "source_url": null
+          }
+        }
+      },
+      {
+        "pdb_id": "43NO",
+        "classification": "designed_non_antibody_binder",
+        "reason": "De novo designed binder.",
+        "rcsb_url": "https://www.rcsb.org/structure/43NO"
+      },
+      {
+        "pdb_id": "4GLN",
+        "classification": "designed_non_antibody_binder",
+        "reason": "Designed mirror-image D-protein antagonist RFX001.",
+        "rcsb_url": "https://www.rcsb.org/structure/4GLN",
+        "deposited_title": "Crystal Structure of Chemically Synthesized Heterochiral {D-Protein Antagonist plus VEGF-A} Protein Complex in space group P21/n",
+        "citation_titles": [
+          "Chemical synthesis and X-ray structure of a heterochiral {D-protein antagonist plus vascular endothelial growth factor} protein complex by racemic crystallography."
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/22927390/"
+        ],
+        "omitted_source_files": {
+          "pdb/4GLN.cif": {
+            "sha256": "6f9d349cd57e80b97b5e4ef316e7fbe0783ce58088ffc478a9e05a03c6b23bba",
+            "bytes": 600096,
+            "source_url": "https://files.rcsb.org/download/4GLN.cif"
+          },
+          "pdb/mappings/4GLN.json": {
+            "sha256": "4ade6e572cde43e2d800d37b0f7bdff6a1af29d3e4dba63dde1802ebc359a713",
+            "bytes": 1011,
+            "source_url": null
+          }
+        }
+      },
+      {
+        "pdb_id": "4GLS",
+        "classification": "designed_non_antibody_binder",
+        "reason": "Designed mirror-image RFX001 antagonist; includes heterochiral complexes.",
+        "rcsb_url": "https://www.rcsb.org/structure/4GLS",
+        "deposited_title": "Crystal Structure of Chemically Synthesized Heterochiral {D-Protein Antagonist plus VEGF-A} Protein Complex in space group P21",
+        "citation_titles": [
+          "Chemical synthesis and X-ray structure of a heterochiral {D-protein antagonist plus vascular endothelial growth factor} protein complex by racemic crystallography."
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/22927390/"
+        ],
+        "omitted_source_files": {
+          "pdb/4GLS.cif": {
+            "sha256": "a56456da2491efc6fb584960bb210f554c7c1aa6bcdd927193a3af7560e14b56",
+            "bytes": 1156089,
+            "source_url": "https://files.rcsb.org/download/4GLS.cif"
+          },
+          "pdb/mappings/4GLS.json": {
+            "sha256": "2e5fc3ed7dd01155e33730e1ade60426047186f4594010bef82db448991b8c79",
+            "bytes": 1011,
+            "source_url": null
+          }
+        }
+      },
+      {
+        "pdb_id": "4QAF",
+        "classification": "designed_non_antibody_binder",
+        "reason": "Engineered anticalin scaffold binder.",
+        "rcsb_url": "https://www.rcsb.org/structure/4QAF"
+      },
+      {
+        "pdb_id": "4WPB",
+        "classification": "designed_non_antibody_binder",
+        "reason": "Designed alpha/beta-VEGF-1 antagonist derived from Z-domain scaffold.",
+        "rcsb_url": "https://www.rcsb.org/structure/4WPB",
+        "deposited_title": "Vascular endothelial growth factor in complex with alpha/beta-VEGF-1",
+        "citation_titles": [
+          "Targeting diverse protein-protein interaction interfaces with alpha / beta-peptides derived from the Z-domain scaffold."
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/25825775/"
+        ],
+        "omitted_source_files": {
+          "pdb/4WPB.cif": {
+            "sha256": "5aee7359d9fec01cc60c4a15869ef352206c9496bf2e0683b9a75ecb95b26ca4",
+            "bytes": 443791,
+            "source_url": "https://files.rcsb.org/download/4WPB.cif"
+          },
+          "pdb/mappings/4WPB.json": {
+            "sha256": "8c51188b75315bd2f77c6ff51bd6ec0f5bb19bc5d4bc282edf1b8f4cb970e6e2",
+            "bytes": 1011,
+            "source_url": null
+          }
+        }
+      },
+      {
+        "pdb_id": "5FV1",
+        "classification": "single_domain_antibody",
+        "reason": "Isolated VK single-domain antibody.",
+        "rcsb_url": "https://www.rcsb.org/structure/5FV1"
+      },
+      {
+        "pdb_id": "5FV2",
+        "classification": "single_domain_antibody",
+        "reason": "Isolated VH single-domain antibody.",
+        "rcsb_url": "https://www.rcsb.org/structure/5FV2"
+      },
+      {
+        "pdb_id": "5HHC",
+        "classification": "designed_non_antibody_binder",
+        "reason": "Designed D-protein antagonist RFX037; identified by the primary citation despite deposited entity descriptions.",
+        "rcsb_url": "https://www.rcsb.org/structure/5HHC",
+        "deposited_title": "Crystal Structure of Chemically Synthesized Heterochiral {RFX037 plus VEGF-A} Protein Complex in space group P21/n",
+        "citation_titles": [
+          "A Potent d-Protein Antagonist of VEGF-A is Nonimmunogenic, Metabolically Stable, and Longer-Circulating in Vivo."
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/26745345/"
+        ],
+        "omitted_source_files": {
+          "pdb/5HHC.cif": {
+            "sha256": "7fbf480fc20ed217efa0f24b87ef7e71861fb429cd6555d4e9135cbe737d81bb",
+            "bytes": 575455,
+            "source_url": "https://files.rcsb.org/download/5HHC.cif"
+          },
+          "pdb/mappings/5HHC.json": {
+            "sha256": "a91440103b50eb0f26ef0321501c62e535f3f6d14302bcf0f24446fecc69f2ab",
+            "bytes": 1011,
+            "source_url": null
+          }
+        }
+      },
+      {
+        "pdb_id": "5HHD",
+        "classification": "designed_non_antibody_binder",
+        "reason": "Designed mirror-image D-protein antagonist RFX037.",
+        "rcsb_url": "https://www.rcsb.org/structure/5HHD",
+        "deposited_title": "Crystal Structure of Chemically Synthesized Heterochiral {RFX037 plus VEGF-A} Protein Complex in space group P21",
+        "citation_titles": [
+          "A Potent d-Protein Antagonist of VEGF-A is Nonimmunogenic, Metabolically Stable, and Longer-Circulating in Vivo."
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/26745345/"
+        ],
+        "omitted_source_files": {
+          "pdb/5HHD.cif": {
+            "sha256": "2d9276ba58d9ad2a7ce21ec265273d40a482954119cd1ea9868eb06aad4672a9",
+            "bytes": 955571,
+            "source_url": "https://files.rcsb.org/download/5HHD.cif"
+          },
+          "pdb/mappings/5HHD.json": {
+            "sha256": "b8cab83eb1ea63d591ad5804a835834ab9b9c5014e226ff733c47d2c2652d52d",
+            "bytes": 1011,
+            "source_url": null
+          }
+        }
+      },
+      {
+        "pdb_id": "5O4E",
+        "classification": "engineered_fc_loop_binder",
+        "reason": "JanusCT6 Fcab binds through engineered Fc CH3 loops, outside the conventional VH/VL exception.",
+        "rcsb_url": "https://www.rcsb.org/structure/5O4E",
+        "primary_study_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5627596/"
+      },
+      {
+        "pdb_id": "6D3O",
+        "classification": "designed_non_antibody_binder",
+        "reason": "Designed non-helical alpha/beta-peptide HH4 antagonist.",
+        "rcsb_url": "https://www.rcsb.org/structure/6D3O",
+        "deposited_title": "Crystal Structure of Vascular Endothelial Growth Factor (VEGF8-109) with HH4, an alpha/beta-Peptide with Irregular Secondary Structure",
+        "citation_titles": [
+          "High-Resolution Structures for a Complex Between a Non-Helical Foldamer and VEGF"
+        ],
+        "pubmed_urls": [],
+        "omitted_source_files": {
+          "pdb/6D3O.cif": {
+            "sha256": "fa62338d1e135a52d613e574c93a0385c120f5a3e3d1368c3d7bda0dee81770e",
+            "bytes": 389131,
+            "source_url": "https://files.rcsb.org/download/6D3O.cif"
+          },
+          "pdb/mappings/6D3O.json": {
+            "sha256": "a77b234c6581917224f68975e80ff9f08f376c4c59dec413a93f01d4313ac14f",
+            "bytes": 1012,
+            "source_url": null
+          }
+        }
+      },
+      {
+        "pdb_id": "6V7K",
+        "classification": "designed_non_antibody_binder",
+        "reason": "Designed non-helical alpha/beta-peptide HH4 antagonist.",
+        "rcsb_url": "https://www.rcsb.org/structure/6V7K",
+        "deposited_title": "Crystal Structure of Vascular Endothelial Growth Factor (VEGF8-109) with one copy of HH4, an alpha/beta-Peptide with Irregular Secondary Structure",
+        "citation_titles": [
+          "High-Resolution Structure for a Complex Between One Copy of a Non-Helical Foldamer and VEGF"
+        ],
+        "pubmed_urls": [],
+        "omitted_source_files": {
+          "pdb/6V7K.cif": {
+            "sha256": "772b6cb823c8db49f723000a9871396a7930920eda1bbe72ff3b618f89690788",
+            "bytes": 240327,
+            "source_url": "https://files.rcsb.org/download/6V7K.cif"
+          },
+          "pdb/mappings/6V7K.json": {
+            "sha256": "88e76ec1fc4da54f4c5994f7109be961d551e04ee50a26ba14b09b1370f9f79d",
+            "bytes": 1011,
+            "source_url": null
+          }
+        }
+      },
+      {
+        "pdb_id": "6Z13",
+        "classification": "designed_non_antibody_binder",
+        "reason": "Designed bicyclic peptide 3C.",
+        "rcsb_url": "https://www.rcsb.org/structure/6Z13",
+        "deposited_title": "VEGF-A 13:107 crystallized with 3C bicyclic peptide",
+        "citation_titles": [
+          "Structural and ITC Characterization of Peptide-Protein Binding: Thermodynamic Consequences of Cyclization Constraints, a Case Study on Vascular Endothelial Growth Factor Ligands."
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/35665969/"
+        ],
+        "omitted_source_files": {
+          "pdb/6Z13.cif": {
+            "sha256": "30a806568a7c92b54a588bd99ab1a47082bcda2bd1d730f956c36aeef494d19d",
+            "bytes": 447147,
+            "source_url": "https://files.rcsb.org/download/6Z13.cif"
+          },
+          "pdb/mappings/6Z13.json": {
+            "sha256": "a61dfa36d290b25d0e760f927abf08f83d6811e4bb6284b038cc2a816fca8e8f",
+            "bytes": 1003,
+            "source_url": null
+          }
+        }
+      },
+      {
+        "pdb_id": "6Z3F",
+        "classification": "designed_non_antibody_binder",
+        "reason": "Designed bicyclic peptide 2C.",
+        "rcsb_url": "https://www.rcsb.org/structure/6Z3F",
+        "deposited_title": "VEGF-A 13:107 crystallized with 2C bicyclic peptide",
+        "citation_titles": [
+          "Structural and ITC Characterization of Peptide-Protein Binding: Thermodynamic Consequences of Cyclization Constraints, a Case Study on Vascular Endothelial Growth Factor Ligands."
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/35665969/"
+        ],
+        "omitted_source_files": {
+          "pdb/6Z3F.cif": {
+            "sha256": "114261faa76e407a111d9bc17e6198e99d2866f757f0854d4fa7eee41c530d37",
+            "bytes": 580692,
+            "source_url": "https://files.rcsb.org/download/6Z3F.cif"
+          },
+          "pdb/mappings/6Z3F.json": {
+            "sha256": "7ecfe2b22e948ebdcd43c9ef0e1b809be82c46ff884ca28af111d062a0ba2ee5",
+            "bytes": 1003,
+            "source_url": null
+          }
+        }
+      },
+      {
+        "pdb_id": "6ZBR",
+        "classification": "designed_non_antibody_binder",
+        "reason": "Designed bicyclic peptide 4C.",
+        "rcsb_url": "https://www.rcsb.org/structure/6ZBR",
+        "deposited_title": "VEGF-A 13:107 crystallized with 4C bicyclic peptide",
+        "citation_titles": [
+          "Structural and ITC Characterization of Peptide-Protein Binding: Thermodynamic Consequences of Cyclization Constraints, a Case Study on Vascular Endothelial Growth Factor Ligands."
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/35665969/"
+        ],
+        "omitted_source_files": {
+          "pdb/6ZBR.cif": {
+            "sha256": "72abc8f3922924ba3ddabc440060b2b33ff54e145b3744f874dcf1e88305b7e9",
+            "bytes": 606171,
+            "source_url": "https://files.rcsb.org/download/6ZBR.cif"
+          },
+          "pdb/mappings/6ZBR.json": {
+            "sha256": "efa0541e98173180fbb33f6f04fa90871bfb629922324dc14cd5cbcf3efe6030",
+            "bytes": 1003,
+            "source_url": null
+          }
+        }
+      },
+      {
+        "pdb_id": "6ZCD",
+        "classification": "designed_non_antibody_binder",
+        "reason": "Designed bicyclic peptide 1C derived from V114.",
+        "rcsb_url": "https://www.rcsb.org/structure/6ZCD",
+        "deposited_title": "VEGF-A 13:107 crystallized with 1C bicyclic peptide",
+        "citation_titles": [
+          "Structural and ITC Characterization of Peptide-Protein Binding: Thermodynamic Consequences of Cyclization Constraints, a Case Study on Vascular Endothelial Growth Factor Ligands."
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/35665969/"
+        ],
+        "omitted_source_files": {
+          "pdb/6ZCD.cif": {
+            "sha256": "fc345d44fa64264b07ffc45d4143843022301f900f5440944571a6ea85e211af",
+            "bytes": 602451,
+            "source_url": "https://files.rcsb.org/download/6ZCD.cif"
+          },
+          "pdb/mappings/6ZCD.json": {
+            "sha256": "f7c916f9906705606adfe49ee8f3cdb68ad7deca907b9219e8d91f21a33ae356",
+            "bytes": 1003,
+            "source_url": null
+          }
+        }
+      },
+      {
+        "pdb_id": "7LL8",
+        "classification": "designed_non_antibody_binder",
+        "reason": "Designed D-protein antagonist RFX-V1.",
+        "rcsb_url": "https://www.rcsb.org/structure/7LL8",
+        "deposited_title": "D-Protein RFX-V1 Bound to the VEGFR1 Domain 2 Site on VEGF-A",
+        "citation_titles": [
+          "A Non-immunogenic Bivalent d-Protein Potently Inhibits Retinal Vascularization and Tumor Growth."
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/33621466/"
+        ],
+        "omitted_source_files": {
+          "pdb/7LL8.cif": {
+            "sha256": "b45a045bc5d09402063829bd138405b3dd9e73c5ed912aa11dc3d88f0b70a1a3",
+            "bytes": 335217,
+            "source_url": "https://files.rcsb.org/download/7LL8.cif"
+          },
+          "pdb/mappings/7LL8.json": {
+            "sha256": "b5388c4fe5f31bfdf17bab3032130d630a078cfa0520233c00810ae5537ab37b",
+            "bytes": 1010,
+            "source_url": null
+          }
+        }
+      },
+      {
+        "pdb_id": "7LL9",
+        "classification": "designed_non_antibody_binder",
+        "reason": "Designed D-protein antagonist RFX-V2.",
+        "rcsb_url": "https://www.rcsb.org/structure/7LL9",
+        "deposited_title": "D-Protein RFX-V2 Bound to the VEGFR1 Domain 3 Site on VEGF-A",
+        "citation_titles": [
+          "A Non-immunogenic Bivalent d-Protein Potently Inhibits Retinal Vascularization and Tumor Growth."
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/33621466/"
+        ],
+        "omitted_source_files": {
+          "pdb/7LL9.cif": {
+            "sha256": "d9a6fc9162b32f4d279b9329451b945f4ffc169f6263164f5db82817ed5edd40",
+            "bytes": 1004250,
+            "source_url": "https://files.rcsb.org/download/7LL9.cif"
+          },
+          "pdb/mappings/7LL9.json": {
+            "sha256": "2ba27e62c7c422c445c4a3bfdcd4ac1e36037b4f927b64f4dbe3c6eb8755f825",
+            "bytes": 1882,
+            "source_url": null
+          }
+        }
+      },
+      {
+        "pdb_id": "9JU1",
+        "classification": "designed_non_antibody_binder",
+        "reason": "Designed helix-loop-helix peptide VS42-LR3.",
+        "rcsb_url": "https://www.rcsb.org/structure/9JU1",
+        "deposited_title": "Helix-loop-helix peptide (VS42-LR3) in complex with VEGF-A",
+        "citation_titles": [
+          "Structural insights into molecular-targeting helix-loop-helix peptide against vascular endothelial growth factor-A."
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/39357335/"
+        ],
+        "omitted_source_files": {
+          "pdb/9JU1.cif": {
+            "sha256": "3e33505db0eb5dbc4c955a192c5ef36a94a2616e00b143f0599cdc420e7a2154",
+            "bytes": 205458,
+            "source_url": "https://files.rcsb.org/download/9JU1.cif"
+          },
+          "pdb/mappings/9JU1.json": {
+            "sha256": "cb4641b8c41277ff58371922a65aff197d0aff936f083731e0efa4283b5a0321",
+            "bytes": 575,
+            "source_url": null
+          }
+        }
+      },
+      {
+        "pdb_id": "9KKU",
+        "classification": "designed_non_antibody_binder",
+        "reason": "Designed helix-loop-helix peptide M49.",
+        "rcsb_url": "https://www.rcsb.org/structure/9KKU",
+        "deposited_title": "Helix-loop-helix peptide (M49) in complex with VEGF-A",
+        "citation_titles": [
+          "Structural Insights into Helix-Loop-Helix Peptides for \"Ligand-Targeting\" Intracellular Drug Delivery via VEGF Receptor-Mediated Endocytosis."
+        ],
+        "pubmed_urls": [
+          "https://pubmed.ncbi.nlm.nih.gov/39580956/"
+        ],
+        "omitted_source_files": {
+          "pdb/9KKU.cif": {
+            "sha256": "cb4e24425080da76439fbe64cbd23f6a4c735d24df8e1b389fabc771a5497626",
+            "bytes": 307039,
+            "source_url": "https://files.rcsb.org/download/9KKU.cif"
+          },
+          "pdb/mappings/9KKU.json": {
+            "sha256": "b522b844347ae403ba74cfa513b6257d60c40222272078e4cb174b4682e1c916",
+            "bytes": 1011,
+            "source_url": null
+          }
+        }
+      }
+    ]
+  },
+  "binder_exclusion_exception": "Conventional VH/VL antibody selection and engineering, including computational H3-loop replacement, are accepted by operator decision, generalizing the documented TREM2/EGFR precedents. Designed non-antibody binders, engineered Fc-loop binders and single-domain antibodies remain excluded."
+}

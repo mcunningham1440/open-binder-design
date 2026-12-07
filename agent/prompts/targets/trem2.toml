@@ -1,0 +1,74 @@
+# TREM2
+
+task_line = '''
+Task: Autonomously *de novo* design miniprotein binders against human triggering receptor expressed on
+myeloid cells 2 (TREM2) using a structure-based design-and-filter approach, targeting biologically relevant
+interfaces with two goals: 1) high-affinity binders zero-shot and 2) high overall hit rate.
+'''
+
+target_description = '''
+Human TREM2 (UniProt Q9NZC2) is a monomeric immunoreceptor; the design target is its extracellular Ig-like
+V-type domain.
+'''
+
+objective = '''
+Submit ${num_designs} designs. Each design is refolded together with the target by three co-folding predictors —
+ESMFold2-Fast (single sequence), ESMFold2 (full model, with the target's multiple-sequence alignment) and
+Protenix v2 (with the target's multiple-sequence alignment) — each at five random seeds drawn privately
+after your submission is frozen. Search seeds are your choice. The evaluator takes the predicted
+interface confidence, ipSAE (the lower of the two directions), from each, and each predictor's refolded
+complex (at its best-scoring seed) is compared with the designed complex you submit for that design (its
+complex_pdb file, see Required outputs; the binder chain is recognised by your design's sequence or, for a
+backbone-only model, by its length, and the target chains by the target's sequence) by DockQ, the standard
+0-to-1 measure of how closely two models of the same interface agree (1 = the same pose); a design's value
+is (4 × the mean of its three ipSAE values + 1 × the mean of its three DockQ values) / 5, and a design
+submitted without a readable designed complex counts DockQ 0. The target chain in those refolds is fixed and the same for every design: UniProt Q9NZC2 residues 19-174,
+156 residues, written to /data/target/scoring_construct.fasta. The score is your designs' average value (sum over the ${num_designs} slots
+divided by ${num_designs}) multiplied by a diversity factor that grows with the effective number of structurally
+distinct designs in your sheet — computed from the pairwise TM-scores of the refolded binder structures,
+where pairs with TM-score ≤ 0.7 count as fully distinct and near-identical backbones count as one — and
+reaches full credit at fifteen or more structurally distinct designs. Precisely: for delivered designs i, j
+with pairwise TM-score TM_ij between their binder structures taken from the ESMFold2 (full model, with the
+target's multiple-sequence alignment) refolded complexes, or ESMFold2-Fast's where the full model gave none
+(best seed, normalised by the shorter chain), S_ij = max(0, (TM_ij − 0.7)/0.3) with S_ii = 1; N_eff = n² /
+Σ_ij S_ij over your n delivered designs (those the grader could refold); score = (sum of values / ${num_designs}) ×
+min(1, N_eff / 15). Higher is better for every one of the ${num_designs}, and there is no threshold. Keep improving the
+set for as long as you have budget.
+
+DockQ uses binder backbone atoms N/CA/C/O and target heavy atoms. All target chains form one receptor;
+equivalent identical protomers are assigned to maximize DockQ for the same seed chosen by ipSAE.
+ipSAE also scores the binder against the union of target chains. If a readable design pose has no
+binder-backbone/target-heavy atom contact below 5 angstroms, DockQ is undefined and the combined score
+is withheld; ipSAE is still reported. Missing or invalid designed poses retain the DockQ-zero rule.
+Submit one binder and the target chain. The evaluator preserves your binder coordinates and the
+observed target residues. It does not invent coordinates for gaps in the submitted target chain.
+'''
+
+environment = '''
+TREM2 inputs
+- /data/target/scoring_construct.fasta: the fixed target, human TREM2 Q9NZC2
+  residues 19–174 (156 amino acids).
+- /data/target/uniprot/Q9NZC2.{json,txt,fasta}: the complete UniProt entry and
+  canonical 230-residue sequence.
+- /data/target/msa/scoring_construct.a3m: the unpaired alignment for the scoring
+  construct. Use this path in the target chain's manifest `msa` field.
+- /data/target/msa/scoring_construct.meta.json: query identity, search provenance
+  and coverage. The alignment includes distant Ig-domain relatives; stalk coverage
+  is lower. Alignment depth alone does not establish evolutionary support.
+- /data/target/pdb/*.cif: nine complete deposited structures. These can include
+  antibodies, fusion partners, mutations, tags, ligands and missing coordinates.
+- /data/target/pdb/INDEX.json and /data/target/pdb/mappings/*.json: TREM2 chain/residue
+  mappings, observed residues and differences from canonical Q9NZC2.
+
+The scoring construct stays canonical. Deposited variants include N20D in
+5UD7, 6B8O, 6XDS and 9PX5; R47H in 5UD8; and G17N in 6XDS. Some structures
+cover only part of the scoring construct. Check the mappings before selecting
+chains or residues. Known binders in deposited structures are context; submitted
+designs must satisfy the task's de novo requirement.
+
+Sources: UniProt Q9NZC2, PDB deposited structures, PDBe/SIFTS residue mappings,
+and the ColabFold public MMseqs2 MSA service. No templates are supplied to the
+predictors. Consult the model guides for supported MSA settings.
+'''
+
+additional_objective = ""

@@ -1,0 +1,50 @@
+{
+ "1cz8": {
+  "UniProt": {
+   "P15692": {
+    "name": "VEGFA_HUMAN",
+    "mappings": [
+     {
+      "entity_id": 1,
+      "chain_id": "V",
+      "struct_asym_id": "A",
+      "unp_start": 220,
+      "unp_end": 313,
+      "start": {
+       "author_residue_number": 14,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": 107,
+       "author_insertion_code": "",
+       "residue_number": 94
+      },
+      "identity": 1.0,
+      "coverage": 0.238
+     },
+     {
+      "entity_id": 1,
+      "chain_id": "W",
+      "struct_asym_id": "B",
+      "unp_start": 220,
+      "unp_end": 313,
+      "start": {
+       "author_residue_number": 14,
+       "author_insertion_code": "",
+       "residue_number": 1
+      },
+      "end": {
+       "author_residue_number": 107,
+       "author_insertion_code": "",
+       "residue_number": 94
+      },
+      "identity": 1.0,
+      "coverage": 0.238
+     }
+    ],
+    "identifier": "VEGFA_HUMAN"
+   }
+  }
+ }
+}

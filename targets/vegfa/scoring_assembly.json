@@ -1,0 +1,15 @@
+{
+  "target_copies": 2,
+  "reference": {
+    "file": "pdb/1VPF.cif",
+    "sha256": "5b3cfa670d8b2f82f4c460f685fcf624d6e33986b16ded3f4cd4e0b34e214365",
+    "chains": [
+      "A",
+      "B"
+    ],
+    "assembly_id": "1",
+    "operator": "identity",
+    "provenance": "Deposited biological assembly 1; protein label_asym_id chains only. Water omitted.",
+    "coordinate_limit": "All 94 construct residues have coordinates on each protomer."
+  }
+}

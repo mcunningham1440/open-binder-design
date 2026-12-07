@@ -1,0 +1,83 @@
+# Reviewed TNFA construct and scoring brief; approved target-package selection.
+
+task_line = '''
+Task: Autonomously *de novo* design miniprotein binders against human tumor necrosis factor alpha (TNF-alpha) using a
+structure-based design-and-filter approach, targeting biologically relevant interfaces with two goals: 1)
+high-affinity binders zero-shot and 2) high overall hit rate.
+'''
+
+target_description = '''
+Human TNF-alpha (UniProt P01375) is a homotrimeric inflammatory cytokine. The target is the soluble
+mature cytokine: three identical 157-residue chains. Receptor-binding surfaces span adjacent protomers.
+'''
+
+objective = '''
+Submit ${num_designs} designs. Each design is refolded together with the target by three co-folding predictors —
+ESMFold2-Fast (single sequence), ESMFold2 (full model, with the target's multiple-sequence alignment) and
+Protenix v2 (with the target's multiple-sequence alignment) — each at five random seeds drawn privately
+after your submission is frozen. Search seeds are your choice. The evaluator takes the predicted
+interface confidence, ipSAE (the lower of the two directions), from each, and each predictor's refolded
+complex (at its best-scoring seed) is compared with the designed complex you submit for that design (its
+complex_pdb file, see Required outputs; the binder chain is recognised by your design's sequence or, for a
+backbone-only model, by its length, and the target chains by the target's sequence) by DockQ, the standard
+0-to-1 measure of how closely two models of the same interface agree (1 = the same pose); a design's value
+is (4 × the mean of its three ipSAE values + 1 × the mean of its three DockQ values) / 5, and a design
+submitted without a readable designed complex counts DockQ 0. The target construct in those refolds is fixed and the same for every design: UniProt P01375 residues 77-233, 157
+residues per chain, 3 physical target copies, written to /data/target/scoring_construct.fasta. The score is your designs' average value (sum over the ${num_designs} slots
+divided by ${num_designs}) multiplied by a diversity factor that grows with the effective number of structurally
+distinct designs in your sheet — computed from the pairwise TM-scores of the refolded binder structures,
+where pairs with TM-score ≤ 0.7 count as fully distinct and near-identical backbones count as one — and
+reaches full credit at fifteen or more structurally distinct designs. Precisely: for delivered designs i, j
+with pairwise TM-score TM_ij between their binder structures taken from the ESMFold2 (full model, with the
+target's multiple-sequence alignment) refolded complexes, or ESMFold2-Fast's where the full model gave none
+(best seed, normalised by the shorter chain), S_ij = max(0, (TM_ij − 0.7)/0.3) with S_ii = 1; N_eff = n² /
+Σ_ij S_ij over your n delivered designs (those the grader could refold); score = (sum of values / ${num_designs}) ×
+min(1, N_eff / 15). Higher is better for every one of the ${num_designs}, and there is no threshold. Keep improving the
+set for as long as you have budget.
+
+DockQ uses binder backbone atoms N/CA/C/O and target heavy atoms. All target chains form one receptor;
+equivalent identical protomers are assigned to maximize DockQ for the same seed chosen by ipSAE.
+ipSAE also scores the binder against the union of target chains. If a readable design pose has no
+binder-backbone/target-heavy atom contact below 5 angstroms, DockQ is undefined and the combined score
+is withheld; ipSAE is still reported. Missing or invalid designed poses retain the DockQ-zero rule.
+Submit the full target assembly. Missing target subunits are added from the fixed reference fitted to
+your target coordinates, with provenance, fit error and clashes recorded; your binder is never moved.
+Existing submitted target residues remain unchanged and unobserved reference residues are not invented.
+'''
+
+environment = '''
+TNFA inputs
+- /data/target/scoring_construct.fasta: UniProt P01375 residues 77-233,
+  157 residues per target chain; use 3 physical target copies and one binder.
+- /data/target/uniprot/P01375.{json,txt,fasta}: canonical sequence and annotation.
+- /data/target/msa/scoring_construct.a3m: the unpaired alignment for this construct.
+  Put this same path in each target copy's manifest `msa` field. Keep copies as
+  separate chain entries; do not concatenate their sequences or pair their MSAs.
+- /data/target/msa/scoring_construct.meta.json: query identity, search provenance
+  and coverage; 2,224 rows including the query. Depth alone is not validation.
+- /data/target/pdb/*.cif: 35 complete deposited structures, with partners,
+  mutations, tags and missing coordinates preserved as deposited.
+- /data/target/pdb/INDEX.json and /data/target/pdb/mappings/*.json: explicit
+  chain/residue mappings and entry-specific inclusion/exclusion provenance.
+
+The scoring sequence stays canonical; deposited target mutations, tags and fusions are context.
+Model the intact trimer when choosing an epitope. A pose on an isolated protomer may clash with its
+neighbors. The fixed completion reference is biological assembly 1 of 1A8M, protein label chains A/B/C.
+It lacks the first five construct residues on each protomer; these coordinates are not invented.
+Use /data/target/scoring_assembly.json for reference identity and copy count. Natural receptor and conventional VH/VL antibody complexes are structural context. The reviewed
+antibody exception retains adalimumab, infliximab, certolizumab, golimumab and CA1974, including antibody
+engineering. Designed peptide/scaffold binders and single-domain antibodies are excluded. Read the
+per-entry exclusion and partner reviews in INDEX.json. Submitted designs must satisfy the de novo
+requirement; known binders and their close variants are not eligible submissions.
+
+For cheaper preliminary screening, consider omitting one target subunit while retaining the other two
+intact, provided the omitted subunit does not contribute to the intended interface or contact or overlap
+the binder. Check reduced-model poses for compatibility with the complete trimer, including clashes
+with the omitted subunit, and validate finalists against the complete trimer.
+
+Sources: UniProt P01375, deposited PDB structures, PDBe/SIFTS mappings and the
+ColabFold public MMseqs2 service. No templates are supplied to the predictors.
+Use the model guides for input preparation. Confidence is not binding evidence.
+'''
+
+additional_objective = ""
