@@ -1,6 +1,6 @@
 # Benchmarking Open LLMs on De Novo Protein Binder Design
 
-An experiment in autonomous protein binder design using open-weight LLMs.
+This repo holds the code for LangChain's open protein binder design project. ArXiv preprint pending.
 
 The controller supports Kimi K3, Kimi K3.1, and GLM-5.3 through Bedrock, using
 native reasoning and prompt caching. A separate evaluator scores submitted
